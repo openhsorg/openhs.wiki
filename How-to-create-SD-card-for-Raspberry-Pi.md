@@ -13,5 +13,8 @@
   * If there are let's umount all partitions:  $ sudo umount /dev/mmcblk0p2, .../dev/mmcblk0p3, and more...
   * Check if SD is not listed (umounted): $ df -h
 5. Write image on SD card
+  * $ sudo dd bs=4M if=2015-11-21-raspbian-jessie.img of=/dev/mmcblk0
+  * The name of image and /dev/mmcblk0 can differ based on your image and device
+  * Notice: Use in the command above all card device path: /dev/mmcblk0, not only one partition: /dev/mmcblk0p1 !  
 
 
