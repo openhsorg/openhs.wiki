@@ -28,10 +28,9 @@ Below are verified techniques.
   * Select proper device and righ-click on "ext4" partition and select Resize/Move
   * In dialogue drag and move right side of ext4 box till the end of the unallocated space
 7. Card is ready for your Raspberry Pi
-  * Be aware that basic login is: pi:raspberry
-  * If you ended up on command line, just run desktop GUI with this command: $ startx
-  * For general config from terminal call: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 ## After firs boot
 1. Basic login is: pi:raspberry
-2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and then
+2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "boot_behaviour" section for setup always booting to GUI.
+3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
+4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
