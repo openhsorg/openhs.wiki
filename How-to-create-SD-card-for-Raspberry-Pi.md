@@ -1,3 +1,5 @@
+Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
+
 ## Setup SD card on Ubuntu computer
 1. Download Raspbian image and unzip: [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)
 2. Create one FAT 32 partition on SD card
@@ -15,6 +17,13 @@
 5. Write image on SD card
   * $ sudo dd bs=4M if=2015-11-21-raspbian-jessie.img of=/dev/mmcblk0
   * The name of image and /dev/mmcblk0 can differ based on your image and device
-  * Notice: Use in the command above all card device path: /dev/mmcblk0, not only one partition: /dev/mmcblk0p1 !  
+  * Notice: Use in the command above all card device path: /dev/mmcblk0, not only one partition: /dev/mmcblk0p1
+  * $ sync
+  * Remove SD card
+6. Extend ext4 partition across whole card
+  * Inser SD card
+  * $ sudo gparted
+  * Select proper device and righ-click on "ext4" partition and select Resize/Move
+  * In dialogue drag and move right side of ext4 box till the end of the unallocated space 
 
 
