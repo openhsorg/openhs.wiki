@@ -27,5 +27,8 @@ Below are verified techniques.
   * Select proper device and righ-click on "ext4" partition and select Resize/Move
   * In dialogue drag and move right side of ext4 box till the end of the unallocated space
 7. Card is ready for your Raspberry Pi
+  * Be aware that basic login is: pi:raspberry
+  * If you ended up on command line, just run desktop GUI with this command: $ startx
+  * For general config from terminal call: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 
