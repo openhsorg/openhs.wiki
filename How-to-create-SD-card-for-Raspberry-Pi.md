@@ -1,4 +1,5 @@
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
+Below are verified techniques.
 
 ## Setup SD card on Ubuntu computer
 1. Download Raspbian image and unzip: [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)
@@ -24,6 +25,7 @@ Generally use instruction there: [https://www.raspberrypi.org/documentation/inst
   * Inser SD card
   * $ sudo gparted
   * Select proper device and righ-click on "ext4" partition and select Resize/Move
-  * In dialogue drag and move right side of ext4 box till the end of the unallocated space 
+  * In dialogue drag and move right side of ext4 box till the end of the unallocated space
+7. Card is ready for your Raspberry Pi
 
 
