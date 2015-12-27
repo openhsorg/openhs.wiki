@@ -1,7 +1,8 @@
+## Setup SD card
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
 Below are verified techniques.
 
-## Setup SD card on Ubuntu computer
+### Setup SD card on Ubuntu computer
 1. Download Raspbian image and unzip: [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)
 2. Create one FAT 32 partition on SD card
   * $ sudo gparted
