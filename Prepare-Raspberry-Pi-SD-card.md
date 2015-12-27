@@ -32,4 +32,6 @@ Below are verified techniques.
   * If you ended up on command line, just run desktop GUI with this command: $ startx
   * For general config from terminal call: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
-
+## After firs boot
+1. Basic login is: pi:raspberry
+2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and then
