@@ -3,6 +3,7 @@ Welcome to OpenHS wiki:
 ### Computer units:
 ##### Basic Setup
 Based on HW and Linux based OS please select:
+
 1. [Raspberry Pi 2 Model 2 + Raspbian Jessie](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
 
 ##### OpenHAB Setup
