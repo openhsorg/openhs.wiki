@@ -1,4 +1,4 @@
-Welcome to OpenHS wiki:
+Welcome to OpenHS wiki (please keep max 2 levels of page diving):
 
 ### Computer units:
 ##### Basic Setup
