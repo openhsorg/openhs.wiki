@@ -1,6 +1,6 @@
 Welcome to OpenHS wiki (please keep max 2 levels of page diving):
 
-### Computer units:
+### Computer Unit:
 ##### Basic Setup
 Based on HW and Linux based OS please select:
 
@@ -10,5 +10,5 @@ Based on HW and Linux based OS please select:
 ##### OpenHS Modules:
 1. [OpenHAB Binding IQRF](https://github.com/openhsorg/openhs/wiki/OpenHAB-Binding---IQRF)
 
-### Sensor Units
+### Sensor Unit
 1. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
