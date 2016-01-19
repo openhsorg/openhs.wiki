@@ -1,1 +1,1 @@
-TBD
+1. Sensor Unit (SR). Unit based on IQRF communication modules.
