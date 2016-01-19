@@ -1,1 +1,0 @@
-1. [Sensor Unit (SR)](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)) Unit based on IQRF communication modules.
