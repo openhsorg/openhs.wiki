@@ -11,5 +11,4 @@ Based on HW and Linux based OS please select:
 1. [OpenHAB Binding IQRF](https://github.com/openhsorg/openhs/wiki/OpenHAB-Binding---IQRF)
 
 ### Sensor Units
-##### OpenHS Sensor Unit (SR) Driver
-
+1. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
