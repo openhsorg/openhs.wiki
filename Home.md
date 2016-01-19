@@ -8,6 +8,7 @@ Based on HW and Linux based OS please select:
 
 ##### OpenHAB Setup
 ##### OpenHS Modules:
+1. [OpenHAB IQRF Binding](https://github.com/openhsorg/openhs/wiki/OpenHAB-Binding:-IQRF)
 
 ### Sensor Units
 ##### OpenHS Sensor Unit (SR) Driver
