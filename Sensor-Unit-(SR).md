@@ -1,1 +1,1 @@
-TBD
+1. [Hardware Configuration](http://openhs.org/wordpress/what-is-openhs/openhs-hardware/openhs-sensor-unit-sr/)
