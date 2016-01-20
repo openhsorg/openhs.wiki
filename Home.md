@@ -1,13 +1,6 @@
-Welcome to OpenHS wiki (please keep max 2 levels of page diving):
+Welcome to OpenHS wiki:
 
 ### Computer Unit:
-##### Basic Setup
 
-1. [Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
-
-##### OpenHAB Setup
-##### OpenHS Modules:
-1. [OpenHAB Binding IQRF](https://github.com/openhsorg/openhs/wiki/OpenHAB-Binding---IQRF)
-
-### Sensor Unit
-1. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
+1. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
+2. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
