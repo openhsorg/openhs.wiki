@@ -1,3 +1,1 @@
-TBD
-
-Picture: ![Here is...](http://openhs.org/wordpress/wp-content/uploads/Zero_3_of_5_1024x1024.jpeg)
+Data structure module is a dynamic data structure containing all possible data of the controlled environment like number rooms, dimensions, number of sensors in each room, value of the sensor etc.
