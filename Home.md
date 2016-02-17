@@ -2,7 +2,7 @@ Welcome to OpenHS wiki:
 
 ## Developers:
 
-1. [How to deploy OpenHS] 
+1. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 
 ### Computer Units:
 
