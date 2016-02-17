@@ -12,6 +12,7 @@ This page describes how to deploy OpenHS system from Eclipse Mars...
 10. Create /plugins/configuration/config.ini  with followinf content (check version numbers with yours current):
 
 _---- config.ini ----_
+
 _eclipse.ignoreApp=true_
 _eclipse.exitOnError=false_
 _osgi.noShutdown=true_
@@ -41,4 +42,5 @@ _./org.openhs.core.sensor.units_1.0.0.201602171642.jar@start,\_
 _./org.openhs.core.remote.access_1.0.0.201602171642.jar@start,\_
 _./org.openhs.tester_1.0.0.201602171642.jar@start,\_
 _./org.eclipse.equinox.http.jetty_3.1.1.v20150818-2108.jar@start _
+
 _---- config.ini ----_
