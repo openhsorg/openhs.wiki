@@ -1,5 +1,9 @@
 Welcome to OpenHS wiki:
 
+## Developers:
+
+1. [How to deploy OpenHS] 
+
 ### Computer Units:
 
 1. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
