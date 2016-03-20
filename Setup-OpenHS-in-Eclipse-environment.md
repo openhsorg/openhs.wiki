@@ -8,5 +8,7 @@
 ![Dialogue2](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/git2.png)<br><br>
   * In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**<br><br>
 ![Dialogue3](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/git3.png)<br><br>
+4. Import Laung configuration
+  * From menu select **File/Import**<br><br>
 
 
