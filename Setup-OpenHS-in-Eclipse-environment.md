@@ -1,4 +1,4 @@
-1. Instal Java 8 SDK
+1. Make sure you have Java 8 SDK installed
 2. Install Eclipse Mars - Java EE
 3. Clone OpenHS Git repository:
   * Press **Clone a Git repository**
