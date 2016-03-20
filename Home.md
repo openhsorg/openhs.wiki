@@ -2,8 +2,9 @@ Welcome to OpenHS wiki:
 
 ## Developers:
 
-1. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
-2. [How to run OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+1. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
+2. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
+3. [How to run OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 
 ### Computer Units:
 
