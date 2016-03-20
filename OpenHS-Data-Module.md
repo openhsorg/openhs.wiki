@@ -1,1 +1,0 @@
-Data structure module is a dynamic data structure containing all possible data of the controlled environment like number rooms, dimensions, number of sensors in each room, value of the sensor etc.
