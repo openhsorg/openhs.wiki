@@ -22,6 +22,8 @@
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Services.PNG)
 13. Go to tab **Overview** and fill **Activate** and **Deactivate** fields with the names of methods done in step #7. Then check in field **This component is immediately activated**. Then save the file **component.xml**.
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Overview.PNG)
-14. In menu select **Run/Run Configurations** and check in your component in tab **Bundles** under **Workspace** section. Then click **Apply** and **Run**. 
+14. In menu select **Run/Run Configurations** and check in your component in tab **Bundles** under **Workspace** section. Please check if the rest of needed OpenHS components is also checked in. Then click **Apply** and **Run**. 
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/RunConfig.PNG)
 15. You can see your print from **activate** method of your module.
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Console.PNG)
  
