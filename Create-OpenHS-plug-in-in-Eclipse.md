@@ -14,7 +14,7 @@
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/NewFolder.PNG)
 9. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Component_def_wizard.PNG)
-10. In **Component Definition** dialogue click **Browse...** button and to the **Select entries** of the new dialogue write the name of your class you've created in step 5 & 6. Then **OK** and **Finish** in wizard dialogue.
+10. In **Component Definition** dialogue click **Browse...** button and to the **Select entries** of the new dialogue write the name of your class you've created in step 5 & 6. Then **OK** and **Finish** in wizard dialogue. <br>
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Component_def_class.PNG)
 11. Double click on **component.xml** under **OSGI-INF** and go to tab **Service**. Here click on **Add...** in **Provided Services** section and in next dialogue select your class.
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Services.PNG)
