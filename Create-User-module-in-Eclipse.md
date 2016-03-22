@@ -1,7 +1,10 @@
 1. In Eclipse select **File/New/Other** menu
 2. In dialogue please select **Plug-in Project** and click **Next**
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/Create_Plug_In.PNG)
 3. Enter **Project name** following OpenHS naming convention. Uncheck **Use default location** and enter **Location** to your folder. Please use the last level of folder structure with the same name as the module. Click **Next**.
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/New_Plug_In_Project.PNG)
 4. Uncheck **Generate an activator..** and click **Finish**.
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/New_Plug_In_Project2.PNG)
 5. Right click on project in the **Project Explorer** and select **New/Class**. 
 ![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/ClassTest2.PNG)
 6. Enter the name of the Class and click **Finish**.
