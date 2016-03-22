@@ -4,6 +4,7 @@ Welcome to OpenHS wiki:
 
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
 2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
+3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
 3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 
