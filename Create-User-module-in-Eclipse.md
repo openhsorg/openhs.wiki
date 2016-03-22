@@ -9,4 +9,6 @@
 9. In dialogue enter to **Folder name** field **OSGI-INF**, make sure you have selected your actual project and click **Finish**.
 10. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
 11. In **Component Definition** dialogue click **Browse...** button and to the **Select entries** of the new dialogue write the name of your class you've created in step 5 & 6. Then **OK** and **Finish** in wizard dialogue.
+12. Double click on **component.xml** under **OSGI-INF** and go to tab **Service**. Here click on **Add...** in **Provided Services** section and in next dialogue select your class.
+13. Go to tab **Overview** and fill **Activate** and **Deactivate** fields with the names of methods done in step #7.
  
