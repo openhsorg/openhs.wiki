@@ -3,6 +3,7 @@
 3. Enter **Project name** following OpenHS naming convention. Uncheck **Use default location** and enter **Location** to your folder. Please use the last level of folder structure with the same name as the module. Click **Next**.
 4. Uncheck **Generate an activator..** and click **Finish**.
 5. Right click on project in the **Project Explorer** and select **New/Class**. 
+![New Class](https://github.com/openhsorg/openhs/blob/commons/documents/images/ClassTest2.PNG)
 6. Enter the name of the Class and click **Finish**.
 7. In class create two methods **activate** and **deactivate** and some print out inside first one.
 8. Right click on **project name** in Project Explorer and select **New/Folder**.
