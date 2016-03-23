@@ -5,7 +5,7 @@
   * In **Clone Git repository** dialogue enter URI (OpenHS github repo) and **User** and **Password** and press **Next**<br><br>
 ![Dialogue1](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git1.png) <br><br>
   * In next dialogue check in a branche and press **Next** - Note that master is the latest greatest one.<br><br> 
-![Dialogue2](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/images/git2.png)<br><br>
+![Dialogue2](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git2.png)<br><br>
   * In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**<br><br>
 ![Dialogue3](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git3.png)<br><br>
 4. Import Launch configuration
