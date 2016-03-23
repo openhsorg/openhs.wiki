@@ -3,14 +3,14 @@
 3. Clone OpenHS Git repository:
   * Press **Clone a Git repository**
   * In **Clone Git repository** dialogue enter URI (OpenHS github repo) and **User** and **Password** and press **Next**<br><br>
-![Dialogue1](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/git1.png) <br><br>
+![Dialogue1](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git1.png) <br><br>
   * In next dialogue check in a branche and press **Next** - Note that master is the latest greatest one.<br><br> 
-![Dialogue2](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/git2.png)<br><br>
+![Dialogue2](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/images/git2.png)<br><br>
   * In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**<br><br>
-![Dialogue3](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/git3.png)<br><br>
+![Dialogue3](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git3.png)<br><br>
 4. Import Launch configuration
   * From menu select **File/Import**<br>
   * In dialogue select **Launch Configurations** and click **Next**<br><br>
-![Import](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/EclipseLaunchConfig.png)<br><br>
+![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/EclipseLaunchConfig.png)<br><br>
   * In dialogue select **Browse** and reffer to */modules/eclipse_config* where is Launch config file. Then in the same dialogue mark **eclipse_config** and **OpenHS_Test.launch**. Then press **Finish**. Your launch configuration has been imported and you can Run that in Eclipse.<br><br>
-![import](https://github.com/openhsorg/openhs/blob/Cleaning_03_20_2016/documents/images/ImportLaunchConfiguration.png)<br><br>
+![import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportLaunchConfiguration.png)<br><br>
