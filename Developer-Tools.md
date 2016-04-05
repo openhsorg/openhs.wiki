@@ -1,3 +1,7 @@
 #### 1. UML diagrams - [http://www.umlet.com/](http://www.umlet.com/). 
-* **Install**: Just copy JAR to eclipse\dropins\ folder.
+* **Install:** Just copy JAR to eclipse\dropins\ folder.
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
+
+### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
+* **Install Arduino IDE on Ubuntu:** 
+* **Instal Arduino Eclipse plug-in:** http://eclipse.baeyens.it/
