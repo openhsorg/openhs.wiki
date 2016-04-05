@@ -2,7 +2,7 @@
 * **Install:** Just copy JAR to eclipse\dropins\ folder.
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
 
-### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
+#### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
 * **Install Arduino IDE on Ubuntu:** 
 
-### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
+#### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
