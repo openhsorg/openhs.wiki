@@ -15,4 +15,4 @@
 * **Install on Ubuntu:**
 
 `sudo apt-get update`
-`sudo apt-get install fritzing`
+<br>`sudo apt-get install fritzing`
