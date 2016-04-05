@@ -10,3 +10,10 @@
 <br>`sudo chmod a+rw /dev/ttyACM0`
 <br>`sudo chown username /dev/ttyUSB0`
 #### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
+
+#### 4. Fritzing - [http://fritzing.org/home/](http://fritzing.org/home/)
+* **Install on Ubuntu:**
+
+`sudo apt-get update`
+
+`sudo apt-get install fritzing`
