@@ -4,4 +4,5 @@
 
 ### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
 * **Install Arduino IDE on Ubuntu:** 
-* **Instal Arduino Eclipse plug-in:** http://eclipse.baeyens.it/
+
+### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
