@@ -3,7 +3,8 @@
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
 
 #### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
-* **Install Arduino IDE on Ubuntu:** 
+* **Install Arduino IDE on Ubuntu:**
+
 ``sudo apt-get update && sudo apt-get install arduino arduino-core``
 
 #### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
