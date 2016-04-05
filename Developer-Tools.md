@@ -6,5 +6,5 @@
 * **Install Arduino IDE on Ubuntu:**
 
 ``sudo apt-get update && sudo apt-get install arduino arduino-core``
-
+`sudo chmod a+rw /dev/ttyACM0`
 #### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
