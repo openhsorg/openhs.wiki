@@ -7,6 +7,6 @@
 
 `sudo apt-get update && sudo apt-get install arduino arduino-core`
 <br><br>For USB port use:
-`sudo chmod a+rw /dev/ttyACM0`
+<br>`sudo chmod a+rw /dev/ttyACM0`
 <br>`sudo chown username /dev/ttyUSB0`
 #### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
