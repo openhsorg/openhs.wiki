@@ -1,4 +1,5 @@
-Welcome to OpenHS wiki. More about OpenHS on our project pages: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) Please use Login:gues, Password: guest.
+Welcome to OpenHS wiki. More about OpenHS project: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) 
+Please use Login:guest, Password: guest.
 
 ## Developers:
 
