@@ -9,11 +9,11 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
-9. [OpenHS Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
-### Computer Units:
+### Architecture:
+1. [OpenHS Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
+
+### Hardware:
 
 1. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
-
-### Sensor Units:
-1. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
+2. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
