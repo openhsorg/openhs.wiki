@@ -16,4 +16,3 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 ### Hardware Units:
 1. [OpenHS Arduino Sensor Unit - Temperature & Humidity] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 2. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
-3. [OpenHS Sensor Unit (SR) Driver](https://github.com/openhsorg/openhs/wiki/Sensor-Unit-(SR)-Driver)
