@@ -1,3 +1,3 @@
 Measurement
 
-![Arduino Sensor Unit] (https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/sensor_unit_AR_USB_T_bb.png?raw=true)  
+![Arduino Sensor Unit|upright=0.4] (https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/sensor_unit_AR_USB_T_bb.png?raw=true)  
