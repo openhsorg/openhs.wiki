@@ -1,6 +1,6 @@
 Measures Temperature and Humidity and sends data via serial USB connection.
 <br><br>**Software:** [Link to Github repo] (https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T)
-<br><br> **Hardware Components:**
+<br> **Hardware Components:**
 * RHT03 Temperature & Humidity sensor - [Link to data sheet]
 (http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/Weather/RHT03.pdf)
 * 1Kohm resistor
