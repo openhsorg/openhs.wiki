@@ -2,6 +2,6 @@ Measurement
  
 <a href="url"><img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/sensor_unit_AR_USB_T_bb.png?raw=true" align="left" height="700" width="400" ></a>
 
-Hardware components:
+<br>Hardware components:
 
-Software 
+<br>Software:  
