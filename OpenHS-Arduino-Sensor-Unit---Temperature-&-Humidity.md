@@ -4,6 +4,6 @@ Measures Temperature and Humidity and sends data via serial USB connection.
  
 <a href="url"><img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/sensor_unit_AR_USB_T_bb.png?raw=true" align="center" height="700" width="400" ></a>
 
-<br>Hardware components:
+<br>* Hardware components:
 
-<br>Software: https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T  
+<br>**Software:** https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T  
