@@ -1,5 +1,5 @@
 Measures Temperature and Humidity and sends data via serial USB connection.
-<br>**Software:** [Link to Github repo] (https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T)
+<br><br>**Software:** [Link to Github repo] (https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T)
 <br> **Hardware components:**
 <br> **Hardware scheme:**
  
