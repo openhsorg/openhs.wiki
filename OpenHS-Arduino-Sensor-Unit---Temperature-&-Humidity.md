@@ -3,7 +3,7 @@ Measures Temperature and Humidity and sends data via serial USB connection.
 <br> **Hardware Components:**
 * RHT03 Temperature & Humidity sensor - [Link to data sheet]
 (http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/Weather/RHT03.pdf)
-* 1Kohm resistor
+* 1 Kohm resistor
 
 **Hardware scheme:**
  
