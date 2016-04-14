@@ -20,3 +20,6 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
+
+
+:):)
