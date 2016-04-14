@@ -12,7 +12,8 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 4. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
 
 ### Examples:
-1. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino) 
+1. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
+2. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
 
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
