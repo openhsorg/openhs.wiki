@@ -1,17 +1,9 @@
 #Welcome to OpenHS wiki.#
 OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (Login:guest, Password: guest)
 
-## Developers How To:
-
-1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
-2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
-3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
-3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
-4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
-5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
-
 ### Architecture:
-1. [OpenHS Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
+1. [OpenHS Systems Architecture (HW & SW)]
+2. [OpenHS Core Architecture (SW)] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
 ### Hardware Units:
 1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)
@@ -20,3 +12,11 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 
 ### Examples:
 1. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino) 
+
+## Developers How To:
+1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
+2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
+3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
+3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
+4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
