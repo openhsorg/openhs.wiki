@@ -6,7 +6,7 @@ An **User Interface** is done via any your device connected to wifi (PC, noteboo
 
 ![User Interface](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo_UI.png?raw=true)
 
-So how can OpenHS laying on your desk looks like? There is a picture:
+So how can OpenHS lying on your desk looks like? There is a picture:
 ![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
 
 Lets's continue to **OpenHS software** [Architecture page](https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
