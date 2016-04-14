@@ -4,4 +4,4 @@
 #### 2. How to setup Raspbian ####
 #### 3. How to setup OpenHS ####
 #### 4. Run OpenHS ####
-##### 4.1. Open Browser #####
+  ##### 4.1. Open Browser #####
