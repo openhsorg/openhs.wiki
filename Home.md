@@ -7,7 +7,7 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 
 ### Hardware Units:
 1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)
-1. [OpenHS Arduino Sensor Unit - Temperature & Humidity] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
+1. [OpenHS Sensor Unit - Arduino TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 2. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
 
 ### Examples:
