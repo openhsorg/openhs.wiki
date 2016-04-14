@@ -1,4 +1,6 @@
-OpenHS core software are Java based OSGi modules installed on Computer Units. There are some repositories based on the kind of modules:
+OpenHS core software are Java based OSGi modules installed on Computer Units. 
+
+There are some repositories based on the kind of modules:
 * [Core modules](https://github.com/openhsorg/openhs/tree/master/modules)
 * [Application modules (anything what is not core)](https://github.com/openhsorg/openhs_apps)
 
