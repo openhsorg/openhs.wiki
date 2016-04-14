@@ -2,7 +2,7 @@
 OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (Login:guest, Password: guest)
 
 ### Architecture:
-1. [OpenHS Systems Architecture (HW & SW)] (https://github.com/openhsorg/openhs/wiki/OpenHS-Systems-Architecture)
+1. [OpenHS Architecture (HW & SW)] (https://github.com/openhsorg/openhs/wiki/OpenHS-Systems-Architecture)
 2. [OpenHS Core Architecture (SW)] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
 ### Hardware Units:
