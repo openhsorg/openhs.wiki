@@ -4,5 +4,5 @@ The OpenHS is a set of **Hardware Units** (small computers) connected via home w
 
 An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...) just simply via Internet Browser displaying any interface you need. One of many examples is meteostation display.
 
-OpenHS software is Java OSGi based software on computer units ensuring any systems logic. There you can find detail architecture of Computer Units Software.
-Besides that 
+**OpenHS software** is Java OSGi based software on computer units ensuring any systems logic. There you can find detail architecture of Computer Units Software.
+Besides that **Sensor Units** are microchip based units with OpenHS or 3rd parties **Drivers**. For example Arduino Sensor unit need software for sensor reading.   
