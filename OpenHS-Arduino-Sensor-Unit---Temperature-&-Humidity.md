@@ -1,7 +1,7 @@
 Measures Temperature and Humidity and sends data via serial USB connection.
 
 * **[Arduino Software Github repo] (https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T)**
-* **Hardware Components:**<br>
+* **[Hardware Components:](https://github.com/openhsorg/openhs_documents/blob/master/tables/1-OpenHS-SensorUnit_Arduino_USB_TH.csv)**<br>
   * RHT03 Temperature & Humidity sensor - [Link to data sheet] (http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/Weather/RHT03.pdf)
   * 1 Kohm resistor
   * USB serial cable
