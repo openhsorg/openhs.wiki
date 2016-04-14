@@ -14,7 +14,7 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 1. [OpenHS Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
 ### Examples:
-1. [Temperature & Humidity measurement with Arduino] 
+1. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino) 
 
 ### Hardware Units:
 1. [OpenHS Arduino Sensor Unit - Temperature & Humidity] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
