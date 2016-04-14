@@ -1,6 +1,6 @@
 Measures Temperature and Humidity and sends data via serial USB connection.
 
-* **[OpenHS Examples...](http://openhs.org/wordpress/what-is-openhs/openhs-examples/)**<br>
+* **[Example how to use it within OpenHS](https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)**<br>
 * **[Arduino Software Github repo] (https://github.com/openhsorg/openhs/tree/master/hardware_units/sensor_unit_AR_USB_T)**
 * **Hardware Components:**<br>
   * RHT03 Temperature & Humidity sensor - [Link to data sheet] (http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/Weather/RHT03.pdf)
