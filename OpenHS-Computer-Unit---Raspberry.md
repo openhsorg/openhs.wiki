@@ -2,3 +2,4 @@
 
 [table](https://github.com/openhsorg/openhs_documents/blob/master/tables/1-OpenHS-ComputeUnit-R-Components-2016-04-14.csv)
    
+<iframe style="border-style: none;" src="https://github.com/openhsorg/openhs_documents/blob/master/tables/1-OpenHS-ComputeUnit-R-Components-2016-04-14.csv" height="950" width="600"></iframe>
