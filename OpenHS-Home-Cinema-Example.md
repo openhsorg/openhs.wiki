@@ -1,0 +1,1 @@
+![Home Cinema](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Example_Home_Cinema.png?raw=true)
