@@ -1,0 +1,1 @@
+![Home NAS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Example_Home_NAS.png?raw=true)
