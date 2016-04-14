@@ -5,6 +5,5 @@ This example shows how to use Arduino and Temperature sensor to providing temper
 ####[1. List of components](https://github.com/openhsorg/openhs_documents/blob/master/tables/1-OpenHS-ComputeUnit-R-Components-2016-04-14.csv)####
 ####2. Setup:####
 **2.1. [Setup OpenHS Computer Unit Raspberry](https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)**<br>
-**2.2. Prepare Arduino unit and connect with raspberry via USB cable [How to setup Arduino sensor unit] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)**
-
+**2.2. [Setup OpenHS Arduino Sensor Unit Temperature & Humidity] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)**<br>
 **2.3. Any device within your home wifi (tablet, PC, notebook, phone...) with Internet browser.**
