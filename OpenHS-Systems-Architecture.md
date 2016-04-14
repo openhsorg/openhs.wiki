@@ -2,4 +2,4 @@
 
 The OpenHS is a set of **Hardware Units** (small computers) connected via home wifi. The number of these units is not limited, you can connect one, two, or more units based on your needs.  Each unit has connected **Sensor Unit** (for measurement), **Action Unit** (for turning on/of) or any other **Periphery** (TV, disc, boiler, etc..). Sensor units can be connected directly via cable (USB, wire) or via radio mesh.
 
-An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...).  
+An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...) just simply via Internet Browser displaying any interface you need. One of many examples is meteostation display.
