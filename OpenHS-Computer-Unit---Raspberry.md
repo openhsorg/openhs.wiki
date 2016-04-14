@@ -4,4 +4,5 @@
 frameborder="1" scrolling="auto" width="100%" height="600"></iframe>
 
 
-[aa](http://openhs.org/wordpress/wp-admin/admin-post.php?action=tablepress_preview_table&item=2&return=list&return_item=2&_wpnonce=47ab122ed2)
+[aa](http://openhs.org/wordpress/test-3/"
+frameborder="1" scrolling="auto" width="100%" height="600)
