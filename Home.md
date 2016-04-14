@@ -9,7 +9,7 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
-4. [OpenHS Sensor Unit - Arduino TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
+4. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 
 ### Examples:
 1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
