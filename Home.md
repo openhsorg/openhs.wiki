@@ -10,7 +10,6 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
 4. [OpenHS Sensor Unit - Arduino TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
-5. [Setup of Computer Unit R](https://github.com/openhsorg/openhs/wiki/Computer-Unit-R---setup)
 
 ### Examples:
 1. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
