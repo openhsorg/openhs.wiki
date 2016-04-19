@@ -3,4 +3,4 @@
 **[1. List of components](https://github.com/openhsorg/openhs_documents/blob/master/tables/1-OpenHS-ComputeUnit_Raspberry_TV.csv)**<br>
 **[2. How to setup OpenELEC] ()**<br>
 **3. Run OpenHS**<br>
-**3.1. Open Browser**
+**  3.1. Open Browser**
