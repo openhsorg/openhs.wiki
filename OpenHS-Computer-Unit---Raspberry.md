@@ -5,5 +5,5 @@
 #### [3. How to setup OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 #### 4. Run OpenHS
 1. Turn on Raspberry
-2. On any your device connected to local net open web browser an enter address  `http://localhost:7070/openhs`
+2. On any your device connected to local net open web browser an enter address: `http://localhost:7070/openhs`
 3. You see the OpenHS admin page
