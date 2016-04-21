@@ -4,5 +4,5 @@
 #### [2. How to setup Raspbian] (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)
 #### [3. How to setup OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 #### 4. Run OpenHS
-#####   4.1. Open Browser
-#####   4.2. Open Browser
+4.1. Open Browser
+4.2. Open Browser
