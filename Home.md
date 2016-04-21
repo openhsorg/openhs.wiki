@@ -1,5 +1,5 @@
 #Welcome to OpenHS wiki.#
-OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (Login:guest, Password: guest)
+**OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
