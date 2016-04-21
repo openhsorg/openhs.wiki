@@ -1,18 +1,17 @@
 #Welcome to OpenHS wiki.#
 OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (Login:guest, Password: guest)
 
-### Architecture:
-1. [OpenHS Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
-1.1. sdsds
+## Architecture:
+1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
 2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
-### Hardware Units:
+## Hardware Units:
 1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
 4. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 
-### Examples:
+## Examples:
 1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
 2. [OpenHS Home NAS] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-NAS-Example)
 3. [Temperature & Humidity measurement with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
