@@ -3,6 +3,7 @@ OpenHS website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/) (L
 
 ### Architecture:
 1. [OpenHS Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
+1.1. sdsds
 2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
 ### Hardware Units:
