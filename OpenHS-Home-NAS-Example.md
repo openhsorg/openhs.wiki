@@ -6,4 +6,5 @@
 ### 3. Connection steps:
 1. Connect USB HUB to Raspberry
 2. Connect external disks to USB HUB
-### 4. Alive system:
+
+### 4. Make system alive
