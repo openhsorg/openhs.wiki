@@ -15,6 +15,7 @@
 1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
 2. [OpenHS Home NAS] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-NAS-Example)
 3. [Home meteostation with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
+4. [Garden Irrigation] ()
 
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
