@@ -11,7 +11,8 @@
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
 4. [OpenHS Sensor Unit - IQRF THLM] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit-IQRF-Room-THLM)
 5. [OpenHS Sensor Unit - IQRF 1Relay] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit-IQRF-1Relay)
-6. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
+6. [OpenHS Sensor Unit - IQRF 8Relay] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit-IQRF-8Relays)
+7. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 
 ## Examples:
 1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
