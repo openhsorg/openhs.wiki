@@ -29,5 +29,7 @@
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 
+## User stories:
+1. [US1: Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) Plays video, photos and any material with your TV screen.
 
 :):)
