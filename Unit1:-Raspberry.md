@@ -1,4 +1,4 @@
 | First Header  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | ![Computer Unit](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true =50x) |
+| Content Cell  | ![Computer Unit](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw =50x) |
 | Content Cell  | Content Cell  |
