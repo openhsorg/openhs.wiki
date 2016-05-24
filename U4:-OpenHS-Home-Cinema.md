@@ -1,7 +1,7 @@
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|(https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="100">   | [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)|(https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/Tenda300.jpg?raw=true" height="100">   | Tenda USB dongle|
 
 ## 2. Hardware setup
