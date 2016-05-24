@@ -1,6 +1,9 @@
 #Welcome to OpenHS wiki.#
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
+## User stories:
+1. [Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) Plays video, photos and any material with your TV screen.
+
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
 2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
@@ -28,8 +31,5 @@
 3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
-
-## User stories:
-1. [US1: Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) Plays video, photos and any material with your TV screen.
 
 :):)
