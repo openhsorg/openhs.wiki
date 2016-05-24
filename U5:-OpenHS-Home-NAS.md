@@ -2,11 +2,12 @@
 | Picture  | Name |
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/ICY_BOX_IB-AC618_info_big.png?raw=true" height="100">   | [Icy box - USB 4.0 Hub](http://alza.cz)|
 
 
 ## 2. Hardware setup
 ### 2.1 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/U4_Assembly.png?raw=true" height="300" align="middle">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/U5_Assembly.png?raw=true" height="300" align="middle">
 
 1. Insert Raspberry into the box and plug-in pover adapter.
 2. Connect OpenHS Computer Unit with TV via HDMI cable.
