@@ -6,7 +6,7 @@
 2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
 ## Hardware Units:
-1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry)
+1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
 4. [OpenHS Sensor Unit - IQRF THLM] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit-IQRF-Room-THLM)
