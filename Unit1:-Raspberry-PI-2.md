@@ -8,4 +8,4 @@
 ## 2. Hardware setup
 
 ## 3. Software setup
-**[3.1 Setup Raspbian on Raspberry]** (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)
+**[3.1 Setup Raspbian on Raspberry] (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)**
