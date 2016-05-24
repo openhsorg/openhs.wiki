@@ -6,7 +6,7 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB| bla |
 
 ## 2. Hardware setup
-### [2.1 Assemble parts] 
+### 2.1 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="200"> 
 ## 3. Software setup
 ### [3.1 Setup Raspbian on Raspberry] (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)
