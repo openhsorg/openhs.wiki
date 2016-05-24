@@ -15,8 +15,8 @@
 7. [OpenHS Sensor Unit - IQRF Moisturize] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit---IQRF-Moisturize)
 8. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 
-## Examples:
-1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-Cinema-Example)
+## Applications:
+1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)
 2. [OpenHS Home NAS] (https://github.com/openhsorg/openhs/wiki/OpenHS-Home-NAS-Example)
 3. [Home meteostation with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
 4. [Garden Irrigation System] (https://github.com/openhsorg/openhs/wiki/Garden-Irrigation-System)
