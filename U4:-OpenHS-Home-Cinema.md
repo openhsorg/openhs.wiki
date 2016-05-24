@@ -1,8 +1,9 @@
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="100">   | [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)|(https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|
-
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="100">   | [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV.png?raw=true" height="100">   | TV set|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV_remote.jpg?raw=true" height="100">   | TV remote controller|
 
 ## 2. Hardware setup
 ### 2.1 Assemble parts
