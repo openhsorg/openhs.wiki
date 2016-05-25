@@ -12,7 +12,9 @@ Insert Raspberry into the box and plug-in pover adapter.
 ## 3. Software setup
 ### 3.1 Setup SD card
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
+
 Below are verified steps for Ubuntu 14.04:
+
 1. Download Raspbian image and unzip: [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)
 2. Create one FAT 32 partition on SD card
   * $ sudo gparted
