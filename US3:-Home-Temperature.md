@@ -1,4 +1,4 @@
-You want to have an one storage and ease access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
+I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
 
 ## Solutions:
 Following solutions fit the user story above.
