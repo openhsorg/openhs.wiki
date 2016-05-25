@@ -6,8 +6,7 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/ICY_BOX_IB-AC618_info_big.png?raw=true" height="100">   | [Icy box - USB 4.0 Hub](http://alza.cz)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/HDD_WD_FW890f1-06.jpg?raw=true" height="100">   | [External 3.5" HDD](http://alza.cz)|
 
-## 2. Hardware setup
-### 2.1 Assemble parts
+## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/U5_Assembly.png?raw=true" height="300" align="middle">
 
 1. Insert Raspberry into the box and plug-in pover adapter.
