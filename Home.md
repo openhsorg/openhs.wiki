@@ -21,10 +21,6 @@
 7. [OpenHS Sensor Unit - IQRF Moisturize] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit---IQRF-Moisturize)
 8. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
 
-## Applications:
-3. [Home meteostation with Arduino] (https://github.com/openhsorg/openhs/wiki/Temperature-&-Humidity-measurement-with-Arduino)
-4. [Garden Irrigation System] (https://github.com/openhsorg/openhs/wiki/Garden-Irrigation-System)
-
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
 2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
