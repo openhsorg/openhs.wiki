@@ -3,6 +3,7 @@
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="100">   | [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U7/U7_Assembly.png?raw=true" height="100">   | [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/tablet7.jpg?raw=true" height="100">   | [Tablet 7"](http://www.alza.cz)|
 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/U8_Assembly.png?raw=true" height="300" align="middle">
