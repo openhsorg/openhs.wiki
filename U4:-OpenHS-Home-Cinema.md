@@ -1,12 +1,12 @@
-## 1. List of components
+## 2. Hardware setup
+### 2.1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="100">   | [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV.png?raw=true" height="100">   | TV set|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV_remote.jpg?raw=true" height="100">   | TV remote controller|
 
-## 2. Hardware setup
-### 2.1 Assemble parts
+### 2.2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/U4_Assembly.png?raw=true" height="300" align="middle">
 
 1. Insert Raspberry into the box and plug-in pover adapter.
