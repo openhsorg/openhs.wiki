@@ -9,6 +9,3 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U12/U12_Assembly.png?raw=true" height="300" align="middle">
 
 ## 3. Software setup
-
-3. Open web browser an enter address: `http://localhost:7070/openhs`
-4. You see the OpenHS admin page
