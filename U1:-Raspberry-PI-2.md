@@ -12,9 +12,7 @@ Insert Raspberry into the box and plug-in pover adapter.
 ## 3. Software setup
 ### 3.1 Setup SD card
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
-Below are verified techniques.
-
-### Setup SD card on Ubuntu computer
+Below are verified steps for Ubuntu 14.04:
 1. Download Raspbian image and unzip: [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)
 2. Create one FAT 32 partition on SD card
   * $ sudo gparted
@@ -41,13 +39,13 @@ Below are verified techniques.
   * In dialogue drag and move right side of ext4 box till the end of the unallocated space
 7. Card is ready for your Raspberry Pi
 
-## After firs boot
+### 3.2 After firs boot
 1. Basic login is: pi:raspberry
 2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "boot_behaviour" section for setup always booting to GUI.
 3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
 4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
 
-## Run OpenHS setup script on the Raspberry. [Link there...](https://github.com/openhsorg/openhs/blob/master/computer_units/computer_unit_r/computer_unit_r_setup.sh)
+### 3.3 Run OpenHS setup script on the Raspberry. [Link there...](https://github.com/openhsorg/openhs/blob/master/computer_units/computer_unit_r/computer_unit_r_setup.sh)
   * Script will ask for new unit name, new user and login. User is set with admin privileges.
   * Script will update Raspberry
   * Script will setup basic software
