@@ -22,6 +22,7 @@
 ## OpenHS Units:
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
+3. [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)
 3. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
