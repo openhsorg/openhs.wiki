@@ -2,7 +2,7 @@
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## User stories:
-1. **[Home Cinema]** (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) You want to watch video, vacation photos and listen to the music on your TV or PC screen.
+1. **[Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema)** You want to watch video, vacation photos and listen to the music on your TV or PC screen.
 2. **[Data management]** (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) One storage and ease access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
 
 ## Architecture:
