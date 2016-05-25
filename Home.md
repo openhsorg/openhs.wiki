@@ -2,7 +2,7 @@
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## User stories:
-1. [Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) Plays video, photos and any material with your TV screen.
+1. [Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema) You want to watch video, vacation photos and listen to the music on your TV or PC screen.
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
