@@ -1,7 +1,7 @@
 ## 1 List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2](http://alza.cz)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U10/iqrf-tr-72da.png?raw=true" height="100">   | [Iqrf 72 DA](http://iqrf.com)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB|
 
