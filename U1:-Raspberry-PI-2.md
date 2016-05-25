@@ -10,4 +10,4 @@
 
 Insert Raspberry into the box and plug-in pover adapter.
 ## 3. Software setup
-### [2.1 Setup Raspbian on Raspberry] (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)
+### [3.1 Setup Raspbian on Raspberry] (https://github.com/openhsorg/openhs/wiki/Prepare-Raspberry-Pi-SD-card)
