@@ -1,4 +1,4 @@
-I want to look at video, pictures and play music...
+You want to watch video, vacation photos and listen to the music on your TV or PC screen.  You can sort them out in personal folders, you can setup access to folders.
 
 ## Solutions:
 1. [OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema) Plays video, music and shows photos with your TV screen.
