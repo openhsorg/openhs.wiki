@@ -5,7 +5,7 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U7/U7_Assembly.png?raw=true" height="100">   | [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)|
 
 ## 2 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/U5_Assembly.png?raw=true" height="300" align="middle">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/U8_Assembly.png?raw=true" height="300" align="middle">
 
 1. Insert Raspberry into the box and plug-in pover adapter.
 2. Connect OpenHS Computer Unit with TV via HDMI cable.
