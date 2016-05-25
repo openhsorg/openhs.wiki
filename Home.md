@@ -3,7 +3,7 @@
 
 ## What are you looking for:
 1. **[Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema)** You want to watch video, vacation photos and listen to the music on your TV or PC screen.
-2. **[Home Data Storage (NAS)] (https://github.com/openhsorg/openhs/wiki/US2:-Home-NAS)** One storage and ease access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
+2. **[Home Data Storage (NAS)] (https://github.com/openhsorg/openhs/wiki/US2:-Home-NAS)** One storage and easy access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
