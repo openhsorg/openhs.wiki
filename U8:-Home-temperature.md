@@ -1,7 +1,7 @@
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="100">   | [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U7/U7_Assembly.png?raw=true" height="100">   | [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)|
 
 ## 2 Assemble parts
