@@ -7,6 +7,6 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U11/8chan_relay.JPG?raw=true" height="100">   | 1 Channel Relay|
 
 ## 2 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U11/8chan_relay.JPG?raw=true" height="300">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U11/U11_Assembly.png?raw=true" height="300">
 
 ## 3. Software setup
