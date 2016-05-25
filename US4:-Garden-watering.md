@@ -1,4 +1,4 @@
-You want to have an one storage and ease access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
+I need watering system for my garden working automatically...
 
 ## Solutions:
 Following solutions fit the user story above.
