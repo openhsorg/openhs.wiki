@@ -11,7 +11,19 @@
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
 2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
 
-## Hardware Units:
+## Developers How To:
+1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
+2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
+3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
+3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
+4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
+
+## OpenHS Units:
+1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
+2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
+
+
 1. [OpenHS Computer Unit - Raspberry] (https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
 2. [OpenHS Computer Unit - Raspberry IQRF] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-IQRF)
 3. [OpenHS Computer Unit - Raspberry TV] (https://github.com/openhsorg/openhs/wiki/OpenHS-Computer-Unit---Raspberry-TV)
@@ -20,13 +32,5 @@
 6. [OpenHS Sensor Unit - IQRF 8Relay] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit-IQRF-8Relays)
 7. [OpenHS Sensor Unit - IQRF Moisturize] (https://github.com/openhsorg/openhs/wiki/OpenHS-Sensor-Unit---IQRF-Moisturize)
 8. [OpenHS Sensor Unit - Arduino USB-TH] (https://github.com/openhsorg/openhs/wiki/OpenHS-Arduino-Sensor-Unit---Temperature-&-Humidity)
-
-## Developers How To:
-1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
-2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
-3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
-3. [How to deploy OpenHS] (https://github.com/openhsorg/openhs/wiki/Product-deployment)
-4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
-5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 
 :):)
