@@ -9,6 +9,11 @@
 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/U8_Assembly.png?raw=true" height="300" align="middle">
-1. Connect Raspberry and Arduino 
+
+1. Connect Raspberry and Arduino via USB Arduino Cable 
 
 ## 3. Software setup
+1. Turn on Arduino
+2. Turn on Raspberry
+3. Turn on tablet
+4. Open browser in Tablet and type url: http://localhost:7070/meteo
