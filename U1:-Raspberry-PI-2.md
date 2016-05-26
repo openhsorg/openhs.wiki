@@ -1,5 +1,5 @@
 ## 1 Parameters
-1. Fully working Raspberry Pi with Raspbian
+1. Fully working Raspberry Pi with Raspbian OS
 2. Booting to GUI
 3. SSH enabled
 
