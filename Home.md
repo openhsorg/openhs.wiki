@@ -24,6 +24,15 @@
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
 3. [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)
 4. [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)
+5. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)
+6. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)
+7. [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)
+8. [U8: Home temperature](https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature)
+9. [U9: OpenHS Raspberry Relay Channel 8](https://github.com/openhsorg/openhs/wiki/U9:-OpenHS-Raspberry-Relay-Channel-8)
+10. [U10: IQRF Relay 1chan](https://github.com/openhsorg/openhs/wiki/U10:-IQRF-Relay-1chan)
+11. [U11: IQRF Relay 8 chanel](https://github.com/openhsorg/openhs/wiki/U11:-IQRF-Relay-8-chanel)
+12. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)
+13. [U13: Garden Watering](https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering)
 
 
 :):)
