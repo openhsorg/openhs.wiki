@@ -1,3 +1,5 @@
+Fully extensible home NAS based on Raspberry Pi and external hard disks.
+
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
