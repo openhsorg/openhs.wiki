@@ -1,5 +1,7 @@
 ## 1 Unit function
-1. adsds 
+1. Fully working Raspberry Pi with Raspbian
+2. Booting to GUI
+3. SSH enabled
 
 ## 1 List of components
 | Picture  | Name |
@@ -41,7 +43,7 @@ Below are verified steps for Ubuntu 14.04:
   * $ sync
   * Remove SD card
 6. Extend ext4 partition across whole card
-  * Inser SD card
+  * Insert SD card
   * $ sudo gparted
   * Select proper device and righ-click on "ext4" partition and select Resize/Move
   * In dialogue drag and move right side of ext4 box till the end of the unallocated space
