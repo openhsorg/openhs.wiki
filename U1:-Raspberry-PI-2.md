@@ -1,24 +1,21 @@
-## 1 Parameters
-1. Fully working Raspberry Pi with Raspbian OS
-2. Booting to GUI
-3. SSH enabled
+Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 
-## 2 List of components
+## 1 List of components
 | Picture  | Name |
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2](http://alza.cz)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB|
 
-## 3 Assemble parts
+## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="300">
 
 1. Assemble Raspberry into the box.
 2. Insert SD card.
 3. Plug-in power adapter.
 
-## 4. Software setup
-### 4.1 Setup SD card
+## 3. Software setup
+### 3.1 Setup SD card
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
 
 Below are verified steps for Ubuntu 14.04:
@@ -49,7 +46,7 @@ Below are verified steps for Ubuntu 14.04:
   * In dialogue drag and move right side of ext4 box till the end of the unallocated space
 7. Card is ready for your Raspberry Pi
 
-### 4.2 After firs boot
+### 3.2 After firs boot
 1. Basic login is: pi:raspberry
 2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "boot_behaviour" section for setup always booting to GUI.
 3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
