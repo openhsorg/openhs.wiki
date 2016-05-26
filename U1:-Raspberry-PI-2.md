@@ -8,7 +8,10 @@
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="300">
 
-Insert Raspberry into the box and plug-in pover adapter.
+1. Assemble Raspberry into the box.
+2. Insert SD card.
+3. Plug-in power adapter.
+
 ## 3. Software setup
 ### 3.1 Setup SD card
 Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
