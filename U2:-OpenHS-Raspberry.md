@@ -1,6 +1,7 @@
 ## 1. Functions
-1. sddd
-
+1. OpenHS computer unit based on Raspberry
+2. OpenHS core installed and working
+3. Unit is wifi connected to home router
 
 ## 1. List of components
 | Picture  | Name |
