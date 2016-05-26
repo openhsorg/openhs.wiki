@@ -1,6 +1,6 @@
 ## 1. Functions
 1. OpenHS computer unit based on Raspberry
-2. OpenHS core installed and working
+2. Installed openHS core
 3. Unit is wifi connected to home router
 
 ## 2. List of components
