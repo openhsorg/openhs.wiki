@@ -1,3 +1,7 @@
+## 1. Functions
+1. sddd
+
+
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
