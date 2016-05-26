@@ -3,7 +3,7 @@
 2. Booting to GUI
 3. SSH enabled
 
-## 1 List of components
+## 2 List of components
 | Picture  | Name |
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2](http://alza.cz)|
