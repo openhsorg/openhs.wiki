@@ -1,4 +1,4 @@
-## 1 Unit function
+## 1 Parameters
 1. Fully working Raspberry Pi with Raspbian
 2. Booting to GUI
 3. SSH enabled
