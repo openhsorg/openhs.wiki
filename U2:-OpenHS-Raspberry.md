@@ -8,7 +8,9 @@
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="300" align="middle">
 
-Insert Raspberry into the box and plug-in pover adapter.
+1. Use [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) unit.
+2. Plig in ConnectIT USB dongle.
+
 ## 3. Software setup
 ### 3.1 Install OpenHS on the module
 1. Turn on Raspberry
