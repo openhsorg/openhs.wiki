@@ -25,6 +25,7 @@
 11. [U11: IQRF Relay 8 chanel](https://github.com/openhsorg/openhs/wiki/U11:-IQRF-Relay-8-chanel)
 12. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)
 13. [U13: Garden Watering](https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering)
+14. [U14: IQRF THLM Sensor](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-THLM-Sensor)
 
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
