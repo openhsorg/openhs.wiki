@@ -1,3 +1,5 @@
+Plays video, music and shows photos with your TV screen.
+
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
