@@ -15,7 +15,7 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 ## 3. Software modules
 | SW module | Version | Remarks |
 | ------------- | ------------- | ------------- |
-| OpenHS core | latest | Link to installation script |
+| OpenHS core | latest | [Link to setup script...](https://github.com/openhsorg/openhs/tree/master/hardware_units/computer_unit_r) |
 
 ## 3. Software setup
 ### 3.1 Install OpenHS on the module
