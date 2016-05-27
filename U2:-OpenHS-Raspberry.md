@@ -28,5 +28,6 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 4. You see the OpenHS admin page
 
 ## 5. Links
-1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
-1. [OpenHS Software Core Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
+1. [OpenHS Home](https://github.com/openhsorg/openhs/wiki)
+2. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
+3. [OpenHS Software Core Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
