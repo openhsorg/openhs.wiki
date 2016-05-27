@@ -26,3 +26,7 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
   * Script will setup basic software
 3. Open web browser an enter address: `http://localhost:7070/openhs`
 4. You see the OpenHS admin page
+
+## 5. Links
+1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
+1. [OpenHS Software Core Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
