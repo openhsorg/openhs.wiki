@@ -13,7 +13,9 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 2. Plig in ConnectIT USB dongle.
 
 ## 3. Software modules
-
+| SW module | Version | Remarks |
+| ------------- | ------------- | ------------- |
+| OpenHS core | latest | Link to installation script |
 
 ## 3. Software setup
 ### 3.1 Install OpenHS on the module
