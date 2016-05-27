@@ -10,7 +10,7 @@
 
 2. **[Home Data Storage (NAS)] (https://github.com/openhsorg/openhs/wiki/US2:-Home-NAS)** One storage and easy access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Room%20Temp%20Icon.png?raw=true" height="50" align="left">
 
 3. **[Home temperature] (https://github.com/openhsorg/openhs/wiki/US3:-Home-Temperature)** I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
 
