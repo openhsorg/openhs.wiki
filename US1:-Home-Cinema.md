@@ -1,4 +1,4 @@
-<img align="middle" src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="100">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="100">
 
 You want to watch video, vacation photos and listen to the music on your TV or PC screen.  You can sort them out in personal folders, you can setup access to folders.
 
