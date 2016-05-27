@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HDD.jpg?raw=true" height="100">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HDD.jpg?raw=true" height="100" align="left">
 
 I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
 
