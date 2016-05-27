@@ -1,3 +1,5 @@
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="100">
+
 I need watering system for my garden working automatically...
 
 ## Solutions:
