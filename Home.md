@@ -13,6 +13,9 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
 
 3. **[Home temperature] (https://github.com/openhsorg/openhs/wiki/US3:-Home-Temperature)** I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
+
 4. **[Garden watering] (https://github.com/openhsorg/openhs/wiki/US4:-Garden-watering)** I need watering system for my garden working automatically...
 
 ## Architecture:
