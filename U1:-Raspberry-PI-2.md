@@ -5,7 +5,7 @@ Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2 Model B](http://alza.cz)||
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case||
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB|1mA|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB|1mA, micro USB|
 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="300">
