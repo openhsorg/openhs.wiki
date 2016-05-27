@@ -5,7 +5,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
 
 1. **[Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema)** You want to watch video, vacation photos and listen to the music on your TV or PC screen.
-
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
 
 2. **[Home Data Storage (NAS)] (https://github.com/openhsorg/openhs/wiki/US2:-Home-NAS)** One storage and easy access from any devices. Control accesses by privileges, solving RAID, disk checking and other NAS capabilities.
