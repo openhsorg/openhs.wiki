@@ -21,7 +21,7 @@
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
-2. [OpenHS Core SW Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
+2. [OpenHS Software Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
 
 ## OpenHS Units:
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
