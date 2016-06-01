@@ -2,6 +2,10 @@
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## Working applications:
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
+
+**[Media Availability] (https://github.com/openhsorg/openhs/wiki/Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to.
+
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="50" align="left">
 
 **[Home Cinema] (https://github.com/openhsorg/openhs/wiki/US1:-Home-Cinema)** You want to watch video, vacation photos and listen to the music on your TV or PC screen.
