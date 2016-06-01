@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="100" align="left">
 
-I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to. Regardless I'm inside or outside house or on my way home.
+I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to. Regardless I'm inside or outside house or on my way to home. I have to be able to find out anything I need.
 
 
 ## Solutions:
