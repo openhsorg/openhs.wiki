@@ -1,6 +1,6 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeCinema.jpg?raw=true" height="100" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="100" align="left">
 
-You want to watch video, vacation photos and listen to the music on your TV or PC screen.  You can sort them out in personal folders, you can setup access to folders.
+I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to.
 
 ## Solutions:
 Following solutions fit the user story above.
