@@ -2,6 +2,7 @@
 
 I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to. Regardless I'm inside or outside house.
 
+
 ## Solutions:
 Following solutions fit the user story above.
 
