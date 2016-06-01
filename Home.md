@@ -4,7 +4,7 @@
 ##We solve 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
-**[Media Availability] (https://github.com/openhsorg/openhs/wiki/US1:-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to. Regardless I'm inside or outside house or on my way to home. I have to be able to find out anything I need and insert anything I need.
+**[Media Availability] (https://github.com/openhsorg/openhs/wiki/US1:-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Room%20Temp%20Icon.png?raw=true" height="50" align="left">
 
