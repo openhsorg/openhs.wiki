@@ -8,7 +8,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="50" align="left">
 
-**[Information Availability] (https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)** I want to get any information about my house anywhere and anytime I need. Information like temperature, consumption, flow, level of supplies, performance of house etc. Also history of these parameters is required.
+**[Information Availability] (https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)** I want to get any information about my house anywhere and anytime I need...
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
 
