@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="100" align="left">
 
-I need watering system for my garden working automatically...
+Save my work around garden and allow better outcomes.
 
 ## Solutions:
 Following solutions fit the user story above.
