@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="100" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="100" align="left">
 
 I want to get any information about my house anywhere and anytime I need. Information like temperature, consumption, flow, level of supplies etc.  
 
