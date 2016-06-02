@@ -8,7 +8,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Room%20Temp%20Icon.png?raw=true" height="50" align="left">
 
-**[Home temperature] (https://github.com/openhsorg/openhs/wiki/US3:-Home-Temperature)** I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
+**[Information Availability] (https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true)** I need to know temperature in rooms, temperature in garage, cellar, outside temperature and more...
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
 
