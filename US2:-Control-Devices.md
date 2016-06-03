@@ -7,5 +7,9 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.2: Socket Control:** Time profile setup for each socket in the house. Just for general purpose.
 
+**US2.3: Outside lights control:** Turn on/off and status of each light. Sleep mode.
+
+**US2.4: Inside lights control:** Turn on/off and status of each light. Sleep mode.
+
 ## Solutions:
 No solution, we're working on it....
