@@ -11,5 +11,7 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.4: Inside lights control:** Turn on/off and status of each light. Sleep mode.
 
+**US2.5: Garage doors control:** Classical on/off via phone or control device. Signal status of doors.
+
 ## Solutions:
 No solution, we're working on it....
