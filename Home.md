@@ -42,6 +42,7 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="50" align="left">
 
 **[Security Awareness] (https://github.com/openhsorg/openhs/wiki/US6:-Security-Awareness)**  Monitoring of persons and pets inside and outside home...
+<br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/safety.jpg?raw=true" height="50" align="left">
 
