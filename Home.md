@@ -17,6 +17,7 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
 
 **[Garden Care] (https://github.com/openhsorg/openhs/wiki/US4:-Garden-care)**  Save my work around garden and allow better outcomes.
+<br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
 
