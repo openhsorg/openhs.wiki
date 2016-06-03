@@ -5,7 +5,7 @@ Monitoring of persons and pets inside and outside home.
 
 **US6.1: Cameras System:** Cameras initiated by move detection making record available via Internet.
 
-**US6.1: Position Monitoring:** Monitoring of persons and pets inside and outside home.
+**US6.2: Position Monitoring:** Monitoring of persons and pets inside and outside home.
 
 
 ## Solutions:
