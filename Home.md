@@ -5,10 +5,12 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
 **[Media Availability] (https://github.com/openhsorg/openhs/wiki/US1:-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
+<br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/control_symbol.png?raw=true" height="50" align="left">
 
 **[Control Devices] (https://github.com/openhsorg/openhs/wiki/US2:-Control-Devices)** I want to control any device in my surroundings very natural and easy way...
+<br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="50" align="left">
 
@@ -47,6 +49,7 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/safety.jpg?raw=true" height="50" align="left">
 
 **[Safety] (https://github.com/openhsorg/openhs/wiki/US6:-Security-Awareness)**  Monitoring of persons and pets inside and outside home...
+<br><br>
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
