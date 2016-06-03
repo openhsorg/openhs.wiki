@@ -23,5 +23,11 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.10: Outside door locking:** Lock/unlock of entrance gate or doors. Providing status.
 
+**US2.11: Retention water tank control:** Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water.
+
+**US2.12: Circular hot water pump:** Depending on the people being in house the circulation of hot water between boiler and bathrooms should be initiated.
+
+**US2.13: Smoke chamber control:** Maintenance of proper temperature, alarm of outer-limit temperature.
+
 ## Solutions:
 No solution, we're working on it....
