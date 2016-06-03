@@ -19,5 +19,7 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
 
+**US2.9: Water control:** Start, stop and measurement of water distribution.
+
 ## Solutions:
 No solution, we're working on it....
