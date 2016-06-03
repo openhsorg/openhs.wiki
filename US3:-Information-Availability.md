@@ -7,6 +7,9 @@ I want to get any information about my house anywhere and anytime I need. Inform
 1. [OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature) Measurement of one room temperature with Arduino.
 2. [OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature) Measurement of one room temperature with Arduino.
 
+***
+
+
 
 **US 3.2 Home bell:** Intelligent bell. Detection of person at doors and announcement it without need to push the bell.
 
