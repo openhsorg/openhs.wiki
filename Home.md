@@ -6,6 +6,10 @@
 
 **[Media Availability] (https://github.com/openhsorg/openhs/wiki/US1:-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
 
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/control_symbol.png?raw=true" height="50" align="left">
+
+**[Control Devices] (https://github.com/openhsorg/openhs/wiki/US2:-Control-Devices)** I want to control any device in my surroundings very natural and easy way...
+
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="50" align="left">
 
 **[Information Availability] (https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)** I want to get any information about my house anywhere and anytime I need...
