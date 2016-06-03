@@ -2,6 +2,7 @@
 
 I want to get any information about my house anywhere and anytime I need. Information like temperature, consumption, flow, level of supplies, performance of house etc. Also history of these parameters is required.  
 
+# US3.1 Temperature information: Info
 
 ## Solutions:
 Following solutions fit the user story above.
