@@ -3,6 +3,7 @@
 Makes energy from natural sources...
 <br>
 <br>
+<br>
 
 ## Solutions:
 Following solutions fit the user story above.
