@@ -24,14 +24,28 @@
 **[Energy Factory] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
 <br><br>
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/energy_factory.png?raw=true" height="50" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/goods_management.jpg?raw=true" height="50" align="left">
 
 **[Goods Management] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
 <br><br>
 
-<img src="https://github.com/openhsorg/openhs_documents/raw/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
+
+**[Time Monitoring] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
+<br><br>
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/messaging.png?raw=true" height="50" align="left">
+
+**[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
+<br><br>
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="50" align="left">
 
 **[Security Awareness] (https://github.com/openhsorg/openhs/wiki/US6:-Security-Awareness)**  Monitoring of persons and pets inside and outside home...
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/safety.jpg?raw=true" height="50" align="left">
+
+**[Safety] (https://github.com/openhsorg/openhs/wiki/US6:-Security-Awareness)**  Monitoring of persons and pets inside and outside home...
 
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
