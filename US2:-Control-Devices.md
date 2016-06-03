@@ -21,5 +21,7 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.9: Water control:** Start, stop and measurement of water distribution.
 
+**US2.10: Outside door locking:** Lock/unlock of entrance gate or doors. Providing status.
+
 ## Solutions:
 No solution, we're working on it....
