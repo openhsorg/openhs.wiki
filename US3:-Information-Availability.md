@@ -4,6 +4,8 @@ I want to get any information about my house anywhere and anytime I need. Inform
 
 **US 3.1 Temperature information:** Information about temperature rooms, outside temperature and frost outside.
 
+**US 3.2 Home bell:** Intelligent bell.
+
 ## Solutions:
 Following solutions fit the user story above.
 
