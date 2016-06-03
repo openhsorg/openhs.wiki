@@ -7,6 +7,8 @@ Monitoring of persons and pets inside and outside home.
 
 **US6.2: Position Monitoring:** Monitoring of persons and pets inside and outside home.
 
+**US6.3: Weather alarm:** Coming storms, tornados and another dangers.
+
 
 ## Solutions:
 Following solutions fit the user story above.
