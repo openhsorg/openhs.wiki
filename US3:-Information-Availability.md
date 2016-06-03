@@ -9,9 +9,9 @@ I want to get any information about my house anywhere and anytime I need. Inform
 
 ***
 
-
-
 **US 3.2 Home bell:** Intelligent bell. Detection of person at doors and announcement it without need to push the bell.
+
+***
 
 **US 3.3 Open window monitoring:** Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window.
 
