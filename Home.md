@@ -23,6 +23,10 @@
 
 **[Energy Factory] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
 
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
+
+**[Security Awareness] (https://github.com/openhsorg/openhs/wiki/US6:-Security-Awareness)**  Monitoring of persons and pets inside and outside home...
+
 ## Architecture:
 1. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
 2. [OpenHS Software Core Architecture] (https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
