@@ -13,5 +13,11 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.5: Garage doors control:** Classical on/off via phone or control device. Signal status of doors.
 
+**US2.6: Venetian blind or shutters control:** General control, time profile, light or shine detection. Automatic setup based on shine approach.
+
+**US2.7: Home appliance start/stop and time profiles:** Washing machine, oven, stove, etc..  Emergency stop.
+
+**US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
+
 ## Solutions:
 No solution, we're working on it....
