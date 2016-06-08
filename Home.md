@@ -33,7 +33,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
 
-**[Time Monitoring] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
+**[Time Monitoring] (https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)**  Takes care of any reminders, time information, alarms and time  related tasks. This also takes care of any appliance maintenance periods, pets meals, etc...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/messaging.png?raw=true" height="50" align="left">
