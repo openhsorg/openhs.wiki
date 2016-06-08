@@ -16,8 +16,3 @@ Control of solar panels making energy, its distribution, storing and consumption
 Control, storage and use of electrical power.
 
 ***
-
-## Solutions:
-Following solutions fit the user story above.
-
-1. [OpenHS Garden Watering] (https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering) Fully extensible home NAS based on Raspberry Pi and external hard disks.
