@@ -48,7 +48,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/safety.jpg?raw=true" height="50" align="left">
 
-**[Safety] (https://github.com/openhsorg/openhs/wiki/US7:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
+**[Safety] (https://github.com/openhsorg/openhs/wiki/US10:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
 
 ## Architecture:
