@@ -5,11 +5,11 @@ Detection and reporting via Internet and GSM and alarm.
 
 ***
 
-**US7.1: Gas Detection:** Detect gas in house.
+**US10.1: Gas Detection:** Detect gas in house.
 
 ***
 
-**US7.2: Water Leak Detection:** Monitoring of persons and pets inside and outside home.
+**US10.2: Water Leak Detection:** Monitoring of persons and pets inside and outside home.
 
 ***
 
