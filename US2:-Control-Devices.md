@@ -19,23 +19,40 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 **US2.4: Inside lights control:** Turn on/off and status of each light. Sleep mode.
 
+***
+
 **US2.5: Garage doors control:** Classical on/off via phone or control device. Signal status of doors.
+
+***
 
 **US2.6: Venetian blind or shutters control:** General control, time profile, light or shine detection. Automatic setup based on shine approach.
 
+***
+
 **US2.7: Home appliance start/stop and time profiles:** Washing machine, oven, stove, etc..  Emergency stop.
+
+***
 
 **US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
 
+***
+
 **US2.9: Water control:** Start, stop and measurement of water distribution.
+
+***
 
 **US2.10: Outside door locking:** Lock/unlock of entrance gate or doors. Providing status.
 
+***
+
 **US2.11: Retention water tank control:** Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water.
+
+***
 
 **US2.12: Circular hot water pump:** Depending on the people being in house the circulation of hot water between boiler and bathrooms should be initiated.
 
+***
+
 **US2.13: Smoke chamber control:** Maintenance of proper temperature, alarm of outer-limit temperature.
 
-## Solutions:
-No solution, we're working on it....
+***
