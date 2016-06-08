@@ -38,7 +38,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/messaging.png?raw=true" height="50" align="left">
 
-**[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
+**[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US8:-Voice-&-Video-Messaging)**  Record voice & video messages and delivery or reply anywhere and anytime...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="50" align="left">
