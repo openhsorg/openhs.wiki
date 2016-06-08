@@ -28,7 +28,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/goods_management.jpg?raw=true" height="50" align="left">
 
-**[Goods Management] (https://github.com/openhsorg/openhs/wiki/US5:-Energy-Factory)**  Makes energy from natural sources...
+**[Goods Management] (https://github.com/openhsorg/openhs/wiki/US6:-Goods-Management)**  Makes energy from natural sources...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
