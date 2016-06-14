@@ -24,3 +24,7 @@ Home information system with iPad as an user interface on the wall or fridge.
 2. Turn on Raspberry
 3. Turn on tablet
 4. Open browser in Tablet and type url: http://localhost:7070/meteo
+
+## 5. Manual
+1. iPAd user interface
+
