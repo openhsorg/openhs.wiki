@@ -18,7 +18,8 @@ So how can OpenHS lying on your desk looks like? There is a picture:
 We develop this system for people (let's call them 'the user'). So it's a highly important to define their needs and develop them to specific achievable requirements. The picture shows a principle of simple tree: 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
 
-## Unit Ecosystem
+## Units Development
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
 
 ## Software Architecture
 
