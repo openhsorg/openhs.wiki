@@ -2,17 +2,15 @@
 
 ![Systems Architecture](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Hardware_Concept.png?raw=true)
 
-The OpenHS is a set of **Hardware Units** (small computers) connected via home wifi. The number of these units is not limited, you can connect one, two, or more units based on your needs.  Each unit has connected **Sensor Unit** (for measurement), **Action Unit** (for turning on/of) or any other **Periphery** (TV, disc, boiler, etc..). Sensor units can be connected directly via cable (USB, wire) or via radio mesh.
+The OpenHS is a set of **Hardware Units** (small computers) connected via home wifi. The number of these units is not limited, you can connect one, two, or more units based on your needs.  Each unit has connected **Sensor Unit** (for measurement), **Action Unit** (for turning on/of) or any other **Periphery** (TV, disc, boiler, etc..). Sensor units can be connected directly via cable (USB, wire) or via radio mesh. The picture shows an example of the system.
 
-An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...) just simply via Internet Browser displaying any interface you need. One of many examples is meteostation display.
+![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
+
+An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...) via Internet Browser displaying any interface you need. One of many examples is meteostation display.
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo_UI.png?raw=true" height="400" align="left">
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="400">
-
-<br><br>
-So how can OpenHS lying on your desk looks like? There is a picture:
-![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
 
 ## Requirements Development
 We develop this system for people (let's call them 'the user'). So it's a highly important to define their needs and develop them to specific achievable requirements. The picture shows a principle of simple tree: 
