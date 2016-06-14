@@ -26,5 +26,5 @@ Home information system with iPad as an user interface on the wall or fridge.
 4. Open browser in Tablet and type url: http://localhost:7070/meteo
 
 ## 5. Manual
-1. iPAd user interface
+1. iPad user interface
 
