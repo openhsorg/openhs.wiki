@@ -16,7 +16,7 @@ So how can OpenHS lying on your desk looks like? There is a picture:
 
 ## Requirements Development
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true" height="450">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
 
 ## Unit Ecosystem
 
