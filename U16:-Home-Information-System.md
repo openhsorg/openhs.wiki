@@ -1,4 +1,3 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/HomeTemp.jpg?raw=true" height="300" align="middle">
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
