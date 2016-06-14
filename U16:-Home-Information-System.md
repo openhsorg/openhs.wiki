@@ -17,8 +17,6 @@ Home information system with iPad as an user interface on the wall or fridge.
 ## 3 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Assembly.png?raw=true" height="300" align="middle">
 
-1. Connect [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry) with [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor) unit via Arduino USB cable.
-
 ## 4. Software setup
 1. Turn on Arduino
 2. Turn on Raspberry
