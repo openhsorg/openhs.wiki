@@ -3,7 +3,7 @@ Home information system with iPad as an user interface on the wall or fridge.
 ## 1. Related to User Stories
 
 1. [US 3.1 Temperature information](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)
-1. [US7: Time Monitoring](https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)
+1. [US 7: Time Monitoring](https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)
 
 ## 2. List of components
 | Picture  | Name |
