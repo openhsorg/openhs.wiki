@@ -6,7 +6,7 @@ Home information system with iPad as an user interface on the wall or fridge.
 1. [US 7: Time Monitoring](https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)
 
 ## 2. List of components
-| Picture  | Name | Pcs | Price |
+| Picture  | Name | Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/raw/master/wiki_images/Units/U12/U12_Assembly.png?raw=true" height="100">   | [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)|1||
 |  <img src="https://github.com/openhsorg/openhs_documents/raw/master/wiki_images/Units/U14/U14_Assembly.png?raw=true" height="100">   | [U14: IQRF THLM Sensor](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-THLM-Sensor)|5||
