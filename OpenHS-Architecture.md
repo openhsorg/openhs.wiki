@@ -19,7 +19,7 @@ We develop this system for people (let's call them 'the user'). So it's a highly
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
 
 ## Units Development
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units_Development.png?raw=true">
 
 ## Software Architecture
 
