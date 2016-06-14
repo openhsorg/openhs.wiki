@@ -70,6 +70,7 @@
 13. [U13: Garden Watering](https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering)
 14. [U14: IQRF THLM Sensor](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-THLM-Sensor)
 15. [U15: IQRF Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Moisturize)
+16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
