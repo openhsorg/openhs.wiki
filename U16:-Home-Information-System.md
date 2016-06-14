@@ -8,7 +8,7 @@ Home information system with iPad as an user interface on the wall or fridge.
 ## 2. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="100">   | [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)|
+|  <img src="https://github.com/openhsorg/openhs_documents/raw/master/wiki_images/Units/U12/U12_Assembly.png?raw=true" height="100">   | [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)|
 |  <img src="https://github.com/openhsorg/openhs_documents/raw/master/wiki_images/Units/U14/U14_Assembly.png?raw=true" height="100">   | [U14: IQRF THLM Sensor](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-THLM-Sensor)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/ipadmini4.png?raw=true" height="100" align="middle">   | [iPad Mini 4](https://www.alza.cz/ipad-mini-4-s-retina-displejem-16gb-wifi-gold-d3027567.htm?catid=18857174)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/WallFridgeMounter.jpg?raw=true" height="100">   | [Wall/Fridge mounter](http://www.dockem.com/Koala-iPad-Wall-Mount-p/20006.htm)|
