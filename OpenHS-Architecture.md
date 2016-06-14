@@ -8,7 +8,7 @@ An **User Interface** is done via any your device connected to wifi (PC, noteboo
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo_UI.png?raw=true" height="400" align="left">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="400" align="right">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="400" align="left">
 
 So how can OpenHS lying on your desk looks like? There is a picture:
 ![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
