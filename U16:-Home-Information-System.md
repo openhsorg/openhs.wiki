@@ -19,6 +19,7 @@ Home information system with iPad as an user interface on the wall or fridge.
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Assembly.png?raw=true" height="300" align="middle">
 
 ## 4. Software setup
+TBD How to install software...
 
 ## 5. Manual
 1. iPad user interface
