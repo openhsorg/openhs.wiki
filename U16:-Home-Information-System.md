@@ -1,11 +1,11 @@
 Home information system with iPad as an user interface on the wall or fridge.
 
-**Related to Following User Stories:**
+## 1. Related to User Stories
 
 1. [US 3.1 Temperature information](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)
 1. [US7: Time Monitoring](https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)
 
-## 1. List of components
+## 2. List of components
 | Picture  | Name |
 | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="100">   | [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)|
@@ -14,12 +14,12 @@ Home information system with iPad as an user interface on the wall or fridge.
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/WallFridgeMounter.jpg?raw=true" height="100">   | [Wall/Fridge mounter](http://www.dockem.com/Koala-iPad-Wall-Mount-p/20006.htm)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Download.png?raw=true" height="100">   | [OpenHS Software](https://github.com/openhsorg/openhs/tree/6ad3990cbac0e524ef73fdd26430cc9e43ed0cf9)|
 
-## 2 Assemble parts
+## 3 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U8/U8_Assembly.png?raw=true" height="300" align="middle">
 
 1. Connect [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry) with [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor) unit via Arduino USB cable.
 
-## 3. Software setup
+## 4. Software setup
 1. Turn on Arduino
 2. Turn on Raspberry
 3. Turn on tablet
