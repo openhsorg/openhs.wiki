@@ -6,9 +6,9 @@ The OpenHS is a set of **Hardware Units** (small computers) connected via home w
 
 An **User Interface** is done via any your device connected to wifi (PC, notebook, tablet, phone, etc...) just simply via Internet Browser displaying any interface you need. One of many examples is meteostation display.
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo_UI.png?raw=true" height="500" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo_UI.png?raw=true" height="400" align="left">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="500" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="400" align="left">
 
 <br><br>
 So how can OpenHS lying on your desk looks like? There is a picture:
