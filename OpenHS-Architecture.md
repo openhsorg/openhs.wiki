@@ -9,6 +9,16 @@ An **User Interface** is done via any your device connected to wifi (PC, noteboo
 So how can OpenHS lying on your desk looks like? There is a picture:
 ![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
 
-Lets's continue to **OpenHS software** [Architecture page](https://github.com/openhsorg/openhs/wiki/OpenHS-Core-Architecture)
+### Software Architecture
+
+OpenHS core software are Java based OSGi modules installed on Computer Units. 
+
+There are some repositories based on the kind of modules:
+* [Core modules](https://github.com/openhsorg/openhs/tree/master/modules)
+* [Application modules (anything what is not core)](https://github.com/openhsorg/openhs_apps)
+
+####Core Software Architecture####
+
+![https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Architecture/Component_diagram.png?raw=true](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Architecture/Component_diagram.png?raw=true)
 
 
