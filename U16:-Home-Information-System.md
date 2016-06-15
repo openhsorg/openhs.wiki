@@ -1,4 +1,5 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Prototype.png?raw=true" height="300">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/OpenHS_Home_Info.png?raw=true" height="300">
 
 Home information system with iPad as an user interface on the wall or fridge.
 
