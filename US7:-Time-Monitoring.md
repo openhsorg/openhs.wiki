@@ -9,5 +9,7 @@ Takes care of any reminders, time information, alarms and time  related tasks. T
 
 **US 7.1: Measure cooking time:** I just need to know how long I'm cooking a meal.
 
+1. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System) Home information system with iPad as an user interface on the wall or fridge.
+
 ***
 
