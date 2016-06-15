@@ -6,3 +6,8 @@ Takes care of any reminders, time information, alarms and time  related tasks. T
 <br>
 
 ***
+
+**US 7.1: Measure cooking time:** I just need to know how long I'm cooking a meal.
+
+***
+
