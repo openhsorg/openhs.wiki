@@ -4,7 +4,7 @@ OpenHS is a bunch of **Computer Units** connected via wifi to home router. These
 
 ![Systems Architecture](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Hardware_Concept.png?raw=true)
 
-Computer units have connected **Sensor/Action Units** performing simple tasks (measurement, switching, etc..) or other **Peripheries** like printers, TV, boilers and so on. These devices are connected via cable (USB, wire) or via radio mesh.
+Computer units have connected **Sensor/Action Units** performing simple tasks (measurement, switching, etc..) or other **Peripheries** like printers, TV, boilers and so on. All these devices are connected via cable (USB, wire) or via radio mesh.
 
 ![OpenHS](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Components.png?raw=true)
 
