@@ -1,9 +1,8 @@
+#Welcome to OpenHS wiki.#
+**OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## OpenHS Concept & Architecture:
 1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
-
-#Welcome to OpenHS wiki.#
-**OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ##User Stories 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
