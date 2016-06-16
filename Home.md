@@ -1,3 +1,7 @@
+
+## OpenHS Concept & Architecture:
+1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
+
 #Welcome to OpenHS wiki.#
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
@@ -50,9 +54,6 @@
 
 **[Safety] (https://github.com/openhsorg/openhs/wiki/US10:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
-
-## OpenHS Concept & Architecture:
-1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
 
 ## OpenHS Units:
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
