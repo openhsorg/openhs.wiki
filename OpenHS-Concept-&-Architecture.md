@@ -1,6 +1,6 @@
 ## OpenHS Concept
 
-OpenHS is a bunch of **Computer Units** connected via wifi to home router. These units are small computers (RaspberryPi, Beaglebone, Bannana...) performing basic logic and Internet access. 
+OpenHS is a bunch of **Computer Units** connected via wifi to home router. These units are small computers (RaspberryPi, Beaglebone, Bannana...) performing any logic and Internet access. 
 
 ![Systems Architecture](https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Hardware_Concept.png?raw=true)
 
