@@ -3,9 +3,9 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 ## 1. List of components
 | Picture  | Name | Parameters | Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)||||
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/WIFI_mini_connectIT.jpg?raw=true" height="100">   | ConnectIT USB dongle| WiFi USB 802.11b/g/n, 150 Mb/s, USB 2.0 |||
-| Sum | | | | |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)||| 80 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/WIFI_mini_connectIT.jpg?raw=true" height="100">   | ConnectIT USB dongle| WiFi USB 802.11b/g/n, 150 Mb/s, USB 2.0 || 10 |
+| Sum | | | | 90 |
 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="300" align="middle">
