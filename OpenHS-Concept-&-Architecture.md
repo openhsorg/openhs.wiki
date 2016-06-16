@@ -1,4 +1,4 @@
-# OpenHS Concept
+## OpenHS Concept
 
 OpenHS is a bunch of **Computer Units** connected via wifi to home router. These units are small computers (RaspberryPi, Beaglebone, Bannana...) performing any logic and Internet access. 
 
@@ -24,7 +24,7 @@ To ensure fast and growing development of prototypes we came up with a system of
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units_Development.png?raw=true">
 OpenHS units you can see on our Wiki home page in section [OpenHS Units](https://github.com/openhsorg/openhs/wiki)
 
-# Software Architecture
+## Software Architecture
 
 OpenHS core software is based on Java OSGi modules and runs on each Computer Unit. We distinguish "Core Modules" running on each unit and "Application Modules" running where is this module needed.
 
