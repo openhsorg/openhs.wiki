@@ -19,7 +19,7 @@ We develop this system for people (let's call them users). So it's a highly impo
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Requirements_Development.png?raw=true">
 Requirements tree you can see on our Wiki home page in section [User Stories](https://github.com/openhsorg/openhs/wiki)
 
-## Units Development
+##Units Development
 To ensure fast and growing development of prototypes we came up with a system of units development that enables a reuse of units into new evolution. Existing prototype can be always reused in any new prototype.
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units_Development.png?raw=true">
 OpenHS units you can see on our Wiki home page in section [OpenHS Units](https://github.com/openhsorg/openhs/wiki)
