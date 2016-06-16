@@ -1,4 +1,3 @@
-#Welcome to OpenHS wiki.#
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
 ## OpenHS Concept & Architecture:
