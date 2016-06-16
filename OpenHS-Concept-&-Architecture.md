@@ -1,9 +1,7 @@
 ##### Table of Contents  
-[Headers](##Software Architecture)  
+[Headers](#software-architecture)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a name="headers"/>
-## Headers
 
 ## OpenHS Concept
 
