@@ -24,10 +24,11 @@ OpenHS units you can see on our Wiki home page in section [OpenHS Units](https:/
 
 ## Software Architecture
 
-OpenHS core software is based on Java OSGi modules and runs on each Computer Unit.
+OpenHS core software is based on Java OSGi modules and runs on each Computer Unit. We distinguish "Core Modules" running on each unit and "Application Modules" running where is this module needed.
 
 Our repositories:
 * [OpenHS Core Modules](https://github.com/openhsorg/openhs/tree/master/modules)
 * [OpenHS Application Modules (anything what is not core)](https://github.com/openhsorg/openhs_apps)
 
+Scheme of OpenHS Core Modules:
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Architecture/Component_diagram.png?raw=true" height="600">
