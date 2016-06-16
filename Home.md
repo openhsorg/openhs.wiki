@@ -1,8 +1,5 @@
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
-## OpenHS Concept & Architecture:
-1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
-
 ##User Stories 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
@@ -70,6 +67,9 @@
 14. [U14: IQRF THLM Sensor](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-THLM-Sensor)
 15. [U15: IQRF Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Moisturize)
 16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
+
+## OpenHS Concept & Architecture:
+1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
 
 ## Developers How To:
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
