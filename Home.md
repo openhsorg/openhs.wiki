@@ -1,6 +1,6 @@
 **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
 
-##User Stories 
+## OpenHS User Stories 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
 **[Media Availability] (https://github.com/openhsorg/openhs/wiki/US1:-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
