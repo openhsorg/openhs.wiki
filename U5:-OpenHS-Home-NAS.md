@@ -63,6 +63,8 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  At the end of the file add:
 
  <code>$ UUID="number" /mnt/NAS1 ntfs-3g rw,defaults 0 0 </code><br>
- <code>$ UUID=<number> /mnt/NAS2 ntfs-3g rw,defaults 0 0 </code><br>
- <code>$ UUID=<number> /mnt/NAS3 ntfs-3g rw,defaults 0 0 </code><br>
- <code>$ UUID=<number> /mnt/NAS4 ntfs-3g rw,defaults 0 0 </code><br>
+ <code>$ UUID="number" /mnt/NAS2 ntfs-3g rw,defaults 0 0 </code><br>
+ <code>$ UUID="number" /mnt/NAS3 ntfs-3g rw,defaults 0 0 </code><br>
+ <code>$ UUID="number" /mnt/NAS4 ntfs-3g rw,defaults 0 0 </code><br>
+
+ The "number" has to be replaced with proper disk UUID.
