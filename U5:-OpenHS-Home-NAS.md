@@ -51,10 +51,10 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  <code>$ sudo blkid </code>
 
-or
+ or
 
  <code>$ sudo fdisk -l </code> 
 
-or
+ or
 
  <code>$ ls -l /dev/disk/by-uuid/</code>
