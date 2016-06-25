@@ -81,8 +81,15 @@ In the [xrdp1] section, it is possible to set a default username and passwo
 Adduser will also create a home directory for the new user at '/home/username'. 
 After that you can give them sudo privileges by editing the sudoers file…
 <br><code> sudo visudo</code>
+
 Use the cursor keys to navigate to the line below the entry for pi and copy it exactly, but use your new username instead of pi.
 <br><code> pi    ALL=(ALL) ALL</code>
 <br><code> john  ALL=(ALL) ALL</code>
-Leave the pi entry there for now. This part of the sudoers file should look something like this, although on different installations the users may be different.Once done, you need to save the sudoers file. This is done with CTRL+O, then CTRL+X. You will see something like this…
+Leave the pi entry there for now. This part of the sudoers file should look something like this, although on different installations the users may be different.Once done, you need to save the sudoers file. This is done with CTRL+O, then CTRL+X.
+Now, before we remove the pi username, we need to make sure that the new username you just created is working properly and with sudo privileges. First you’ll have to logout of your pi account.
+<br><code> logout</code>
+Then login again using your new username and password…
+<br><code> login</code>
+One way to test your new account has sudo access is to attempt to edit the sudoers file…
+sudo visudo
 
