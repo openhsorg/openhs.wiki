@@ -80,7 +80,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
  
-You also need to add the following section of code to smb.conf:
+You also need to add the following section of code to smb.conf below Share Definitions section:
 
 [pihome]
    <br>comment= Pi Home
@@ -93,7 +93,7 @@ You also need to add the following section of code to smb.conf:
    <br>public=no
    <br>valid users = pi
 
-Scroll down smb.conf until you see a section called Share Definitions, and add this code there. The path should point to the drive or folder that you want to share. I've set 'only guest' and 'public' to 'no' so that Samba prompts for a password when I visit the folder that I've shared. This means that when I'm using a Windows PC, I can login to the shared folders on my Pi, and I'll have the same read/write permissions that user pi has.
+The path should point to the drive or folder that you want to share. Please don't use spaces in the name in brackets.
 
 Now type this command in a terminal, and enter pi's password twice:
 
