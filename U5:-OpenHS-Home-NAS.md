@@ -29,7 +29,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 ### 3.2 Configure Software
 1. Time delay for external HDD loading
 
- <code> $ sudo nano /boot/cmdline.txt</code>
+ <code>$ sudo nano /boot/cmdline.txt</code>
 
  Add at the end on line:  rootdelay=5
 
