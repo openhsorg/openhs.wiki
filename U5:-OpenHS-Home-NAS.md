@@ -21,6 +21,11 @@ This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/ope
 <br><code>sudo apt-get update</code>
 <br><code>sudo apt-get install ntfs-3g</code>
 
+2. Samba
+<br><code>$ sudo apt-get install samba samba-common-bin</code>
+
+Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
+
 ### 3.2 Run OpenHS
 1. Turn on Raspberry
 2. On any your device connected to local net open web browser an enter address: `http://localhost:7070/openhs`
