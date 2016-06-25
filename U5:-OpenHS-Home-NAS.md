@@ -58,3 +58,13 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  or
 
  <code>$ ls -l /dev/disk/by-uuid/</code>
+
+4. Add automatic mouting
+
+ <code>$ sudo nano /etc/fstab </code>
+
+ At the end of the file add:
+
+ <code>$ UUID=<number> /mnt/WD1 ntfs-3g rw,defaults 0 0 </code>
+ <code>$ … </code>
+ <code>$ … </code>
