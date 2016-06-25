@@ -68,3 +68,27 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ UUID="number" /mnt/NAS4 ntfs-3g rw,defaults 0 0 </code><br>
 
  The "number" has to be replaced with proper disk UUID. After restart you should see in folders /mnt/NASx your     external disks.
+
+5. Configure SAMBA to provide external disks in network
+
+ <code>$ sudo leafpad /etc/samba/smb.conf &</code>
+
+ Find the entries for workgroup and wins support, and set them up as follows:
+ workgroup = your_workgroup_name
+ wins support = yes
+ The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
+ You also need to add the following section of code to smb.conf:
+
+[pihome]
+   comment= Pi Home
+   path=/home/pi
+   browseable=Yes
+   writeable=Yes
+   only guest=no
+   create mask=0777
+   directory mask=0777
+   public=no
+   valid users = pi
+
+Scroll down smb.conf until you see a section called Share Definitions, and add this code there. The path should point to the drive or folder that you want to share. I've set 'only guest' and 'public' to 'no' so that Samba prompts for a password when I visit the folder that I've shared. This means that when I'm using a Windows PC, I can login to the shared folders on my Pi, and I'll have the same read/write permissions that user pi has.
+
