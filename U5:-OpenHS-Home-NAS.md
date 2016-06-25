@@ -80,9 +80,9 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
  
-You also need to add the following section of code to smb.conf below Share Definitions section:
+ You also need to add the following section of code to smb.conf below Share Definitions section:
 
-[pihome]
+ [pihome]
    <br>comment= Pi Home
    <br>path=/mnt/NAS3/Data/Video
    <br>browseable=Yes
@@ -93,9 +93,22 @@ You also need to add the following section of code to smb.conf below Share Defin
    <br>public=no
    <br>valid users = pi
 
-The path should point to the drive or folder that you want to share. Please don't use spaces in the name in brackets.
+ The path should point to the drive or folder that you want to share. Please don't use spaces in the name in  brackets.
 
-Now type this command in a terminal, and enter pi's password twice:
+ Now type this command in a terminal, and enter pi's password twice:
 
-<code>$ smbpasswd -a pi</code>
+ <code>$ smbpasswd -a pi</code>
+
+6. Connect external folders pernamently from clients (your PC, laptop, etc...)
+
+ Setup remote disks at client
+
+ Check if the disc are available via server connection: smb://192.168.1.x/ and get their addresses  (//192.168.1.x/Disk1)
+
+ Then connect pernamently:
+
+ <code>$ sudo gedit /etc/fstab</code>
+
+ insert line:
+ //192.168.1.x/Disk1 /mnt/old cifs username=login,password=pasword,uid=65534,gid=65534,file_mode=0777,dir_mode=0777,iocharset=utf8, 0 0
 
