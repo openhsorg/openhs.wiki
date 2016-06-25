@@ -47,5 +47,14 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ sudo mkdir /mnt/NAS4</code>
  <code>$ sudo chmod 775 /mnt/NAS4</code>
 
+3. Check disks and their UUIDs
 
+ <code>$ sudo blkid </code>
 
+or
+
+ <code>$ sudo fdisk -l </code> 
+
+or
+
+ <code>$ ls -l /dev/disk/by-uuid/</code>
