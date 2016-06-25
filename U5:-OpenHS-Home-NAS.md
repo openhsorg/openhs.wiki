@@ -36,14 +36,11 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 2. Folders where to mount your external HDDs (example of 4th disks):
 
  <code>$ sudo mkdir /mnt/NAS1</code>
- <code>$ sudo chmod 775 /mnt/NAS1</code>
-
+ <code>$ sudo chmod 775 /mnt/NAS1</code><br>
  <code>$ sudo mkdir /mnt/NAS2</code>
- <code>$ sudo chmod 775 /mnt/NAS2</code>
-
+ <code>$ sudo chmod 775 /mnt/NAS2</code><br>
  <code>$ sudo mkdir /mnt/NAS3</code>
- <code>$ sudo chmod 775 /mnt/NAS3</code>
-
+ <code>$ sudo chmod 775 /mnt/NAS3</code><br>
  <code>$ sudo mkdir /mnt/NAS4</code>
  <code>$ sudo chmod 775 /mnt/NAS4</code>
 
