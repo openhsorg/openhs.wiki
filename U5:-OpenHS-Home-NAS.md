@@ -75,7 +75,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  Find the entries for workgroup and wins support, and set them up as follows:
 
- <br>workgroup = your_workgroup_name
+ workgroup = your_workgroup_name
  <br>wins support = yes
 
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
