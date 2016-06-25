@@ -75,7 +75,6 @@ The Remote Desktop Protocol has three encryption levels: low, medium and high. L
 In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
 
 ### 3.5 Add and delete users
-
 <br><code> sudo adduser username</code>
 
 Adduser will also create a home directory for the new user at '/home/username'. 
