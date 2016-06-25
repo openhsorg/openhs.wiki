@@ -74,10 +74,13 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ sudo leafpad /etc/samba/smb.conf &</code>
 
  Find the entries for workgroup and wins support, and set them up as follows:
+
  workgroup = your_workgroup_name
  wins support = yes
+
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
- You also need to add the following section of code to smb.conf:
+ 
+You also need to add the following section of code to smb.conf:
 
 [pihome]
    comment= Pi Home
