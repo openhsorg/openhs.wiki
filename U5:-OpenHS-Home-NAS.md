@@ -26,7 +26,12 @@ This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/ope
 
 Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
 
-### 3.2 Run OpenHS
-1. Turn on Raspberry
+### 3.2 Configure Software
+1. Time delay for external HDD loading
+
+<br><code>sudo nano /boot/cmdline.txt</code>
+
+Add at the end on line:  rootdelay=5
+
 2. On any your device connected to local net open web browser an enter address: `http://localhost:7070/openhs`
 3. You see the OpenHS admin page
