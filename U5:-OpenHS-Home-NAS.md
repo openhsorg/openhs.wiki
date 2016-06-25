@@ -18,6 +18,7 @@ Fully extensible home NAS based on Raspberry Pi and external hard disks.
 This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2#3-software-setup)
 ### 3.1 Install Additional software
 1. NTFS
+<br><command>sudo apt-get update</command>
 <br><command>sudo apt-get install ntfs-3g</command>
 ### 3.2 Run OpenHS
 1. Turn on Raspberry
