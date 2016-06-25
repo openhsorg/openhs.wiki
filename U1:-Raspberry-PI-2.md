@@ -56,7 +56,7 @@ Below are verified steps for Ubuntu 14.04:
 
 ### 3.3 Update system
 1. Run commands:
-<command> sudo apt-get -y update
+<code> sudo apt-get -y update
           apt-get -y upgrade
-          rpi-update <command/>
+          rpi-update </code>
 
