@@ -56,12 +56,17 @@ Below are verified steps for Ubuntu 14.04:
 
 ### 3.3 Update system
 1. Run commands:
-<br><code> sudo apt-get -y update</code>
-<br><code> apt-get -y upgrade</code>
+<br><code> sudo apt-get update</code>
+<br><code> apt-get upgrade</code>
 <br><code> rpi-update </code>
-2. Restart
+2. Restart...
 
-### 3.4 Add and delete users
+### 3.4 Next software
+1. XRDP for remote control
+<br><code> sudo apt-get install xrdp</code>
+<br><code> sudo apt-get update</code>
+
+### 3.5 Add and delete users
 
 
 
