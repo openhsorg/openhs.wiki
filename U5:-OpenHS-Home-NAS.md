@@ -44,8 +44,8 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ sudo mkdir /mnt/NAS3</code>
  <code>$ sudo chmod 775 /mnt/NAS3</code>
 
- <code>$ sudo mkdir /mnt/NAS3</code>
- <code>$ sudo chmod 775 /mnt/NAS3</code>
+ <code>$ sudo mkdir /mnt/NAS4</code>
+ <code>$ sudo chmod 775 /mnt/NAS4</code>
 
 
 
