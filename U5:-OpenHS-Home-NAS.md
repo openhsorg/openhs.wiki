@@ -15,7 +15,7 @@ Fully extensible home NAS based on Raspberry Pi and external hard disks.
 2. Connect OpenHS Computer Unit with TV via HDMI cable.
 
 ## 3. Software setup
-This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
+This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2#3-software-setup)
 ### 3.1 Install OpenHS on the module
 ### 3.2 Run OpenHS
 1. Turn on Raspberry
