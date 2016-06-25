@@ -98,6 +98,7 @@ sudo visudo
 
 You want to delete any account just logg into the new user account you just created, and typing…
 <br><code>sudo deluser pi</code> 
+
 You don’t have to, but if you want to remove the /home/pi directory as well, use…
 <br><code>sudo deluser -remove-home pi</code>
 
