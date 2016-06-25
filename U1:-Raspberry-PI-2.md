@@ -52,4 +52,11 @@ Below are verified steps for Ubuntu 14.04:
 2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "boot_behaviour" section for setup always booting to GUI.
 3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
 4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
+5. Restart...
+
+### 3.3 Update system
+1. Run commands:
+<command> sudo apt-get -y update
+          apt-get -y upgrade
+          rpi-update <command/>
 
