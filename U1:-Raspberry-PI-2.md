@@ -59,4 +59,9 @@ Below are verified steps for Ubuntu 14.04:
 <br><code> sudo apt-get -y update</code>
 <br><code> apt-get -y upgrade</code>
 <br><code> rpi-update </code>
+2. Restart
+
+### 3.4 Add and delete users
+
+
 
