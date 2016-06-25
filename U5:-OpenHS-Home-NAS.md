@@ -110,5 +110,6 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ sudo gedit /etc/fstab</code>
 
  insert line:
+
  //192.168.1.x/Disk1 /mnt/old cifs username=login,password=pasword,uid=65534,gid=65534,file_mode=0777,dir_mode=0777,iocharset=utf8, 0 0
 
