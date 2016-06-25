@@ -84,7 +84,7 @@ You also need to add the following section of code to smb.conf:
 
 [pihome]
    <br>comment= Pi Home
-   <br>path=/home/pi
+   <br>path=/mnt/NAS3/Data/Video
    <br>browseable=Yes
    <br>writeable=Yes
    <br>only guest=no
@@ -94,4 +94,7 @@ You also need to add the following section of code to smb.conf:
    <br>valid users = pi
 
 Scroll down smb.conf until you see a section called Share Definitions, and add this code there. The path should point to the drive or folder that you want to share. I've set 'only guest' and 'public' to 'no' so that Samba prompts for a password when I visit the folder that I've shared. This means that when I'm using a Windows PC, I can login to the shared folders on my Pi, and I'll have the same read/write permissions that user pi has.
+
+Now type this command in a terminal, and enter pi's password twice:
+<code>$ smbpasswd -a pi</code>
 
