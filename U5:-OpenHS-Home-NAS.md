@@ -47,13 +47,9 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 3. Check disks and their UUIDs
 
  <code>$ sudo blkid </code>
-
  or
-
  <code>$ sudo fdisk -l </code> 
-
  or
-
  <code>$ ls -l /dev/disk/by-uuid/</code>
 
 4. Add automatic mouting
