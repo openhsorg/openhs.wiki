@@ -33,4 +33,19 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  Add at the end on line:  rootdelay=5
 
+2. Folders where to mount your external HDDs (example of 4th disks):
+
+ <code>$ sudo mkdir /mnt/NAS1</code>
+ <code>$ sudo chmod 775 /mnt/NAS1</code>
+
+ <code>$ sudo mkdir /mnt/NAS2</code>
+ <code>$ sudo chmod 775 /mnt/NAS2</code>
+
+ <code>$ sudo mkdir /mnt/NAS3</code>
+ <code>$ sudo chmod 775 /mnt/NAS3</code>
+
+ <code>$ sudo mkdir /mnt/NAS3</code>
+ <code>$ sudo chmod 775 /mnt/NAS3</code>
+
+
 
