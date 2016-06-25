@@ -66,7 +66,7 @@ Below are verified steps for Ubuntu 14.04:
 <br><code> sudo apt-get update</code>
 <br><code> sudo apt-get install xrdp</code>
 
-1.1 Config XRDP
+2. Config XRDP
 
 <br><code> sudo nano /etc/xrdp/xrdp.ini</code>
 
