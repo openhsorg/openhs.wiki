@@ -20,6 +20,7 @@ This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/ope
 1. NTFS
 <br><command>sudo apt-get update</command>
 <br><command>sudo apt-get install ntfs-3g</command>
+
 ### 3.2 Run OpenHS
 1. Turn on Raspberry
 2. On any your device connected to local net open web browser an enter address: `http://localhost:7070/openhs`
