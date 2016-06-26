@@ -3,7 +3,9 @@
 | Picture  | Name | Parameters | pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2 Model B](https://www.raspberrypi.org/)||| 60 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case||| 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/Tenda300.jpg?raw=true" height="100">   | Tenda USB dongle|||15|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | Power Cable mini USB|1mA, micro USB|| 10 |
 | Sum | | | | 75 |
 
 ### 1.2 Assemble parts
