@@ -15,5 +15,5 @@ Insert Raspberry into the box and plug-in pover adapter.
 ## 2. Software setup
 ### 2.1 Install OpenELEC
 Install OpenELEC on Raspberry - [detail instructions here...](http://openelec.tv/get-openelec)
-## 3. Software Setup
+### 2.2 Setup software
 
