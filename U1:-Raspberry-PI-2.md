@@ -68,14 +68,15 @@ Below are verified steps for Ubuntu 14.04:
 
 2. Config XRDP
 
-<br><code> sudo nano /etc/xrdp/xrdp.ini</code>
+<code> sudo nano /etc/xrdp/xrdp.ini</code>
 
 The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
 The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
 In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
 
 ### 3.5 Add and delete users
-<br><code> sudo adduser username</code>
+
+<code> sudo adduser username</code>
 
 Adduser will also create a home directory for the new user at '/home/username'. 
 After that you can give them sudo privileges by editing the sudoers file…
