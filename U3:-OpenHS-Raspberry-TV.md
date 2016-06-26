@@ -3,7 +3,8 @@
 | Picture  | Name | Parameters | pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2 Model B](https://www.raspberrypi.org/)||| 60 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/Tenda300.jpg?raw=true" height="100">   | Tenda USB dongle||||
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/Tenda300.jpg?raw=true" height="100">   | Tenda USB dongle|||15|
+| Sum | | | | 75 |
 
 ### 1.2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="300" align="middle">
