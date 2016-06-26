@@ -13,8 +13,7 @@
 
 Insert Raspberry into the box and plug-in pover adapter.
 ## 2. Software setup
-### 2.1 Install OpenHS on the module
-### 2.2 Run OpenHS
-1. Turn on Raspberry
-2. On any your device connected to local net open web browser an enter address: `http://localhost:7070/openhs`
-3. You see the OpenHS admin page
+### 2.1 Install OpenELEC
+Install OpenELEC on Raspberry - [detail instructions here...](http://openelec.tv/get-openelec)
+## 3. Software Setup
+
