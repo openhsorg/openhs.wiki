@@ -1,3 +1,4 @@
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Prototype.jpg?raw=true" height="300">
 Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 
 ## 1 List of components
