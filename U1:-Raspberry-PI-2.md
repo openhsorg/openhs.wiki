@@ -54,9 +54,9 @@ Below are verified steps for Ubuntu 14.04:
 Connect keyboard, mouse and monitor to your Raspberry pi and start it.
 
 1. Basic login is: pi:raspberry
-2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Boot Options" section for setup always booting to GUI.
-3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
-4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
+2. Run config: [$ sudo raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Boot Options" section for setup always booting to GUI.
+3. Run config: [$ sudo raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
+4. Run config: [$ sudo raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
 5. Restart...
 7. Turn on Wifi (need login to your home router)
 
