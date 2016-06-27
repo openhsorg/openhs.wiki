@@ -144,3 +144,38 @@ Once you have rebooted your Pi, all other computers on your network should see i
  The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
 The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
 In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
+
+3. Samba
+<br><code>$ sudo apt-get install samba samba-common-bin</code>
+
+Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
+
+4. Configure SAMBA to provide external disks in network
+
+ <code>$ sudo leafpad /etc/samba/smb.conf &</code>
+
+ Find the entries for workgroup and wins support, and set them up as follows:
+
+ workgroup = your_workgroup_name
+ <br>wins support = yes
+
+ The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
+ 
+ You also need to add the following section of code to smb.conf below Share Definitions section:
+
+ [mydisc]
+   <br>comment= My disc
+   <br>path=/home/my_disc
+   <br>browseable=Yes
+   <br>writeable=Yes
+   <br>only guest=no
+   <br>create mask=0777
+   <br>directory mask=0777
+   <br>public=no
+   <br>valid users = pi
+
+ The path should point to the drive or folder that you want to share. Please don't use spaces in the name in  brackets.
+
+ Now type this command in a terminal, and enter pi's password twice:
+
+ <code>$ smbpasswd -a pi</code>
