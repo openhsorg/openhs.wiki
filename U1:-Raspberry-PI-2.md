@@ -61,7 +61,7 @@ Connect keyboard, mouse and monitor to your Raspberry pi and start it.
 7. Turn on Wifi (need login to your home router)
 8. Instal XRDP software for remote access
 
-<br><code> sudo apt-get update</code>
+<code> sudo apt-get update</code>
 <br><code> sudo apt-get install xrdp</code>
 
 9. Config XRDP only if needed
