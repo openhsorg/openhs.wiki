@@ -20,7 +20,7 @@ Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 
 ## 3. Software setup
 ### 3.1 Setup SD card
-Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
+This chapter has to be done on any external computer. Generally use instruction there: [https://www.raspberrypi.org/documentation/installation/installing-images/](https://www.raspberrypi.org/documentation/installation/installing-images/)
 
 Below are verified steps for Ubuntu 14.04:
 
@@ -51,11 +51,26 @@ Below are verified steps for Ubuntu 14.04:
 7. Card is ready for your Raspberry Pi
 
 ### 3.2 After firs boot
+Connect keyboard, mouse and monitor to your Raspberry pi and start it.
+
 1. Basic login is: pi:raspberry
 2. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Boot Options" section for setup always booting to GUI.
 3. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Expand filesystem" to enable large SD CARD accessible.
 4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
 5. Restart...
+7. Turn on Wifi (need login to your home router)
+8. Instal XRDP software for remote access
+
+<br><code> sudo apt-get update</code>
+<br><code> sudo apt-get install xrdp</code>
+
+9. Config XRDP only if needed
+
+<code> sudo nano /etc/xrdp/xrdp.ini</code>
+
+The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
+The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
+In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
 
 ### 3.3 Update system
 1. Run commands:
@@ -64,20 +79,7 @@ Below are verified steps for Ubuntu 14.04:
 <br><code> rpi-update </code>
 2. Restart...
 
-### 3.4 Next software
-1. XRDP for remote control
-<br><code> sudo apt-get update</code>
-<br><code> sudo apt-get install xrdp</code>
-
-2. Config XRDP
-
-<code> sudo nano /etc/xrdp/xrdp.ini</code>
-
-The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
-The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
-In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
-
-### 3.5 Add and delete users
+### 3.4 Add and delete users
 
 <code> sudo adduser username</code>
 
@@ -105,7 +107,7 @@ You want to delete any account just logg into the new user account you just crea
 You don’t have to, but if you want to remove the /home/pi directory as well, use…
 <br><code>sudo deluser -remove-home pi</code>
 
-### 3.6 Change password
+### 3.5 Change password
 
 When logged in as the pi user you can change your password with the passwd command.
 Enter <code>passwd</code> on the command line and hit Enter. You'll be prompted to enter your current password to authenticate, and then asked for a new password. Hit Enter on completion and you'll be asked to confirm it. Note that no characters will be displayed while entering your password. Once you've correctly confirmed, you'll be shown a success message (passwd: password updated successfully) and the new password will be in effect immediately.If your user has sudo permissions, you can change another user's password with passwd proceeded by the user's username, e.g. sudo passwd bob will allow you to set the user bob's password, and then some additional optional values for the user such as their name. Just hit Enter to skip each of these options.
