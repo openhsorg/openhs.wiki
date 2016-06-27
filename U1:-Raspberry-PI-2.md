@@ -72,6 +72,8 @@ The file is divided into different sections, each marked by a name in square bra
 The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
 In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
 
+10. Shut down and all following steps can be done remotely via XRDP...
+
 ### 3.3 Update system
 1. Run commands:
  <br><code>$ sudo apt-get update</code>
