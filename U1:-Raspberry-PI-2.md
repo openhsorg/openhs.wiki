@@ -83,7 +83,7 @@ In the [xrdp1] section, it is possible to set a default username and passwo
 
 2. Restart...
 
- <br><code>$ sudo reboot </code>
+ <code>$ sudo reboot </code>
 
 ### 3.4 Add and delete users
 
