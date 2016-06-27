@@ -59,20 +59,16 @@ Connect keyboard, mouse and monitor to your Raspberry pi and start it.
 4. Run config: [$ raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) and select "Advanced Options" for SSH enable and more...
 5. Restart...
 7. Turn on Wifi (need login to your home router)
-8. Instal XRDP software for remote access
 
- <code>$ sudo apt-get update</code>
- <br><code>$ sudo apt-get install xrdp</code>
+The following steps can be done remotely via SSH. For login please do:
 
-9. Config XRDP only if needed
+ <code>$ ssh pi@raspberry</code>
+ <br> or
+ <br><code>$ ssh pi@"ip address"</code> 
 
- <code>$ sudo nano /etc/xrdp/xrdp.ini</code>
+Then enter passwor for this account. You should see in your remote terminal prompt of raspberry:
 
- The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
-The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
-In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
-
-10. Shut down and all following steps can be done remotely via XRDP...
+ <code>pi@raspberry:~ $</code> 
 
 ### 3.3 Update system
 1. Run commands:
@@ -133,3 +129,18 @@ Find the line starting with 127.0.0.1, and change the name following it to your 
 Once you have rebooted your Pi, all other computers on your network should see it with the new hostname.  On the Pi itself, you can check your hostname by issuing the following command in a terminal window:
 
 <code>$ hostname</code>
+
+### 3.6 Useful software
+
+1. Instal XRDP software for remote access
+
+ <code>$ sudo apt-get update</code>
+ <br><code>$ sudo apt-get install xrdp</code>
+
+2. Config XRDP only if needed
+
+ <code>$ sudo nano /etc/xrdp/xrdp.ini</code>
+
+ The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
+The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
+In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
