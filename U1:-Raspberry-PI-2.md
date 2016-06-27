@@ -78,8 +78,8 @@ In the [xrdp1] section, it is possible to set a default username and passwo
 1. Run commands:
 
  <code>$ sudo apt-get update</code>
- <br><code>$ apt-get upgrade</code>
- <br><code>$ rpi-update </code>
+ <br><code>$ sudo apt-get upgrade</code>
+ <br><code>$ sudo rpi-update </code>
 
 2. Restart...
 
