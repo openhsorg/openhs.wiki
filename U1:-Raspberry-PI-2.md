@@ -61,12 +61,12 @@ Connect keyboard, mouse and monitor to your Raspberry pi and start it.
 7. Turn on Wifi (need login to your home router)
 8. Instal XRDP software for remote access
 
-<code> sudo apt-get update</code>
-<br><code> sudo apt-get install xrdp</code>
+ <code>$ sudo apt-get update</code>
+ <br><code>$ sudo apt-get install xrdp</code>
 
 9. Config XRDP only if needed
 
-<code> sudo nano /etc/xrdp/xrdp.ini</code>
+ <code>$ sudo nano /etc/xrdp/xrdp.ini</code>
 
 The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
 The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
@@ -74,22 +74,22 @@ In the [xrdp1] section, it is possible to set a default username and passwo
 
 ### 3.3 Update system
 1. Run commands:
-<br><code> sudo apt-get update</code>
-<br><code> apt-get upgrade</code>
-<br><code> rpi-update </code>
+ <br><code>$ sudo apt-get update</code>
+ <br><code>$ apt-get upgrade</code>
+ <br><code>$ rpi-update </code>
 2. Restart...
 
 ### 3.4 Add and delete users
 
-<code> sudo adduser username</code>
+ <code>$ sudo adduser username</code>
 
 Adduser will also create a home directory for the new user at '/home/username'. 
 After that you can give them sudo privileges by editing the sudoers file…
-<br><code> sudo visudo</code>
+ <br><code>$ sudo visudo</code>
 
 Use the cursor keys to navigate to the line below the entry for pi and copy it exactly, but use your new username instead of pi.
-<br><code> pi    ALL=(ALL) ALL</code>
-<br><code> john  ALL=(ALL) ALL</code>
+ <br><code> pi    ALL=(ALL) ALL</code>
+ <br><code> john  ALL=(ALL) ALL</code>
 
 Leave the pi entry there for now. This part of the sudoers file should look something like this, although on different installations the users may be different.Once done, you need to save the sudoers file. This is done with CTRL+O, then CTRL+X.
 Now, before we remove the pi username, we need to make sure that the new username you just created is working properly and with sudo privileges. First you’ll have to logout of your pi account.
@@ -102,10 +102,10 @@ One way to test your new account has sudo access is to attempt to edit the sudoe
 sudo visudo
 
 You want to delete any account just logg into the new user account you just created, and typing…
-<br><code>sudo deluser pi</code> 
+<br><code>$ sudo deluser pi</code> 
 
 You don’t have to, but if you want to remove the /home/pi directory as well, use…
-<br><code>sudo deluser -remove-home pi</code>
+<br><code>$ sudo deluser -remove-home pi</code>
 
 ### 3.5 Change password
 
