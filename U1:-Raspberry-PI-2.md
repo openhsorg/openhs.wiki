@@ -76,41 +76,43 @@ In the [xrdp1] section, it is possible to set a default username and passwo
 
 ### 3.3 Update system
 1. Run commands:
- <br><code>$ sudo apt-get update</code>
+
+ <code>$ sudo apt-get update</code>
  <br><code>$ apt-get upgrade</code>
  <br><code>$ rpi-update </code>
+
 2. Restart...
 
 ### 3.4 Add and delete users
 
  <code>$ sudo adduser username</code>
 
-Adduser will also create a home directory for the new user at '/home/username'. 
+ Adduser will also create a home directory for the new user at '/home/username'. 
 After that you can give them sudo privileges by editing the sudoers file…
  <br><code>$ sudo visudo</code>
 
-Use the cursor keys to navigate to the line below the entry for pi and copy it exactly, but use your new username instead of pi.
+ Use the cursor keys to navigate to the line below the entry for pi and copy it exactly, but use your new  username instead of pi.
  <br><code> pi    ALL=(ALL) ALL</code>
  <br><code> john  ALL=(ALL) ALL</code>
 
-Leave the pi entry there for now. This part of the sudoers file should look something like this, although on different installations the users may be different.Once done, you need to save the sudoers file. This is done with CTRL+O, then CTRL+X.
+ Leave the pi entry there for now. This part of the sudoers file should look something like this, although on different installations the users may be different.Once done, you need to save the sudoers file. This is done with CTRL+O, then CTRL+X.
 Now, before we remove the pi username, we need to make sure that the new username you just created is working properly and with sudo privileges. First you’ll have to logout of your pi account.
 <br><code> logout</code>
 
-Then login again using your new username and password…
+ Then login again using your new username and password…
 <br><code> login</code>
 
-One way to test your new account has sudo access is to attempt to edit the sudoers file…
+ One way to test your new account has sudo access is to attempt to edit the sudoers file…
 sudo visudo
 
-You want to delete any account just logg into the new user account you just created, and typing…
+ You want to delete any account just logg into the new user account you just created, and typing…
 <br><code>$ sudo deluser pi</code> 
 
-You don’t have to, but if you want to remove the /home/pi directory as well, use…
+ You don’t have to, but if you want to remove the /home/pi directory as well, use…
 <br><code>$ sudo deluser -remove-home pi</code>
 
 ### 3.5 Change password
 
-When logged in as the pi user you can change your password with the passwd command.
+ When logged in as the pi user you can change your password with the passwd command.
 Enter <code>passwd</code> on the command line and hit Enter. You'll be prompted to enter your current password to authenticate, and then asked for a new password. Hit Enter on completion and you'll be asked to confirm it. Note that no characters will be displayed while entering your password. Once you've correctly confirmed, you'll be shown a success message (passwd: password updated successfully) and the new password will be in effect immediately.If your user has sudo permissions, you can change another user's password with passwd proceeded by the user's username, e.g. sudo passwd bob will allow you to set the user bob's password, and then some additional optional values for the user such as their name. Just hit Enter to skip each of these options.
 
