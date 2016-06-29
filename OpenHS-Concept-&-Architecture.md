@@ -14,11 +14,6 @@ An **User Interface** is done via any your device connected to wifi (PC, noteboo
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/openhsorg_web_images/OpenHS_Meteo2_UI.png?raw=true" height="400">
 
-##Units Development
-To ensure fast and growing development of prototypes we came up with a system of units development that enables a reuse of units into new evolution. Existing prototype can be always reused in any new prototype.
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units_Development.png?raw=true">
-OpenHS units you can see on our Wiki home page in section [OpenHS Units](https://github.com/openhsorg/openhs/wiki#openhs-units)
-
 ## Software Architecture
 
 OpenHS core software is based on Java OSGi modules and runs on each Computer Unit. We distinguish "Core Modules" running on each unit and "Application Modules" running where is this module needed.
