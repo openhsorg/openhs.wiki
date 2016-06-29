@@ -1,6 +1,6 @@
 ## OpenHS User Stories 
 
-[Principle how to create and maintain these user stories...](https://github.com/openhsorg/openhs/wiki/Requirements-Development) 
+Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development) 
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
