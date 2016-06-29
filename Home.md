@@ -52,7 +52,7 @@ Principle how to create and maintain these user stories [you can find there...](
 <br><br>
 
 ## OpenHS Units:
-Principle how to develop, maintain and reuse existing units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
+Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)
