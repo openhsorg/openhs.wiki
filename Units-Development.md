@@ -7,6 +7,6 @@ To ensure fast and growing development of prototypes we came up with a system of
 
 ---
 
-->![The full list of OpenHS Units](https://github.com/openhsorg/openhs/wiki#openhs-units)<-
+->[The full list of OpenHS Units](https://github.com/openhsorg/openhs/wiki#openhs-units)<-
 
 ---
