@@ -5,4 +5,6 @@ To ensure fast and growing development of prototypes we came up with a system of
 2. Unit can be built from scratch or from existing units
 3. You cannot modify existing unit if you're not its author. Each modification of existing unit leads to new unit!
 
-OpenHS units you can see on our Wiki home page in section [OpenHS Units](https://github.com/openhsorg/openhs/wiki#openhs-units)
+---
+
+[The full list of OpenHS Units](https://github.com/openhsorg/openhs/wiki#openhs-units)
