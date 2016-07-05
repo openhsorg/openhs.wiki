@@ -12,8 +12,7 @@
 
 And update file this way:
 
-<code>
-# Place your local configuration in /etc/mosquitto/conf.d/
+<code> # Place your local configuration in /etc/mosquitto/conf.d/
 #
 # A full description of the configuration file is at
 # /usr/share/doc/mosquitto/examples/mosquitto.conf.example
@@ -24,7 +23,6 @@ persistence true
 persistence_location /var/lib/mosquitto/
 
 log_dest topic
-
 
 log_type error
 log_type warning
