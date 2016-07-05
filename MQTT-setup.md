@@ -36,4 +36,26 @@ include_dir /etc/mosquitto/conf.d
 ```
 4. Start Mosquitto
 
- <code>sudo /etc/init.d/mosquitto start</code>
+ <code>$ sudo /etc/init.d/mosquitto start</code>
+
+5. Test Mosquitto
+ Open two terminals for one Raspberry.
+
+ In one window type:
+ <code>$ mosquitto_sub -d -t hello/world<code>
+
+ In second window type:
+ <code>mosquitto_pub -d -t hello/world -m "Hello from Terminal window 2!"</code>
+
+ In the first window you should see: 
+ ```
+~ $ sudo mosquitto_sub -d -t hello/world
+Client mosqsub/1837-LightSwarm sending CONNECT
+Client mosqsub/1837-LightSwarm received CONNACK
+Client mosqsub/1837-LightSwarm sending SUBSCRIBE (Mid: 1, Topic: hello/world, QoS: 0)
+Client mosqsub/1837-LightSwarm received SUBACK
+Subscribed (mid: 1): 0
+Client mosqsub/1837-LightSwarm received PUBLISH (d0, q0, r0, m0, 'hello/world', ... (29 bytes))
+Hello from Terminal window 2!
+```
+
