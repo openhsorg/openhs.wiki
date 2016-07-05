@@ -16,7 +16,7 @@ And update file this way:
 #
 # A full description of the configuration file is at
 # /usr/share/doc/mosquitto/examples/mosquitto.conf.example
-<code>
+
 pid_file /var/run/mosquitto.pid
 
 persistence true
