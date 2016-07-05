@@ -11,8 +11,8 @@
 <code>$ sudo nano /etc/mosquitto/mosquitto.conf</code>
 
 And update file this way:
-<code>
 
+<code>
 # Place your local configuration in /etc/mosquitto/conf.d/
 #
 # A full description of the configuration file is at
