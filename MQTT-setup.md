@@ -10,7 +10,7 @@
 
  <code>$ sudo nano /etc/mosquitto/mosquitto.conf</code>
 
-And update file this way:
+ And update file this way:
  ```
 # Place your local configuration in /etc/mosquitto/conf.d/
 #
@@ -34,3 +34,6 @@ log_timestamp true
 
 include_dir /etc/mosquitto/conf.d
 ```
+4. Start Mosquitto
+
+ <code>sudo /etc/init.d/mosquitto start</code>
