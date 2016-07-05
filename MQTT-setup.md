@@ -12,11 +12,11 @@
 
 And update file this way:
 
-<code> # Place your local configuration in /etc/mosquitto/conf.d/
+# Place your local configuration in /etc/mosquitto/conf.d/
 #
 # A full description of the configuration file is at
 # /usr/share/doc/mosquitto/examples/mosquitto.conf.example
-
+<code>
 pid_file /var/run/mosquitto.pid
 
 persistence true
