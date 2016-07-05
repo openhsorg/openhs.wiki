@@ -1,17 +1,17 @@
 1. Install broker and client at raspberry
 
-<code>$ sudo apt-get install mosquitto mosquitto-clients</code>
+ <code>$ sudo apt-get install mosquitto mosquitto-clients</code>
 
 2. Stop Mosquitto
 
-<code>$ sudo /etc/init.d/mosquitto stop</code>
+ <code>$ sudo /etc/init.d/mosquitto stop</code>
 
 3. Configure Mosquitto
 
-<code>$ sudo nano /etc/mosquitto/mosquitto.conf</code>
+ <code>$ sudo nano /etc/mosquitto/mosquitto.conf</code>
 
 And update file this way:
-```
+ ```
 # Place your local configuration in /etc/mosquitto/conf.d/
 #
 # A full description of the configuration file is at
