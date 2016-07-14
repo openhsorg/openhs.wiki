@@ -82,8 +82,3 @@ Principle how to develop, maintain and reuse these units [you can find there...]
 4. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 5. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 6. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
-
-## Links
-**OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
-
-:):)
