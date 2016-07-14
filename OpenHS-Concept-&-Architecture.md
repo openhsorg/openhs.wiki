@@ -23,4 +23,4 @@ Our repositories:
 * [OpenHS Application Modules (anything what is not core)](https://github.com/openhsorg/openhs_apps)
 
 Scheme of OpenHS Core Modules:
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Architecture/Component_diagram.png?raw=true" height="600">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Architecture/Component_diagram.png?raw=true">
