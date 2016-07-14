@@ -4,6 +4,7 @@ This page describes how to deploy OpenHS system from Eclipse Mars...
 2. In New Project window select: "Plug-in Development->Feature Project" and click "Next>"
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/NewProject.PNG)
 3. Project name: openhs_deployment and click "Next>"
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/2.PNG)
 4. Initialize from a launch configuration, or select a list of plug-ins.  Click "Finish"
 5. Select in browser "feature.xml" under "openhs_deployment" 
 6. On Overview page click "Export Wizard" link
