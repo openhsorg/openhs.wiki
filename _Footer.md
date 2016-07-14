@@ -1,6 +1,6 @@
 ## Links
 
-* **Homepage: [https://github.com/openhsorg/openhs/wiki](https://github.com/openhsorg/openhs/wiki)**
-* **OpenHS official website: [http://openhs.org/wordpress/] (http://openhs.org/wordpress/)**
+* **[Wiki Homepage:](https://github.com/openhsorg/openhs/wiki)**
+* **[OpenHS official website:] (http://openhs.org/wordpress/)**
 
 :):)
