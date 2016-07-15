@@ -16,3 +16,4 @@ This page describes how to deploy OpenHS system from Eclipse Mars...
 9. Click "Finish"
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/6.PNG)
 10. Create /plugins/configuration/config.ini  [available there](https://github.com/openhsorg/openhs/blob/master/modules/openhs_deployment/plugins/configuration/config.ini)
+11. [How to run deployment there.](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
