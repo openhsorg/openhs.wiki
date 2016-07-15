@@ -1,6 +1,6 @@
 ### A. Independent deployment
 
-1. Open Terminal and go to folder **where you have /plugin sub-folder**
+1. Open Terminal and go to folder with your bundles - there is **/plugin** sub-folder.
 2. Run command (be careful of JAR file version):
 
 <code>
