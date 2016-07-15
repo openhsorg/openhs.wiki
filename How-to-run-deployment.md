@@ -4,7 +4,7 @@
 2. Run command (be careful of JAR file version):
 
 <code>
-$ java -jar plugins/org.eclipse.osgi_3.10.101.v20150820-1432.jar -console -Declipse.ignoreApp=true -Dosgi.noShutdown=true -Dorg.osgi.service.http.port=7070 -Dorg.eclipse.equinox.http.jetty.context.sessioninactiveinterval=0 -Xmx700m
+$ java -jar plugins/org.eclipse.osgi_3.10.102.v20160118-1700.jar -console -Declipse.ignoreApp=true -Dosgi.noShutdown=true -Dorg.osgi.service.http.port=7070 -Dorg.eclipse.equinox.http.jetty.context.sessioninactiveinterval=0 -Xmx700m
 </code>
 
 3. Run command: osgi> ss
