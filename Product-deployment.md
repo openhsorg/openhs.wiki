@@ -14,5 +14,5 @@ This page describes how to deploy OpenHS system from Eclipse Mars...
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/5.PNG)
 8. In window "Deployable features" select "Options" tab and let checked "Package as individual JAR archives..." and "Allow for binary cycles in target platform"
 9. Click "Finish"
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/4.PNG)
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/6.PNG)
 10. Create /plugins/configuration/config.ini  [available there](https://github.com/openhsorg/openhs/blob/master/modules/openhs_deployment/plugins/configuration/config.ini)
