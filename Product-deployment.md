@@ -22,4 +22,6 @@ This page describes how to deploy OpenHS system from Eclipse Mars... For this pu
 
 8. Then click **Finish**.
 
-11. [How to run deployment is there.](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+9. Copy **Configuration** folder with **config.ini** file to folder **plugins** which is placed in your folder where you exported bundles.
+
+10. [How to run deployment is there.](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
