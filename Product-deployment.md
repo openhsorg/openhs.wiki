@@ -1,4 +1,4 @@
-This page describes how to deploy OpenHS system from Eclipse Mars...
+This page describes how to deploy OpenHS system from Eclipse Mars... for this purpose we have **openhs_deployment** project in repo.
 
 1. Double-click **feature.xml** in browser.
 ![Picture](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/11.PNG)
