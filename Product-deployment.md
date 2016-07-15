@@ -1,4 +1,4 @@
-This page describes how to deploy OpenHS system from Eclipse Mars... for this purpose we have **openhs_deployment** project in repo.
+This page describes how to deploy OpenHS system from Eclipse Mars... For this purpose we have **openhs_deployment** project in repo, or you can create your new **Feature Project**.
 
 1. Double-click **feature.xml** in browser.
 ![Picture](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/11.PNG)
@@ -14,7 +14,7 @@ This page describes how to deploy OpenHS system from Eclipse Mars... for this pu
 5. Go to **Overview** tab and click **Export Wizard**.
 ![Picture](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/14.PNG)
 
-6. In dialogue tab **Destination** select **Directory**.
+6. In dialogue tab **Destination** select **Directory** that could be any folder where you want to have bundles.
 ![Picture](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/15.PNG)
 
 7. In dialogue tab **Option** check **Package as..**, then **Qualifier replacement..** to value **test_product**, then **Allow for..** and **Use class files..**.
