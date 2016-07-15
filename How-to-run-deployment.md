@@ -9,4 +9,4 @@ $ java -jar plugins/org.eclipse.osgi_3.10.102.v20160118-1700.jar -console -Decli
 
 3. Run command: osgi> ss
 4. Check ACTIVE state at all modules
-5. Check local address:  **http://localhost:7070/openhs**
+5. In your browser check local address:  **http://localhost:7070/openhs**
