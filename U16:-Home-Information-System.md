@@ -26,6 +26,7 @@ TBD How to install software...
 
 ## 5. Manual
 1. iPad user interface
+
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/GUI_1.png?raw=true" height="300" align="middle">
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/GUI_2.png?raw=true" height="300" align="middle">
 
