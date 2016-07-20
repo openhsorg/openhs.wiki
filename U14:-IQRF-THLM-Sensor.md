@@ -4,7 +4,7 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/iqrf-tr-72da.png?raw=true" height="100">   | [Iqrf TR-72D](http://iqrf.com)| 1 | 30 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/kon-rasp-01.jpg?raw=true" height="100">   | Raspberry slot KON-SIM-02| 1 | 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/battery.jpg?raw=true" height="100">   | Battery| 1 | 3 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/RHT03.jpeg?raw=true" height="100">   | Humidity and Temperature Sensor – RHT03 | 1 | 10 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/RHT03.jpeg?raw=true" height="100">   | [Humidity and Temperature Sensor – RHT03](http://cdn.sparkfun.com/datasheets/Sensors/Weather/RHT03.pdf) | 1 | 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/miniPhotocell.jpg?raw=true" height="100">   | [Mini Photocell – SparkFun – SEN-09088](http://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf) | 1 | 3 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/epir-500x500.jpg?raw=true" height="100">   | [ePIR – SparkFub – SEN-09587](https://www.sparkfun.com/datasheets/Sensors/Proximity/SEN-09587-PS0284.pdf) | 1 | 10 |
 | Sum | | | 66 |
