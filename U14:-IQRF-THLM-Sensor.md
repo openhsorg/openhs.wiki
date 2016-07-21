@@ -1,4 +1,4 @@
-This is a radio sensor unit providing information about temperature, humidity, move detection and light sensor.
+This is a radio sensor unit providing information about temperature, humidity, move detection and light sensor.  The unit is a small box fed by small battery that you can put to every room or outside of your house.
 
 ## 1 List of components
 | Picture  | Name | Pcs | $ |
