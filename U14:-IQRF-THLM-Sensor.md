@@ -1,3 +1,5 @@
+This is a radio sensor unit providing information about temperature, humidity, move detection and light sensor.
+
 ## 1 List of components
 | Picture  | Name | Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- |
