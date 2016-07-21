@@ -1,7 +1,8 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Prototype.png?raw=true" height="300">
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/OpenHS_Home_Info.png?raw=true" height="300">
 
-Home information system with iPad as an user interface on the wall or fridge.
+Home information system with iPad as an user interface on the wall or fridge. The system enables you to get any information around your house that you need - time, weather, temperature and more...  It also provides simple incorporation of timer for cooking, voice messages, reading your recipes, and more...
+Next generation would bring voice control and intelligent home control.
 
 ## 1. Related to User Stories
 
