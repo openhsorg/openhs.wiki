@@ -32,6 +32,7 @@ TBD How to install software...
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/GUI_2.png?raw=true" height="300" align="middle">
 
 ## 5. Documents
-[1. Market Analysis Document] (https://github.com/openhsorg/openhs_documents/blob/master/Pdf/U16_Market_Analysis.pdf)
+[1. Market Analysis Document] (https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Market_Analysis.pdf)
+[2. GUI Screens Design] (https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/Screens_GUI.ppt)
 
 
