@@ -1,3 +1,5 @@
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/OpenElec.JPG" height="300" align="middle">
+
 ## 1. Hardware setup
 ### 1.1 List of components
 | Picture  | Name | Parameters | pcs | $ |
