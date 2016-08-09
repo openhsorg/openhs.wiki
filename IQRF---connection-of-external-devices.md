@@ -1,5 +1,5 @@
 ## 1. External diod
-In this example we use DK-EVAL-04A development kit as a remote node.
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node.
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/external_diod.jpg?raw=true" height="300">
 
