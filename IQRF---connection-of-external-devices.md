@@ -51,6 +51,6 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
 2. Set C2 pin as input<br>
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Set_Output.PNG?raw=true" height="70">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_C2_In.PNG?raw=true" height="70">
 
 
