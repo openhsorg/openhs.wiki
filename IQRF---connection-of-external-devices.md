@@ -40,3 +40,22 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 4. Turn off relay<br>
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_Off.PNG?raw=true" height="100">
 
+## 3. Digital Input
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and simple push button as a digital input. The button can be replaced by magnetic sensor etc...
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_bb.png?raw=true" height="300">
+
+####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input.fzz)
+
+###2.1. DPA Framework commands
+1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
+
+2. Set C2 pin as output<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Set_Output.PNG?raw=true" height="70">
+ 
+3. Turn on relay<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_On.PNG?raw=true" height="100">
+
+4. Turn off relay<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_Off.PNG?raw=true" height="100">
+
