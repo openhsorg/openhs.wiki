@@ -56,6 +56,11 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 3. Request all pins state<br>
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Get_Pins_State.PNG?raw=true" height="70">
 
+4. Analyse received packet<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Packet_C2_Input.PNG?raw=true" height="70">
+
+The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
+
 
 
 
