@@ -53,4 +53,10 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 2. Set C2 pin as input<br>
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_C2_In.PNG?raw=true" height="70">
 
+3. Request all pins state<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Get_Pins_State.PNG?raw=true" height="70">
+
+
+
+
 
