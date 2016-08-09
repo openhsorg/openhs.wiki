@@ -11,8 +11,8 @@
 2. Turn on diod
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_On.PNG?raw=true" height="100">
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_Off.PNG?raw=true" height="100">
-
 
 3. Turn off diod
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_Off.PNG?raw=true" height="100">
 
