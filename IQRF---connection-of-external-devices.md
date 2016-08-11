@@ -107,19 +107,17 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 2. Download from IQRF or take a look at your IDE install content and include to your DPA project these two files:
 
-<code>GeneralHWP-Coordinator-STD-SPI-7xD-V223-151023.iqrf</code>
-<code>GeneralHWP-Node-STD-SPI-7xD-V223-151023.iqrf</code>
-<code>CustomDpaHandler-UserPeripheral-ADC.c</code>
+<code>GeneralHWP-Coordinator-STD-SPI-7xD-V223-151023.iqrf</code><br>
+<code>GeneralHWP-Node-STD-SPI-7xD-V223-151023.iqrf</code><br>
+<code>CustomDpaHandler-UserPeripheral-ADC.c</code><br>
 
 3. Compile *.c file to *.hex and upload to node. Also uploade HWP to coordinator.
 
 Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU) 
 
-<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.0C.08.</code>
+4. Set PORTA.0 (C2) pin as input
 
-3. Set PORTC.2 pin as HIGH
-
-<code>NADR=0x0001, PNUM=0x09, PCMD=0x01, HWPID=0xFFFF, Data=02.04.04.</code>
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.01.01.</code>
 
 4. Request all pins state
 
