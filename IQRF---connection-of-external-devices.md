@@ -130,7 +130,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 ####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/thermistor.fzz)
 
-###5.1. DPA Framework commands
+###6.1. DPA Framework commands
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
 2. Download from IQRF or take a look at your IDE install content and include to your DPA project these two files:<br>
