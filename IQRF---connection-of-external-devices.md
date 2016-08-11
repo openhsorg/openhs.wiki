@@ -61,6 +61,30 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
 
+# 4. Motion detection
+
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [GroveePIR – SparkFub – SEN-09587](https://www.sparkfun.com/datasheets/Sensors/Proximity/SEN-09587-PS0284.pdf)
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_bb.png?raw=true" height="300">
+
+####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input.fzz)
+
+###2.1. DPA Framework commands
+1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
+
+2. Set C2 pin as input<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_C2_In.PNG?raw=true" height="70">
+
+3. Request all pins state<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Get_Pins_State.PNG?raw=true" height="70">
+
+4. Analyse received packet<br>
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Packet_C2_Input.PNG?raw=true" height="450">
+
+The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
+
+
+
 
 
 
