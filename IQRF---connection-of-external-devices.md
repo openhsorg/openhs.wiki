@@ -150,6 +150,7 @@ Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU)
 6. Analyse received packet<br>
 There are two bytes with 10b ADC result from pin C1 (A0). The value is changing by the temperature.
 
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Thermistor_Packet.png?raw=true" height="450">
 
 
 
