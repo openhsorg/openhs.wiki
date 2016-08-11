@@ -75,6 +75,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
 2. Set all pins as output
+
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.21.00.01.10.00.02.FC.00.</code>
 
 2. Set C2 pin as input<br>
