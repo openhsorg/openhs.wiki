@@ -74,20 +74,21 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 ###4.1. DPA Framework commands
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
-2. Set PORTC.2 pin as input and PORTC.1 as an output
+2. Set PORTC.2 pin as output and PORTC.3 as an input
 
-<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.06.02.</code>
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.0C.08.</code>
 
 3. Set PORTC.2 pin as HIGH
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x01, HWPID=0xFFFF, Data=02.04.04.</code>
 
-4. Request all pins state<br>
+4. Request all pins state
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x02, HWPID=0xFFFF</code>
 
-4. Analyse received packet<br>
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Packet_C2_Input.PNG?raw=true" height="450">
+5. Analyse received packet
+
+
 
 The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
 
