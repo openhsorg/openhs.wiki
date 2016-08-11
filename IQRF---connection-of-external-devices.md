@@ -92,7 +92,36 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 The third bite at PDATA[2] is one when no motion detected and zero when motion detected.
 
+#5. Photoresistor
 
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Mini Photocell – SparkFun – SEN-09088] (http://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf)
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_photoresistor.jpg?raw=true" height="300">
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/photoresistor_bb.png?raw=true" height="300">
+
+####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/photoresistor.fzz)
+
+###5.1. DPA Framework commands
+1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
+
+2. Set PORTC.2 pin as output and PORTC.3 as an input
+
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.0C.08.</code>
+
+3. Set PORTC.2 pin as HIGH
+
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x01, HWPID=0xFFFF, Data=02.04.04.</code>
+
+4. Request all pins state
+
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x02, HWPID=0xFFFF</code>
+
+5. Analyse received packet
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_Packet_ePir.PNG?raw=true" height="450">
+
+The third bite at PDATA[2] is one when no motion detected and zero when motion detected.
 
 
 
