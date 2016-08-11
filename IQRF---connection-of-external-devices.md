@@ -74,12 +74,11 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 ###4.1. DPA Framework commands
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
-2. Set all pins as output<br>
-
+2. Set all pins as output
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.21.00.01.10.00.02.FC.00.</code>
 
 2. Set C2 pin as input<br>
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_C2_In.PNG?raw=true" height="70">
+
 
 3. Request all pins state<br>
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Get_Pins_State.PNG?raw=true" height="70">
