@@ -121,7 +121,7 @@ Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU)
 
 4. Get PORTA.0 (C2) status.  For PNUM see [CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c).
 
-<code>NADR=0x0001, PNUM=0x21, PCMD=0x02, HWPID=0xFFFF</code>
+<code>NADR=0x0001, PNUM=0x21, PCMD=0x00, HWPID=0xFFFF</code>
 
 5. Analyse received packet
 
