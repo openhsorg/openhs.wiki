@@ -105,7 +105,15 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 ###5.1. DPA Framework commands
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
-2. Set PORTC.2 pin as output and PORTC.3 as an input
+2. Download from IQRF or take a look at your IDE install content and include to your DPA project these two files:
+
+<code>GeneralHWP-Coordinator-STD-SPI-7xD-V223-151023.iqrf</code>
+<code>GeneralHWP-Node-STD-SPI-7xD-V223-151023.iqrf</code>
+<code>CustomDpaHandler-UserPeripheral-ADC.c</code>
+
+3. Compile *.c file to *.hex and upload to node. Also uploade HWP to coordinator.
+
+Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU) 
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.0C.08.</code>
 
