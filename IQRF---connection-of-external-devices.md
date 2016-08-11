@@ -78,7 +78,11 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=02.06.02.</code>
 
-3. Request all pins state<br>
+3. Set PORTC.2 pin as HIGH
+
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x01, HWPID=0xFFFF, Data=02.04.04.</code>
+
+4. Request all pins state<br>
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x02, HWPID=0xFFFF</code>
 
