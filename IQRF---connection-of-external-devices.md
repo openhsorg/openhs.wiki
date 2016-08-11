@@ -90,7 +90,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_Packet_ePir.PNG?raw=true" height="450">
 
-The thitd bite at PDATA[2] is one when the button is pressed and zero when the button is released.
+The third bite at PDATA[2] is one when no motion detected and zero when motion detected.
 
 
 
