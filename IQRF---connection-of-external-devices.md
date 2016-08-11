@@ -120,6 +120,37 @@ There are two bytes with 10b ADC result from pin C1 (A0). The value will change 
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Photoresistor_Packet.png?raw=true" height="450">
 
+#6. Thermistor
+
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [LM35 Thermistor] (http://www.ti.com/lit/ds/symlink/lm35.pdf)
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_thermistor.jpg?raw=true" height="300">
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/thermistor_bb.png?raw=true" height="300">
+
+####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/thermistor.fzz)
+
+###5.1. DPA Framework commands
+1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
+
+2. Download from IQRF or take a look at your IDE install content and include to your DPA project these two files:<br>
+<code>GeneralHWP-Coordinator-STD-SPI-7xD-V223-151023.iqrf</code><br>
+<code>GeneralHWP-Node-STD-SPI-7xD-V223-151023.iqrf</code><br>
+<code>[CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c)</code><br>
+
+3. Compile *.c file to *.hex and upload to node. Also uploade HWP to coordinator.<br>
+Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU) 
+
+4. Set PORTA.0 (C2) pin as input<br>
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.01.01.</code>
+
+4. Get PORTA.0 (C2) status.  For PNUM see comments in [CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c).<br>
+<code>NADR=0x0001, PNUM=0x21, PCMD=0x00, HWPID=0xFFFF</code>
+
+5. Analyse received packet<br>
+There are two bytes with 10b ADC result from pin C1 (A0). The value will change by the light coming to photoresistor.
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Photoresistor_Packet.png?raw=true" height="450">
 
 
 
