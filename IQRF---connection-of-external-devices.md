@@ -119,15 +119,15 @@ Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU)
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.01.01.</code>
 
-4. Get PORTA.0 (C2) status.  For PNUM see [CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c).
+4. Get PORTA.0 (C2) status.  For PNUM see comments in [CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c).
 
 <code>NADR=0x0001, PNUM=0x21, PCMD=0x00, HWPID=0xFFFF</code>
 
 5. Analyse received packet
+There are two bytes with 10b ADC result from pin C1 (A0). The value will change by the light coming to photoresistor.
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_Packet_ePir.PNG?raw=true" height="450">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Photoresistor_Packet.png?raw=true" height="450">
 
-The third bite at PDATA[2] is one when no motion detected and zero when motion detected.
 
 
 
