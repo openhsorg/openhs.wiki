@@ -109,7 +109,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 <code>GeneralHWP-Coordinator-STD-SPI-7xD-V223-151023.iqrf</code><br>
 <code>GeneralHWP-Node-STD-SPI-7xD-V223-151023.iqrf</code><br>
-<code>CustomDpaHandler-UserPeripheral-ADC.c</code><br>
+<code>[CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c)</code><br>
 
 3. Compile *.c file to *.hex and upload to node. Also uploade HWP to coordinator.
 
