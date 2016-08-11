@@ -78,7 +78,9 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.21.00.01.10.00.02.FC.00.</code>
 
-2. Set C2 pin as input<br>
+2. Set C2 pin as input
+
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x01, HWPID=0xFFFF, Data=04.04.04.</code>
 
 
 3. Request all pins state<br>
