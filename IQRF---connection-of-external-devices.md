@@ -90,7 +90,7 @@ The third bite at PDATA[2] is one when no motion detected and zero when motion d
 
 #5. Photoresistor
 
-In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Mini Photocell – SparkFun – SEN-09088] (http://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf)
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Mini Photocell – SparkFun – GL5528] (http://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf)
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_photoresistor.jpg?raw=true" height="300">
 
