@@ -24,7 +24,7 @@ This is a radio sensor unit providing information about temperature, move detect
 
 ## 4. Software setup
 
-# 4.1. Communication with sensor via DPA 
+### 4.1. Communication with sensor via DPA 
 
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
