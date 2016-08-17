@@ -16,4 +16,10 @@ This is a radio sensor unit providing information about temperature, move detect
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/U14_Assembly.png?raw=true" height="300">
 
-## 3. Software setup
+## 3 Hardware scheme
+
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/U14_bb.png?raw=true" height="300">
+
+[Link to Fritz scheme] (https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/U14.fzz)
+
+## 4. Software setup
