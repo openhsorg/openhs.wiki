@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/iqrf_sensor.png" height="200">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U14/iqrf_sensor.jpg" height="200">
 
 This is a radio sensor unit providing information about temperature, move detection and light sensor.  The unit is a small box fed by small battery that you can put to every room or outside of your house.
 
