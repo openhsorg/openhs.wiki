@@ -24,7 +24,9 @@ This is a radio sensor unit providing information about temperature, move detect
 
 ## 4. Software setup
 
-### 4.1. Communication with sensor via DPA 
+### 4.1. Communication with sensor via DPA
+
+#### 4.1.1 Load software
 
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
 
@@ -35,6 +37,8 @@ This is a radio sensor unit providing information about temperature, move detect
 
 3. Compile *.c file to *.hex and upload to node. Also uploade HWP to coordinator.<br>
 Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU) 
+
+#### 4.1.2 Setup sensor ports
 
 4. Set PORTA.0 (C2) pin as input<br>
 <code>NADR=0x0001, PNUM=0x09, PCMD=0x00, HWPID=0xFFFF, Data=00.01.01.</code>
