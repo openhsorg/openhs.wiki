@@ -52,5 +52,21 @@ Detail instruction how to do it: [Video Tutorial] (https://youtu.be/-3mQgg8k-lU)
 <code>NADR=0x0001, PNUM=0x20, PCMD=0x00, HWPID=0xFFFF</code>
 
 2. Analyse received packet<br>
-There are two bytes with 10b ADC result from PORTA4 (C5). The value is changing by the temperature.
+There are two bytes with 10b ADC result from PORTA.4 (C5). The value is changing by the temperature.
+
+#### 4.1.4 Read photoresistor
+
+1. Get PORTA.0 (C1) status.  For PNUM see comments in [CustomDpaHandler-UserPeripheral-ADC.c](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/CustomDpaHandler-UserPeripheral-ADC.c).<br>
+<code>NADR=0x0001, PNUM=0x21, PCMD=0x00, HWPID=0xFFFF</code>
+
+2. Analyse received packet<br>
+There are two bytes with 10b ADC result from PORTA.0 (C1). The value is changing by the temperature.
+
+#### 4.1.5 Read ePIR status
+
+1. Get all port status<br>
+<code>NADR=0x0001, PNUM=0x09, PCMD=0x02, HWPID=0xFFFF</code>
+
+2. Analyse received packet<br>
+The third bite at PDATA[2] is one when no motion detected and zero when motion detected.
 
