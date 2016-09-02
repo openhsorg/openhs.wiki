@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/iqrf_sensor.jpg" height="400">
 
-This is a radio sensor unit providing information about temperature, move detection and light sensor.  The unit is a small box fed by small battery that you can put to every room or outside of your house.
+This is a radio sensor unit providing information about closing doors, windows, cabinets etc... 
 
 ## 1 List of components
 | Picture  | Name | Pcs | $ |
