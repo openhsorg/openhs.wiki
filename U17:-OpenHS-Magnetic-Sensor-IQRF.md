@@ -8,7 +8,7 @@ This is a radio sensor unit providing information about temperature, move detect
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/iqrf-tr-72da.png?raw=true" height="100">   | [Iqrf TR-72D](http://iqrf.com)| 1 | 30 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/kon-rasp-01.jpg?raw=true" height="100">   | [Connector KON-SIM-02](http://www.iqrf.org/products/accessories/connectors/kon-sim-02)| 1 | 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/battery.jpg?raw=true" height="100">   | [BK-CR2032](http://www.iqrf.org/products/accessories/batteries/bk-cr2032) | 1 | 3 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/LM35.jpg?raw=true" height="100">   | [HAL Sensor](https://www.sparkfun.com/datasheets/Components/General/Hall-US1881EUA.pdf) | 1 | 10 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/hall-effect-sensor.jpg?raw=true" height="100">   | [HAL Sensor](https://www.sparkfun.com/datasheets/Components/General/Hall-US1881EUA.pdf) | 1 | 10 |
 | Sum | | | 66 |
 
 ## 2 Assemble parts
