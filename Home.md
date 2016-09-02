@@ -70,7 +70,7 @@ Principle how to develop, maintain and reuse these units [you can find there...]
 14. [U14: OpenHS Room Sensor IQRF-TLM](https://github.com/openhsorg/openhs/wiki/U14:-OpenHS-Room-Sensor-IQRF-TLM)
 15. [U15: IQRF Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Moisturize)
 16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
-17. [U17: OpenHS Magnetic Sensor IQRF](https://github.com/openhsorg/openhs/wiki/U17:-OpenHS-Magnetic-Sensor-IQRF)
+17. [U17: Sensor OpenHS IQRF Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
 
 ## OpenHS Concept & Architecture:
 1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
