@@ -14,6 +14,9 @@ This is a radio sensor unit providing information about closing doors, windows, 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.png?raw=true" height="300">
 
+### 2.1. Installation on window
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/install1.JPG?raw=true" height="300">
+
 ## 3 Hardware scheme
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_bb.png?raw=true" height="300">
