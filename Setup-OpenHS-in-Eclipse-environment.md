@@ -17,9 +17,4 @@
   * In dialogue click **Add All->** and then **Finish**
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
 5. Repeate step #4 for folder **../openhs/modules/lib**
-6. Import Launch configuration
-  * From menu select **File/Import**<br>
-  * In dialogue select **Launch Configurations** and click **Next**<br><br>
-![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/EclipseLaunchConfig.png)<br><br>
-  * In dialogue select **Browse** and reffer to */modules/eclipse_config* where is Launch config file. Then in the same dialogue mark **eclipse_config** and **OpenHS_Test.launch**. Then press **Finish**. Your launch configuration has been imported and you can Run that in Eclipse.<br><br>
-![import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportLaunchConfiguration.png)<br><br>
+6. No Error in projects
