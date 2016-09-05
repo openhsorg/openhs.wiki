@@ -20,6 +20,6 @@
 6. **Now you can see no Error in projects**
 7. Run Openhs
   * Select in menu **Run/Run Configurations..**
-  * In left unwrap **OSGi Framework** item and select **OpenHS_Test**. In the list of bundles you can check these you want to run.
+  * In left unwrap **OSGi Framework** item and select **OpenHS_Test**. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.<br>
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/RunConfiguration.png)<br><br>
  
