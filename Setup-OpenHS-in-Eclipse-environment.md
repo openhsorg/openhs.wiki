@@ -17,4 +17,4 @@
   * In dialogue click **Add All->** and then **Finish**
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
 5. Repeate step #4 for folder **../openhs/modules/lib**
-6. No Error in projects
+6. **Now you can see no Error in projects**
