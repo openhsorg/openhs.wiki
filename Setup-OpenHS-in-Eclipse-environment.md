@@ -12,6 +12,10 @@
   * From menu select **File/Import**<br>
   * In dialogue select **Plug-Ins and Fragments** and click **Next**<br><br>
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments.png)<br><br>
+  * In dialogue click **Browse** and navigate to **../openhs/modules/lib/iqrf** and then click **Next**
+![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments2.png)<br><br>
+  * In dialogue click **Add All->** and then **Finish**
+![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
 5. Import Launch configuration
   * From menu select **File/Import**<br>
   * In dialogue select **Launch Configurations** and click **Next**<br><br>
