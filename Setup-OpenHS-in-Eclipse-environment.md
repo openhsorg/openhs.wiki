@@ -16,7 +16,8 @@
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments2.png)<br><br>
   * In dialogue click **Add All->** and then **Finish**
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
-5. Import Launch configuration
+5. Repeate step #4 for folder **../openhs/modules/lib**
+6. Import Launch configuration
   * From menu select **File/Import**<br>
   * In dialogue select **Launch Configurations** and click **Next**<br><br>
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/EclipseLaunchConfig.png)<br><br>
