@@ -8,7 +8,11 @@
 ![Dialogue2](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git2.png)<br><br>
   * In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**<br><br>
 ![Dialogue3](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git3.png)<br><br>
-4. Import Launch configuration
+4. Import Libraries
+  * From menu select **File/Import**<br>
+  * In dialogue select **Plug-Ins and Fragments** and click **Next**<br><br>
+![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments.png)<br><br>
+5. Import Launch configuration
   * From menu select **File/Import**<br>
   * In dialogue select **Launch Configurations** and click **Next**<br><br>
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/EclipseLaunchConfig.png)<br><br>
