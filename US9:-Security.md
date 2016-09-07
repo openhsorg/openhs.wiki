@@ -6,10 +6,10 @@ Monitoring of persons and pets inside and outside home.
 ***
 
 ## US9.1: Camera System
-Cameras initiated by move detection making record available via Internet.
+_Cameras initiated by move detection making record available via Internet._
 
 ## US9.2: Position Monitoring
-Monitoring of persons and pets inside and outside home.
+_Monitoring of persons and pets inside and outside home._
 
 ### US9.2.1: Intruder detection impacting doors and windows
 _There shall be detected any attempt at unapproved entering of the house by doors and windows._
@@ -19,4 +19,4 @@ _There shall be detected any attempt at unapproved entering of the house by door
 [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 
 ## US9.3: Weather alarm
-Coming storms, tornados and another dangers.
+_Coming storms, tornados and another dangers._
