@@ -6,7 +6,7 @@ This is a radio sensor unit providing information about closing doors, windows, 
 
 | Requirement |
 | ----------- |
-|[RRR](https://github.com/openhsorg/openhs/wiki/US9:-Security#us921-intruder-detection-impacting-doors-and-windows)| 
+|[US9.2.1: Intruder detection impacting doors and windows](https://github.com/openhsorg/openhs/wiki/US9:-Security#us921-intruder-detection-impacting-doors-and-windows)| 
 
 ## 2 List of components
 | Picture  | Name | Pcs | $ |
