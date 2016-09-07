@@ -11,7 +11,7 @@ Monitoring of persons and pets inside and outside home.
 
 **US9.2: Position Monitoring:** Monitoring of persons and pets inside and outside home.
 
-* US9.2.1: Intruder detection
+* US9.2.1: Intruder detection: There is onlu
 
 ***
 
