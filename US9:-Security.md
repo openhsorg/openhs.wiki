@@ -18,8 +18,6 @@ There shall be detected any attempt at unapproved entering of the house by doors
 [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 
-***
-
 ## US9.3: Weather alarm
 Coming storms, tornados and another dangers.
 
