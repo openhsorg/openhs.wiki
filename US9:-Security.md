@@ -16,6 +16,11 @@ There shall be detected any attempt at unapproved entering of the house by doors
 
 ***
 
+| Solution| |
+| ------------- | ------------- | 
+|aaa|vvv|
+
+
 **Solutions:**
   * [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic). This is a magnetic sensor you put on the window and door.
   * [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic). This is a magnetic sensor you put on the window and door.
