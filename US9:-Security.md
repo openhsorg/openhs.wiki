@@ -13,6 +13,8 @@ Monitoring of persons and pets inside and outside home.
 
 * **US9.2.1: Intruder detection impacting doors and windows:** There shall be detected any attempt at unapproved entering of the house by dorrs and windows. 
 
+[abcd] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
+
 ***
 
 **US9.3: Weather alarm:** Coming storms, tornados and another dangers.
