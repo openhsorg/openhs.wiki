@@ -11,7 +11,7 @@ Cameras initiated by move detection making record available via Internet.
 ## US9.2: Position Monitoring
 Monitoring of persons and pets inside and outside home.
 
-* ### US9.2.1: Intruder detection impacting doors and windows
+### US9.2.1: Intruder detection impacting doors and windows
 There shall be detected any attempt at unapproved entering of the house by doors and windows. <br><br>**Solutions:**
 
 ***
