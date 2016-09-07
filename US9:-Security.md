@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="100" align="left">
 
-Monitoring of persons and pets inside and outside home.
+_Monitoring of persons and pets inside and outside home._
 <br><br><br>
 
 ***
