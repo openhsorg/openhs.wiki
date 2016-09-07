@@ -5,7 +5,7 @@ _Monitoring of persons and pets inside and outside home._
 
 ***
 
-_## US9.1: Camera System_
+## _US9.1: Camera System_
 _Cameras initiated by move detection making record available via Internet._
 
 ## US9.2: Position Monitoring
