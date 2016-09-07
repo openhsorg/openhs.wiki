@@ -20,5 +20,3 @@ There shall be detected any attempt at unapproved entering of the house by doors
 
 ## US9.3: Weather alarm
 Coming storms, tornados and another dangers.
-
-***
