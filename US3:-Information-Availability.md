@@ -22,3 +22,24 @@ I want to get any information about my house anywhere and anytime I need. Inform
 **US 3.4 Letter box detection:** Detection of letter or parcel in letter box.
 
 ***
+
+## _US 3.1 Temperature information:_
+_Information about temperature rooms, outside temperature and frost outside._
+
+**Solutions (Units solving requirement):**<br>
+1. [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature) Measurement of one room temperature with Arduino.
+2. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System) Home information system with iPad as an user interface on the wall or fridge.
+
+## _US 3.2 Home bell_
+_Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
+
+## _US 3.3 Open window monitoring_
+_Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
+
+**Solutions (Units solving requirement):**<br>
+[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
+[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
+
+## _US 3.4 Letter box detection:_
+_Detection of letter or parcel in letter box._
+
