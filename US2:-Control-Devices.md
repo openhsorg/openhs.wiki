@@ -14,7 +14,7 @@ _Time profile setup for each socket in the house. Just for general purpose._
 ## US2.3: Lights control
 _Turn on/off and status of each light._
 
-<h2 style="color: blue"> US2.3.1: Outside lights control </h2>
+### US2.3.1: Outside lights control
 _Turn on/off and status of each light. Sleep mode._
 
 ### US2.3.2: Inside lights control
