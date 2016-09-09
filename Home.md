@@ -31,11 +31,6 @@ Principle how to create and maintain these user stories [you can find there...](
 **[Goods Management] (https://github.com/openhsorg/openhs/wiki/US6:-Goods-Management)**  I need a help with ordering of any goods and monitoring their consumption and periodical re-ordering...
 <br><br>
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
-
-**[Time Monitoring] (https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)**  Takes care of any reminders, time information, alarms and time  related tasks. This also takes care of any appliance maintenance periods, pets meals, etc...
-<br><br>
-
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/messaging.png?raw=true" height="50" align="left">
 
 **[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US8:-Voice-&-Video-Messaging)**  Record voice & video messages and delivery or reply anywhere and anytime...
