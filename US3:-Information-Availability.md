@@ -14,12 +14,12 @@ _Information about temperature rooms, outside temperature and frost outside._
 ## US 3.2 Home bell
 _Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
 
-## _US 3.3 Open window monitoring_
+## US 3.3 Open window monitoring
 _Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
 
 **Solutions (Units solving requirement):**<br>
 1. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 
-## _US 3.4 Letter box detection:_
+## US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
 
