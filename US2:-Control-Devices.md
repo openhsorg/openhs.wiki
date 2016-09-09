@@ -5,35 +5,32 @@ I want to control any device in my surroundings very natural and easy way. Witho
 
 ***
 
-**US2.1: Heating Control:** Ease control of heating in each room. Setup of time temperature profile for each room and proper regulation. Ease setup of immediate temperature via screen or any intuitive device.
+## US2.1: Heating Control
+_Ease control of heating in each room. Setup of time temperature profile for each room and proper regulation. Ease setup of immediate temperature via screen or any intuitive device_
 
-***
+## US2.2: Socket Control
+_Time profile setup for each socket in the house. Just for general purpose._
 
-**US2.2: Socket Control:** Time profile setup for each socket in the house. Just for general purpose.
+### US2.3: Outside lights control
+_Turn on/off and status of each light. Sleep mode._
 
-***
+**Solutions (Units solving requirement):**<br>
+[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
+[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 
-**US2.3: Outside lights control:** Turn on/off and status of each light. Sleep mode.
+## US2.4: Inside lights control
+_Turn on/off and status of each light. Sleep mode_
 
-***
+## US2.5: Garage doors control
+_Classical on/off via phone or control device. Signal status of doors._
 
-**US2.4: Inside lights control:** Turn on/off and status of each light. Sleep mode.
+## US2.6: Venetian blind or shutters control.
+_General control, time profile, light or shine detection. Automatic setup based on shine approach._
 
-***
+## US2.7: Home appliance start/stop and time profiles
+_Washing machine, oven, stove, etc..  Emergency stop._
 
-**US2.5: Garage doors control:** Classical on/off via phone or control device. Signal status of doors.
-
-***
-
-**US2.6: Venetian blind or shutters control:** General control, time profile, light or shine detection. Automatic setup based on shine approach.
-
-***
-
-**US2.7: Home appliance start/stop and time profiles:** Washing machine, oven, stove, etc..  Emergency stop.
-
-***
-
-**US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
+## US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
 
 ***
 
@@ -56,3 +53,5 @@ I want to control any device in my surroundings very natural and easy way. Witho
 **US2.13: Smoke chamber control:** Maintenance of proper temperature, alarm of outer-limit temperature.
 
 ***
+
+
