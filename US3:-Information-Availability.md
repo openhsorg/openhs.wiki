@@ -33,4 +33,5 @@ _Displays my overall gas consumption._
 _Displays my overall water consumption._
 
 ## US 3.8 Time monitoring
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="100" align="left">
 _Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
