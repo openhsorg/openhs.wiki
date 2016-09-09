@@ -18,8 +18,7 @@ _Intelligent bell. Detection of person at doors and announcement it without need
 _Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
 
 **Solutions (Units solving requirement):**<br>
-1. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
-
+1. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
 2. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
 
 ## _US 3.4 Letter box detection:_
