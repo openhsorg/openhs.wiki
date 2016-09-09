@@ -10,5 +10,5 @@ _Makes energy from natural sources..._
 ### US 5.1: Solar Power Factory
 _Control of solar panels making energy, its distribution, storing and consumption_
 
-### US5.2: Wind power factory
+### US 5.2: Wind power factory
 _Control, storage and use of electrical power._
