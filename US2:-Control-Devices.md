@@ -1,7 +1,7 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/control_symbol.png?raw=true" height="100" align="left">
 
 _I want to control any device in my surroundings very natural and easy way. Without a tons of remote control devices, webpages or applications._
-<br>
+<br><br>
 
 ***
 
@@ -47,7 +47,4 @@ _Depending on the people being in house the circulation of hot water between boi
 
 ## US2.13: Smoke chamber control
 _Maintenance of proper temperature, alarm of outer-limit temperature._
-
-***
-
 
