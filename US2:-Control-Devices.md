@@ -49,11 +49,3 @@ _Maintenance of proper temperature, alarm of outer-limit temperature._
 
 ## US2.14: Doors access control
 _Management of automatic doors access._
-
-´´´´
-sdsadf
-dsafds
-
-sdfg
-´´´´
-
