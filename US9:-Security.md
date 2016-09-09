@@ -8,10 +8,10 @@ _Monitoring of persons and pets inside and outside home._
 ## US9.1: Camera System
 _Cameras initiated by move detection making record available via Internet._
 
-## US9.2: Position Monitoring
+### US9.2: Position Monitoring
 _Monitoring of persons and pets inside and outside home._
 
-### US9.2.1: Intruder detection impacting doors and windows
+#### US9.2.1: Intruder detection impacting doors and windows
 _There shall be detected any attempt at unapproved entering of the house by doors and windows._
 
 **Solutions (Units solving requirement):**<br>
