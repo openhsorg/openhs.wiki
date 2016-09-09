@@ -17,10 +17,6 @@ _Turn on/off and status of each light._
 ### US2.3.1: Outside lights control
 _Turn on/off and status of each light. Sleep mode._
 
-**Solutions (Units solving requirement):**<br>
-[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
-[U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
-
 ### US2.3.2: Inside lights control
 _Turn on/off and status of each light. Sleep mode_
 
