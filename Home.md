@@ -33,17 +33,17 @@ Principle how to create and maintain these user stories [you can find there...](
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/messaging.png?raw=true" height="50" align="left">
 
-**[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US8:-Voice-&-Video-Messaging)**  Record voice & video messages and delivery or reply anywhere and anytime...
+**[Voice & Video Messages] (https://github.com/openhsorg/openhs/wiki/US7:-Voice-&-Video-Messaging)**  Record voice & video messages and delivery or reply anywhere and anytime...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="50" align="left">
 
-**[Security] (https://github.com/openhsorg/openhs/wiki/US9:-Security)**  Monitoring of persons and pets inside and outside home...
+**[Security] (https://github.com/openhsorg/openhs/wiki/US8:-Security)**  Monitoring of persons and pets inside and outside home...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/safety.jpg?raw=true" height="50" align="left">
 
-**[Safety] (https://github.com/openhsorg/openhs/wiki/US10:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
+**[Safety] (https://github.com/openhsorg/openhs/wiki/US9:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
 
 ## OpenHS Units:
