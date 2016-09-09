@@ -8,7 +8,7 @@ _I want to get any information about my house anywhere and anytime I need. Infor
 _Information about temperature rooms, outside temperature and frost outside._
 
 **Solutions (Units solving requirement):**<br>
-1. [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature) Measurement of one room temperature with Arduino.
+1. [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature) Measurement of one room temperature with Arduino.<br>
 2. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System) Home information system with iPad as an user interface on the wall or fridge.
 
 ## _US 3.2 Home bell_
