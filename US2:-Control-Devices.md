@@ -23,7 +23,7 @@ _Turn on/off and status of each light. Sleep mode_
 ## US2.5: Garage doors control
 _Classical on/off via phone or control device. Signal status of doors._
 
-## US2.6: Venetian blind or shutters control.
+## US2.6: Venetian blind or shutter control.
 _General control, time profile, light or shine detection. Automatic setup based on shine approach._
 
 ## US2.7: Home appliance start/stop and time profiles
