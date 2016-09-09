@@ -19,7 +19,6 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 
 **Solutions (Units solving requirement):**<br>
 1. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
-2. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
 
 ## _US 3.4 Letter box detection:_
 _Detection of letter or parcel in letter box._
