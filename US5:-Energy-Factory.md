@@ -1,18 +1,14 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/energy_factory.png?raw=true" height="100" align="left">
 
-Makes energy from natural sources...
+_Makes energy from natural sources..._
 <br>
 <br>
 <br>
 
 ***
 
-####US 5.1: Solar Power Factory
-Control of solar panels making energy, its distribution, storing and consumption.
+### US 5.1: Solar Power Factory
+_Control of solar panels making energy, its distribution, storing and consumption_
 
-***
-
-####US 5.2: Wind power factory
-Control, storage and use of electrical power.
-
-***
+### US5.2: Wind power factory
+_Control, storage and use of electrical power._
