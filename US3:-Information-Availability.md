@@ -33,10 +33,10 @@ _Displays my overall gas consumption._
 _Displays my overall water consumption._
 
 ## US 3.8 Time monitoring
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="70" align="left">
 _Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
 
-### US 7.1: Measure cooking time
+### US 3.8.1: Measure cooking time
 _I just need to know how long I'm cooking a meal._
 
 **Solution:**
