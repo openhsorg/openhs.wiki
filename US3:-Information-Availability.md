@@ -23,3 +23,11 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 ## US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
 
+## US 3.5 Power consumption statistics
+_Displays my overall power consumption._
+
+## US 3.6 Gas consumption statistics
+_Displays my overall gas consumption._
+
+## US 3.7 Water consumption statistics
+_Displays my overall water consumption._
