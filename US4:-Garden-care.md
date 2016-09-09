@@ -2,6 +2,8 @@
 
 Save my work around garden and allow better outcomes. <br><br><br>
 
-1. [OpenHS Garden Watering] (https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering) Fully extensible home NAS based on Raspberry Pi and external hard disks.
+***
+
+## US
 
 ***
