@@ -47,3 +47,6 @@ _Depending on the people being in house the circulation of hot water between boi
 ## US2.13: Smoke chamber control
 _Maintenance of proper temperature, alarm of outer-limit temperature._
 
+## US2.14: Doors access control
+_Management of automatic doors access._
+
