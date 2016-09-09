@@ -64,7 +64,7 @@ Principle how to develop, maintain and reuse these units [you can find there...]
 12. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)
 13. [U13: Garden Watering](https://github.com/openhsorg/openhs/wiki/U13:-Garden-Watering)
 14. [U14: OpenHS Room Sensor IQRF-TLM](https://github.com/openhsorg/openhs/wiki/U14:-OpenHS-Room-Sensor-IQRF-TLM)
-15. [U15: IQRF Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Moisturize)
+15. [U15: IQRF Sensor Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Sensor---Moisturize)
 16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 17. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)
 
