@@ -36,6 +36,7 @@ _Connect lights to specified sockets and setup profiles, dimming and general pla
 _Start, stop and measurement of water distribution._
 
 ## US 2.10: Doors access control
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/doors.png?raw=true" height="60" align="left">
 _Management of doors access._
 
 ### US 2.10.1: Outside door locking/unlocking
