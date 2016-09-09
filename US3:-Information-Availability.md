@@ -31,3 +31,6 @@ _Displays my overall gas consumption._
 
 ## US 3.7 Water consumption statistics
 _Displays my overall water consumption._
+
+## US 3.8 Time monitoring
+_Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
