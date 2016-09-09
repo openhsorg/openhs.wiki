@@ -6,7 +6,7 @@ Next generation would bring voice control and intelligent home control.
 
 ## 1. Related to User Stories
 
-1. [US 3.1 Temperature information](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)
+1. [_US 3.1 Temperature information_](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability#us-31-temperature-information)
 2. [US 7.1: Measure cooking time] (https://github.com/openhsorg/openhs/wiki/US7:-Time-Monitoring)
 
 ## 2. List of components
