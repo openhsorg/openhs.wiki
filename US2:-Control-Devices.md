@@ -11,7 +11,7 @@ _Ease control of heating in each room. Setup of time temperature profile for eac
 ## US2.2: Socket Control
 _Time profile setup for each socket in the house. Just for general purpose._
 
-### US2.3: Outside lights control
+## US2.3: Outside lights control
 _Turn on/off and status of each light. Sleep mode._
 
 **Solutions (Units solving requirement):**<br>
@@ -32,25 +32,20 @@ _Washing machine, oven, stove, etc..  Emergency stop._
 
 ## US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
 
-***
+## US2.9: Water control
+_Start, stop and measurement of water distribution._
 
-**US2.9: Water control:** Start, stop and measurement of water distribution.
+## US2.10: Outside door locking
+_Lock/unlock of entrance gate or doors. Providing status._
 
-***
+## US2.11: Retention water tank control
+_Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water._
 
-**US2.10: Outside door locking:** Lock/unlock of entrance gate or doors. Providing status.
+## US2.12: Circular hot water pump
+_Depending on the people being in house the circulation of hot water between boiler and bathrooms should be initiated._
 
-***
-
-**US2.11: Retention water tank control:** Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water.
-
-***
-
-**US2.12: Circular hot water pump:** Depending on the people being in house the circulation of hot water between boiler and bathrooms should be initiated.
-
-***
-
-**US2.13: Smoke chamber control:** Maintenance of proper temperature, alarm of outer-limit temperature.
+## US2.13: Smoke chamber control
+_Maintenance of proper temperature, alarm of outer-limit temperature._
 
 ***
 
