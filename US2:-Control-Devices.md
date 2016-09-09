@@ -30,7 +30,8 @@ _General control, time profile, light or shine detection. Automatic setup based 
 ## US2.7: Home appliance start/stop and time profiles
 _Washing machine, oven, stove, etc..  Emergency stop._
 
-## US2.8: Christmas lights control:** Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting.
+## US2.8: Christmas lights control
+_Connect lights to specified sockets and setup profiles, dimming and general play with timing and lighting._
 
 ## US2.9: Water control
 _Start, stop and measurement of water distribution._
