@@ -35,11 +35,14 @@ _Connect lights to specified sockets and setup profiles, dimming and general pla
 ## US2.9: Water control
 _Start, stop and measurement of water distribution._
 
-## US2.10: Doors access control
+## US 2.10: Doors access control
 _Management of doors access._
 
-### US2.10.1: Outside door locking/unlocking
+### US 2.10.1: Outside door locking/unlocking
 _Lock/unlock of entrance gate or doors. Providing status._
+
+### US 2.10.2: Automatic door management
+_Lock/unlock management of the doors._
 
 ## US2.11: Retention water tank control
 _Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water._
