@@ -36,7 +36,7 @@ _Displays my overall water consumption._
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="50" align="left">
 _Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
 
-## US 7.1: Measure cooking time
+### US 7.1: Measure cooking time
 _I just need to know how long I'm cooking a meal._
 
 **Solution:**
