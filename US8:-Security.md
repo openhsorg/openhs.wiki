@@ -6,13 +6,16 @@ _Monitoring of persons and pets inside and outside home._
 ***
 
 ## US8.1: Camera System
-_Cameras initiated by move detection making record available via Internet._
+_Camera monitoring._
+
+### US8.1.1: Outside motion launched camera
+_Cameras initiated by move detection making record stored on HDD_
 
 ## US8.2: Position Monitoring
 _Monitoring of persons and pets inside and outside home._
 
 ### US8.2.1: Intruder detection impacting doors and windows
-_There shall be detected any attempt at unapproved entering of the house by doors and windows._
+_There shall be detected any opening of doors and windows._
 
 **Units solving requirement:**<br>
 [U17: IQRF Sensor Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<br>
