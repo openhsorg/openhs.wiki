@@ -8,8 +8,11 @@ _Monitoring of persons and pets inside and outside home._
 ## US8.1: Camera System
 _Camera monitoring._
 
-### US8.1.1: Outside motion launched camera
-_Cameras initiated by move detection making record stored on HDD_
+### US8.1.1: Camera inside/outside
+_Camera monitoring space._
+
+### US8.1.2: Camera inside/outside with recording
+_Outside camera monitoring space recording data to home storage._
 
 ## US8.2: Position Monitoring
 _Monitoring of persons and pets inside and outside home._
