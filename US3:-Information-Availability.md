@@ -27,14 +27,20 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 ## US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
 
-## US 3.5 Power consumption statistics
+## US 3.5 Actual and Statistics data
+_Show actual and statistic data._
+
+### US 3.5.1 Power consumption statistics
 _Displays my overall power consumption._
 
-## US 3.6 Gas consumption statistics
+### US 3.5.2 Gas consumption statistics
 _Displays my overall gas consumption._
 
-## US 3.7 Water consumption statistics
+### US 3.5.3 Water consumption statistics
 _Displays my overall water consumption._
+
+### US 3.5.4 Amount of water in retention tank 
+_Displays amount of water and statistics._
 
 ## US 3.8 Time monitoring
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="60" align="left">
