@@ -4,13 +4,13 @@ _I want to get any information about my house anywhere and anytime I need. Infor
 
 ***
 
-## US 3.1 Temperature information:
+# US 3.1 Temperature information:
 _Information about temperature rooms, outside temperature and frost outside._
 
 * [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature)
 * [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 
-## US 3.2 Home bell
+# US 3.2 Home bell
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeBell.jpg?raw=true" height="60" align="left">
 _Visitors ring the bell_<br><br>
 
@@ -24,7 +24,7 @@ _Intelligent bell. Detection of person at doors and announcement it without need
 
 * No solution yet...
 
-## US 3.3 Open window monitoring
+# US 3.3 Open window monitoring
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Window.png?raw=true" height="60" align="left">
 _Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
 
