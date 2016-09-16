@@ -5,7 +5,7 @@ _Monitoring of persons and pets inside and outside home._
 
 ***
 
-## US8.1: Camera System
+# US8.1: Camera System
 _Camera monitoring._
 
 ### US8.1.1: Camera inside/outside
@@ -17,7 +17,7 @@ _Camera monitoring space._
 ### US8.1.2: Camera inside/outside with recording
 _Camera monitoring space recording data to home storage. The recording can be triggered by motion detection or time schedule._
 
-## US8.2: Position Monitoring
+# US8.2: Position Monitoring
 _Monitoring of persons and pets inside and outside home._
 
 ### US8.2.1: Intruder detection impacting doors and windows
@@ -26,5 +26,5 @@ _There shall be detected any opening of doors and windows._
 **Units solving requirement:**<br>
 [U17: IQRF Sensor Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<br>
 
-## US8.3: Weather alarm
+# US8.3: Weather alarm
 _Coming storms, tornados and another dangers._
