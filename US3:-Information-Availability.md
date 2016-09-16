@@ -48,4 +48,4 @@ _I just need to know how long I'm cooking a meal._<br>
 
 **Solution:**
 
-1. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System) Home information system with iPad as an user interface on the wall or fridge.
+1. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
