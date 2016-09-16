@@ -4,6 +4,7 @@ This is a radio sensor unit providing information about closing doors, windows, 
 
 ## 1 Links to requirements
 
+* _[US 3.3](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability#us-33-open-window-monitoring)_
 * _[US8.2.1: Intruder detection impacting doors and windows](https://github.com/openhsorg/openhs/wiki/US8:-Security#us821-intruder-detection-impacting-doors-and-windows)_
 
 ## 2 List of components
