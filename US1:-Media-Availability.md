@@ -4,7 +4,7 @@ I want to reach my vacation images, favorite movies and songs anywhere and anyti
 
 ***
 
-## US 1.1: Home cinema
+# US 1.1: Home cinema
 _TV set as media center._
 
 <br>
