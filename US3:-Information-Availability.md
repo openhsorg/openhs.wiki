@@ -29,6 +29,7 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 _Detection of letter or parcel in letter box._
 
 ## US 3.5 Actual and Statistics data
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Statistics.jpg?raw=true" height="60" align="left">
 _Show actual and statistic data._
 
 ### US 3.5.1 Power consumption statistics
