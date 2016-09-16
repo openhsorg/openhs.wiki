@@ -22,8 +22,7 @@ _Intelligent bell. Detection of person at doors and announcement it without need
 ## US 3.3 Open window monitoring
 _Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
 
-**Solutions (Units solving requirement):**<br>
-1. [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)<br>
+* [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
 
 ## US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
@@ -45,5 +44,4 @@ _Takes care of any reminders, time information, alarms and time related tasks. T
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_measurement.jpg?raw=true" height="40" align="left">
 _I just need to know how long I'm cooking a meal._<br>
 
-**Solutions (Units solving requirement):**<br>
-1. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
+* [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
