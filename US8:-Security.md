@@ -12,7 +12,7 @@ _Camera monitoring._
 _Camera monitoring space._
 
 ### US8.1.2: Camera inside/outside with recording
-_Outside camera monitoring space recording data to home storage._
+_Camera monitoring space recording data to home storage. The recording can be triggered by motion detection or time schedule._
 
 ## US8.2: Position Monitoring
 _Monitoring of persons and pets inside and outside home._
