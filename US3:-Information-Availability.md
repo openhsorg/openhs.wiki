@@ -68,4 +68,5 @@ _Takes care of any reminders, time information, alarms and time related tasks. T
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_measurement.jpg?raw=true" height="40" align="left">
 _I just need to know how long I'm cooking a meal._<br>
 
+<br>
 * [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
