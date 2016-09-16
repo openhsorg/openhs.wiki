@@ -17,10 +17,12 @@ _Visitors ring the bell_<br><br>
 ### US 3.2.1 Classical wireless bell
 _Classical push button with signalization of ringing._
 
-* Awaiting for solution
+* No solution yet...
 
 ### US 3.2.2 Intelligent wireless bell
 _Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
+
+* No solution yet...
 
 ## US 3.3 Open window monitoring
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Window.png?raw=true" height="60" align="left">
@@ -31,6 +33,8 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 
 ## US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
+
+* No solution yet...
 
 ## US 3.5 Actual and Statistics data
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Statistics.jpg?raw=true" height="60" align="left">
