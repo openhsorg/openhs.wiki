@@ -31,7 +31,7 @@ _Detection of opened windows. Shows four position - closed, open ventilation, op
 <br>
 * [U17: IQRF Sensor Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)
 
-## US 3.4 Letter box detection:
+# US 3.4 Letter box detection:
 _Detection of letter or parcel in letter box._
 
 * No solution yet...
@@ -60,7 +60,7 @@ _Displays amount of water and statistics._
 
 * No solution yet...
 
-## US 3.8 Time monitoring
+# US 3.8 Time monitoring
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="60" align="left">
 _Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
 
