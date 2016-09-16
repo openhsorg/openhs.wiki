@@ -36,30 +36,6 @@ _Detection of letter or parcel in letter box._
 
 * No solution yet...
 
-# US 3.5 Actual and Statistics data
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Statistics.jpg?raw=true" height="60" align="left">
-_Show actual and statistic data._<br><br>
-
-### US 3.5.1 Power consumption statistics
-_Displays my overall power consumption._
-
-* No solution yet...
-
-### US 3.5.2 Gas consumption statistics
-_Displays my overall gas consumption._
-
-* No solution yet...
-
-### US 3.5.3 Water consumption statistics
-_Displays my overall water consumption._
-
-* No solution yet...
-
-### US 3.5.4 Amount of water in retention tank 
-_Displays amount of water and statistics._
-
-* No solution yet...
-
 # US 3.8 Time monitoring
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/time_monitoring.jpg?raw=true" height="60" align="left">
 _Takes care of any reminders, time information, alarms and time related tasks. This also takes care of any appliance maintenance periods, pets meals, etc..._
@@ -70,3 +46,29 @@ _I just need to know how long I'm cooking a meal._<br>
 
 <br>
 * [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
+
+# US 3.10 Actual and Statistics data
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Statistics.jpg?raw=true" height="60" align="left">
+_Show actual and statistic data._<br><br>
+
+### US 3.10.1 Power consumption statistics
+_Displays my overall power consumption._
+
+* No solution yet...
+
+### US 3.10.2 Gas consumption statistics
+_Displays my overall gas consumption._
+
+* No solution yet...
+
+### US 3.10.3 Water consumption statistics
+_Displays my overall water consumption._
+
+* No solution yet...
+
+### US 3.10.4 Water tank consumption statistics
+_Displays amount of water and statistics._
+
+* No solution yet...
+
+
