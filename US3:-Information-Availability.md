@@ -21,7 +21,7 @@ _Classical push button with signalization of ringing._
 _Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
 
 ## US 3.3 Open window monitoring
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/window.png?raw=true" height="60" align="left">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/Window.jpg?raw=true" height="60" align="left">
 _Detection of opened windows. Shows four position - closed, open ventilation, open micro-ventilation, opened window._
 
 * [U17: Sensor OpenHS IQRF Magnetic] (https://github.com/openhsorg/openhs/wiki/U17:-Sensor-OpenHS-IQRF-Magnetic)
