@@ -12,6 +12,12 @@ _Information about temperature rooms, outside temperature and frost outside._
 2. [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System) Home information system with iPad as an user interface on the wall or fridge.
 
 ## US 3.2 Home bell
+_Visitors rings the bell_
+
+### US 3.2.1 Classical wireless bell
+_Classical push button with signalization of ringing._
+
+### US 3.2.2 Intelligent wireless bell
 _Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
 
 ## US 3.3 Open window monitoring
