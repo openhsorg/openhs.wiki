@@ -17,6 +17,8 @@ _Visitors ring the bell_<br><br>
 ### US 3.2.1 Classical wireless bell
 _Classical push button with signalization of ringing._
 
+* Awaiting for solution
+
 ### US 3.2.2 Intelligent wireless bell
 _Intelligent bell. Detection of person at doors and announcement it without need to push the bell._
 
