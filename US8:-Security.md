@@ -11,6 +11,9 @@ _Camera monitoring._
 ### US8.1.1: Camera inside/outside
 _Camera monitoring space._
 
+**Units solving requirement:**<br>
+[U18: Web camera Raspberry unit](https://github.com/openhsorg/openhs/wiki/U18:-Web-camera-raspberry-unit)
+
 ### US8.1.2: Camera inside/outside with recording
 _Camera monitoring space recording data to home storage. The recording can be triggered by motion detection or time schedule._
 
