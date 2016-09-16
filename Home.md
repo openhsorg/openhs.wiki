@@ -67,6 +67,7 @@ Principle how to develop, maintain and reuse these units [you can find there...]
 15. [U15: IQRF Sensor Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Sensor---Moisturize)
 16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 17. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)
+18. [U18: Web camera raspberry unit](https://github.com/openhsorg/openhs/wiki/U18:-Web-camera-raspberry-unit)
 
 ## OpenHS Concept & Architecture:
 1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
