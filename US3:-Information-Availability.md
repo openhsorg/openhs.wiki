@@ -12,7 +12,7 @@ _Information about temperature rooms, outside temperature and frost outside._
 
 ## US 3.2 Home bell
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeBell.png?raw=true" height="60" align="left">
-_Visitors rings the bell_<br><br>
+_Visitors ring the bell_<br><br>
 
 ### US 3.2.1 Classical wireless bell
 _Classical push button with signalization of ringing._
