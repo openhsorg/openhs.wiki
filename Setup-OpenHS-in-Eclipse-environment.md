@@ -26,4 +26,5 @@ Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to yo
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/RunConfiguration.png)<br><br>
 9. Open your web browser ant type **http://localhost:7070/openhs**.
 You should see admin page of OpenHS.
+[AdminPage](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/AdminPage.jpg)
  
