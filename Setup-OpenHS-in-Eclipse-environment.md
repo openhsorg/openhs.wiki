@@ -19,7 +19,7 @@
 5. Repeate step #4 for folder **../openhs/modules/lib**
 6. **Now you can see no Error in projects**
 7. **Copy OPENHS home folder**<br>
-Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  On Linux you then have somethink like **/home/mervin/openhs/** 
+Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  On Linux you then have somethink like **/home/user1/openhs/** 
 8. Run Openhs
   * Select in menu **Run/Run Configurations..**
   * In left unwrap **OSGi Framework** item and select **OpenHS_Test**. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.<br>
