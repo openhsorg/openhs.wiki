@@ -18,7 +18,7 @@
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
 5. Repeate step #4 for folder **../openhs/modules/lib**
 6. **Now you can see no Error in projects**
-7. **Copy OPENHS home folder**
+7. **Copy OPENHS home folder**<br>
 Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  
 8. Run Openhs
   * Select in menu **Run/Run Configurations..**
