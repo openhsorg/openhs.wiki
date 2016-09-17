@@ -1,3 +1,5 @@
+You can run **start.sh** script in your folder with bundles, or you can do it manually this way:
+
 ### A. Independent deployment
 
 1. Open Terminal and go to folder with your bundles - there is **/plugin** sub-folder.
