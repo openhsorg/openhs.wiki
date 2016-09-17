@@ -25,6 +25,7 @@ This page describes how to deploy OpenHS system in Eclipse...
 
 9. Then click **Finish**.
 
-10. Copy **Configuration** folder with **config.ini** file to folder **plugins** which is placed in your folder where you exported bundles.
+10. Right click on project **deployer** and select **Run As -> Run Configuration**.  Enter path to deployed folder **/plugins** and click **Apply** and **Run**. 
+![Picture](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/DeployOpenHS/18.PNG)
 
-10. [How to run deployment is there.](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+11. [How to run deployment is there.](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
