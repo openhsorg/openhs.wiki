@@ -1,4 +1,4 @@
-You can run **start.sh** script in your folder with bundles, or you can do it manually this way:
+You can run **start.sh** script in your folder with deployment, or you can do it manually this way:
 
 ### A. Independent deployment
 
