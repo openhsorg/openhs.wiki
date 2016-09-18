@@ -76,7 +76,7 @@ These units are designed to solve user stories above. Detail info is in the page
 1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
 2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
 3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
-4. [Create OpenHS deployment] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
+4. [Create OpenHS deployment in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
 5. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 6. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 7. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
