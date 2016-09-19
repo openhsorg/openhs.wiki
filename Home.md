@@ -83,3 +83,4 @@ These units are designed to solve user stories above. Detail info is in the page
 8. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
 
 ## For customers
+1. [Simple Setup and Run of OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
