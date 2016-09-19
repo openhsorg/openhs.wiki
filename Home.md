@@ -81,3 +81,5 @@ These units are designed to solve user stories above. Detail info is in the page
 6. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 7. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
 8. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
+
+## For customers
