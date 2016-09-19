@@ -1,4 +1,4 @@
-## OpenHS User Stories 
+# OpenHS User Stories 
 
 Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development) 
 
@@ -47,7 +47,7 @@ Principle how to create and maintain these user stories [you can find there...](
 **[US9: Safety] (https://github.com/openhsorg/openhs/wiki/US9:-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
 
-## OpenHS Units:
+# OpenHS Units:
 These units are designed to solve user stories above. Detail info is in the page of each unit. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)
@@ -68,3 +68,5 @@ These units are designed to solve user stories above. Detail info is in the page
 16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 17. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)
 18. [U18: Web camera raspberry unit](https://github.com/openhsorg/openhs/wiki/U18:-Web-camera-raspberry-unit)
+
+***
