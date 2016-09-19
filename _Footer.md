@@ -1,4 +1,4 @@
-# For customers
+# Get It & Setup
 1. [Simple Setup and Run of OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
  
 # OpenHS Concept & Architecture:
