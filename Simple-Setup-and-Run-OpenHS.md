@@ -1,1 +1,2 @@
-1. Run script **[openhs_setup](https://github.com/openhsorg/openhs/blob/master/tools/openhs_setup.sh)**
+1. Run script **[openhs_setup](https://github.com/openhsorg/openhs/blob/master/tools/openhs_setup.sh)**. This also starts openhs.
+2. Open your web browser and enter address: **http://localhost:7070/openhs** on the computer where you setup OpenHS, or **http://192.168.1.1:7070/openhs** on any other computer in your network or Internet. Please change IP address (192.168.1.1 by your actual conditions).   
