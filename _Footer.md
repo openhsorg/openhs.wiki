@@ -1,4 +1,7 @@
 # What is handy:
+
+## For customers
+1. [Simple Setup and Run of OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
  
 ## OpenHS Concept & Architecture:
 1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
@@ -12,9 +15,6 @@
 6. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 7. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
 8. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
-
-## For customers
-1. [Simple Setup and Run of OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
 
 ## Links
 * **[Wiki Homepage](https://github.com/openhsorg/openhs/wiki)**
