@@ -7,6 +7,9 @@ _I want to get any information about my house anywhere and anytime I need. Infor
 # US 3.1 Temperature information:
 _Information about temperature rooms, outside temperature and frost outside._
 
+### US 3.1.1 Meteostation
+_See In/Out temperature together with weather predictions._
+
 * [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature)
 * [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 
