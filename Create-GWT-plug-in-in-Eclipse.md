@@ -15,10 +15,10 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/6.png)
 8. All changes should look like this (be careful of version if you copy this):
 
-<code>Manifest-Version: 1.0</code></br>
-<code>Bundle-ManifestVersion: 2</code></br>
-<code>Bundle-Name: Test</code></br>
-<code>Bundle-SymbolicName: org.openhs.gwt.test</code></br>
+<code>Manifest-Version: 1.0</code><br>
+<code>Bundle-ManifestVersion: 2</code><br>
+<code>Bundle-Name: Test</code><br>
+<code>Bundle-SymbolicName: org.openhs.gwt.test</code><br>
 <code>Bundle-Version: 1.0.0.qualifier</code></br>
 <code>Export-Package: org.openhs.gwt.test,</code></br>
 <code> org.openhs.gwt.test.client,</code></br>
