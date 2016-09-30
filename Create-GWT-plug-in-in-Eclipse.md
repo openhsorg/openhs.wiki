@@ -3,17 +3,35 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 1. In Eclipse select **File/New/Other** menu
 2. In dialogue please select **Web Application Project** and click **Next**
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/1.png)
-3. Enter **Project name**, Package, path... by the picture and vlick **Next**.
+3. Enter **Project name**, Package, path... by the picture and click **Finish**.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/2.png)
+4. Right click on the project name and from menu select **Configure->Convert to Plug-in Project**. In the dialogue click **Finish**.
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/3.png)
+5. Open **MANIFEST.MF** and add to **Execution Enviroment** your version of Java.
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/4.png)
+6. In **Dependencies** tab import **javax.servlet** and **javax.servlet.http**.
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/5.png)
+7. In **Runtime** tabe add **Classpath** as it is shown in the picture.
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/6.png)
+8. All changes should look like this (be careful of version if you copy this):
 
-4. Uncheck **Generate an activator..** and click **Finish**.
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/New_Plug_In_Project2.PNG)
-5. Right click on project in the **Project Explorer** and select **New/Class**. Enter the **Name** of the Class and click **Finish**.
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/JavaClass.PNG)
-6. In class create two methods **activate** and **deactivate** and some print out inside first one.
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ClassTest2.PNG)
-7. Right click on **project name** in Project Explorer and select **New/Folder**.
-8. In dialogue enter to **Folder name** field **OSGI-INF**, make sure you have selected your actual project and click **Finish**.
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Test
+Bundle-SymbolicName: org.openhs.gwt.test
+Bundle-Version: 1.0.0.qualifier
+Export-Package: org.openhs.gwt.test,
+ org.openhs.gwt.test.client,
+ org.openhs.gwt.test.server,
+ org.openhs.gwt.test.shared
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Import-Package: javax.servlet;version="3.1.0",
+ javax.servlet.http;version="3.1.0"
+Bundle-ClassPath: war/WEB-INF/lib/gwt-servlet.jar,
+ .,
+ war/WEB-INF/lib/,
+ war/
+
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/NewFolder.PNG)
 9. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Component_def_wizard.PNG)
