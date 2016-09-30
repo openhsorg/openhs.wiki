@@ -39,6 +39,8 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 <code>Jetty-WarFolderPath: war</code><br>
 <code>Web-ContextPath: /greet</code><br>
 
+10. Right click on project name
+
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/NewFolder.PNG)
 9. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Component_def_wizard.PNG)
