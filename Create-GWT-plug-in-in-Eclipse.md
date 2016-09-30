@@ -19,18 +19,18 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 <code>Bundle-ManifestVersion: 2</code><br>
 <code>Bundle-Name: Test</code><br>
 <code>Bundle-SymbolicName: org.openhs.gwt.test</code><br>
-<code>Bundle-Version: 1.0.0.qualifier</code></br>
-<code>Export-Package: org.openhs.gwt.test,</code></br>
-<code> org.openhs.gwt.test.client,</code></br>
-<code> org.openhs.gwt.test.server,</code></br>
-<code> org.openhs.gwt.test.shared</code></br>
-<code>Bundle-RequiredExecutionEnvironment: JavaSE-1.8</code></br>
-<code>Import-Package: javax.servlet;version="3.1.0",</code></br>
-<code> javax.servlet.http;version="3.1.0"</code></br>
-<code>Bundle-ClassPath: war/WEB-INF/lib/gwt-servlet.jar,</code></br>
-<code> .,</code></br>
-<code> war/WEB-INF/lib/,</code></br>
-<code> war/</code></br>
+<code>Bundle-Version: 1.0.0.qualifier</code><br>
+<code>Export-Package: org.openhs.gwt.test,</code><br>
+<code> org.openhs.gwt.test.client,</code><br>
+<code> org.openhs.gwt.test.server,</code><br>
+<code> org.openhs.gwt.test.shared</code><br>
+<code>Bundle-RequiredExecutionEnvironment: JavaSE-1.8</code><br>
+<code>Import-Package: javax.servlet;version="3.1.0",</code><br>
+<code> javax.servlet.http;version="3.1.0"</code><br>
+<code>Bundle-ClassPath: war/WEB-INF/lib/gwt-servlet.jar,</code><br>
+<code> .,</code><br>
+<code> war/WEB-INF/lib/,</code><br>
+<code> war/</code><br>
 
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/NewFolder.PNG)
 9. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
