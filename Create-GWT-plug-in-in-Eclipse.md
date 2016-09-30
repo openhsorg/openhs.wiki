@@ -1,8 +1,11 @@
+You have to have installed GWT plugin in Eclipse - [Link...](https://developers.google.com/eclipse/docs/install-eclipse-4.6)
+
 1. In Eclipse select **File/New/Other** menu
-2. In dialogue please select **Plug-in Project** and click **Next**
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Create_Plug_In.PNG)
-3. Enter **Project name** following OpenHS naming convention. Uncheck **Use default location** and enter **Location** to your folder. Please use the last level of folder structure with the same name as the module. Click **Next**.
-![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/New_Plug_In_Project.PNG)
+2. In dialogue please select **Web Application Project** and click **Next**
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/1.png)
+3. Enter **Project name**, Package, path... by the picture and vlick **Next**.
+![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/2.png)
+
 4. Uncheck **Generate an activator..** and click **Finish**.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/New_Plug_In_Project2.PNG)
 5. Right click on project in the **Project Explorer** and select **New/Class**. Enter the **Name** of the Class and click **Finish**.
