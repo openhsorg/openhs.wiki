@@ -18,8 +18,7 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 <code>Jetty-WarFolderPath: war</code><br>
 <code>Web-ContextPath: /greet</code><br>
 
-9. All changes should look like this (be careful of version if you copy this):
-
+9. All changes should look like this (be careful of file versions if you copy this):
 <code>Manifest-Version: 1.0</code><br>
 <code>Bundle-ManifestVersion: 2</code><br>
 <code>Bundle-Name: Test</code><br>
