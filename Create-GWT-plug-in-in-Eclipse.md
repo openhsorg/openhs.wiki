@@ -61,7 +61,7 @@ From Eclipse install:<br>
 12. Start plugins and use **http://localhost:9090/greet/** address.  You should see:<br>
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/8.png)
 
-Warning: The port you can change in  **org.openhs.jetty.config** project in file **/jettyhome/jetty-http.xml*** 
+**Warning:** The port you can change in  **org.openhs.jetty.config** project in file **/jettyhome/jetty-http.xml** 
 
 
 
