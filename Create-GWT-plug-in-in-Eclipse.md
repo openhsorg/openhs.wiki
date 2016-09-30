@@ -42,6 +42,17 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 10. Right click on project name and select **Goole->GWT Compile**. In dialogue click **Compile**.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/7.png)
 11. Start your plug-in in **Run Configurations**.  There is a list of necessary jetty plugins:
+From modules/lib:
 <code>org.eclipse.jetty.deploy</code><br>
+<code>org.eclipse.jetty.osgi.boot</code><br>
+<code>org.eclipse.jetty.webapp</code><br>
+<code>org.eclipse.jetty.xml</code><br>
+From modules:
+<code>org.openhs.jetty.config</code><br>
+From Eclipse install:
+<code>org.eclipse.jetty.http</code><br>
+
+12. 
+
 
  
