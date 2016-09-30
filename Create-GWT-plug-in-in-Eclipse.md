@@ -13,7 +13,12 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/5.png)
 7. In **Runtime** tabe add **Classpath** as it is shown in the picture.
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/GWT_Plugin/6.png)
-8. All changes should look like this (be careful of version if you copy this):
+8. In **MANIFEST.MF** tab insert:
+
+<code>Jetty-WarFolderPath: war</code><br>
+<code>Web-ContextPath: /greet</code><br>
+
+9. All changes should look like this (be careful of version if you copy this):
 
 <code>Manifest-Version: 1.0</code><br>
 <code>Bundle-ManifestVersion: 2</code><br>
@@ -31,6 +36,8 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 <code> .,</code><br>
 <code> war/WEB-INF/lib/,</code><br>
 <code> war/</code><br>
+<code>Jetty-WarFolderPath: war</code><br>
+<code>Web-ContextPath: /greet</code><br>
 
 ![New Class](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/NewFolder.PNG)
 9. New **OSGI-INF** has been created. Right click on that and select **New/Other** and in the dialogue please select **Component Definition** and click **Next**. 
