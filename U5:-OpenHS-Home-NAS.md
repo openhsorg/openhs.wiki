@@ -93,7 +93,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  Now type this command in a terminal, and enter pi's password twice:
 
- <code>$ smbpasswd -a pi</code>
+ <code>$ sudo smbpasswd -a pi</code>
 
 6. Connect external folders pernamently from clients (your PC, laptop, etc...)
 
