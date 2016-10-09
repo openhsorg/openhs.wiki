@@ -78,9 +78,9 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  
  You also need to add the following section of code to smb.conf below Share Definitions section:
 
- [pihome]
-   <br>comment= Pi Home
-   <br>path=/mnt/NAS3/Data/Video
+ [Video]
+   <br>comment= Home videos
+   <br>path=/mnt/NAS1/Data/Video
    <br>browseable=Yes
    <br>writeable=Yes
    <br>only guest=no
