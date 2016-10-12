@@ -20,9 +20,4 @@ $ ./openhs_setup.sh
 ```
 These commands create "openhs" folder in home and run openhs itself. 
 
-2. Open web browser an enter address <code>http://localhost:7070</code>.Jou should see OpenHS welcome screen.
-
-## 4. Links
-1. [OpenHS Home](https://github.com/openhsorg/openhs/wiki)
-2. [OpenHS Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Architecture)
-3. [OpenHS Software Core Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Software-Core-Architecture)
+2. Open web browser an enter address <code>http://localhost:7070</code>.You should see OpenHS welcome screen.
