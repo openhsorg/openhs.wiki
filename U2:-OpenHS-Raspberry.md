@@ -18,5 +18,4 @@ $ wget -N https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs
 $ sudo chmod +x openhs_setup.sh
 $ ./openhs_setup.sh
 ```
-These commands create "openhs" folder in home and run openhs itself. 
-Open web browser an enter address <code>http://localhost:7070</code>.You should see OpenHS welcome screen.
+These commands create "openhs" folder in home and run openhs itself.  Open web browser an enter address <code>http://localhost:7070</code>.You should see OpenHS welcome screen.
