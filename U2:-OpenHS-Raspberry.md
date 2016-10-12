@@ -1,6 +1,7 @@
 OpenHS computer unit based on [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) unit. Unit is wifi connected to home router and contains OpenHS core modules. 
 
 ## 1. List of components
+Please use components in the list. Click on component redirects you to the component itself.
 | Picture  | Name | Parameters | Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)||| 90 |
