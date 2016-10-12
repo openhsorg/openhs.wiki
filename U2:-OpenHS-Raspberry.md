@@ -1,4 +1,4 @@
-OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home router and contains OpenHS core modules. 
+OpenHS computer unit based on [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) unit. Unit is wifi connected to home router and contains OpenHS core modules. 
 
 ## 1. List of components
 | Picture  | Name | Parameters | Pcs | $ |
