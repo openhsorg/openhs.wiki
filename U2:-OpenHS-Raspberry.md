@@ -19,13 +19,8 @@ $ wget -N https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs
 $ sudo chmod +x openhs_setup.sh
 $ ./openhs_setup.sh
 ```
+These commands create "openhs" folder in home and run openhs itself. Open web browser an enter address <code>http://localhost:7070</code>.
 
-2. Run OpenHS setup script on the Raspberry. [Link there...](https://github.com/openhsorg/openhs/tree/master/hardware_units/computer_unit_r)
-  * Script will ask for new unit name, new user and login. User is set with admin privileges.
-  * Script will update Raspberry
-  * Script will setup basic software
-3. Open web browser an enter address: `http://localhost:7070/openhs`
-4. You see the OpenHS admin page
 
 ## 5. Links
 1. [OpenHS Home](https://github.com/openhsorg/openhs/wiki)
