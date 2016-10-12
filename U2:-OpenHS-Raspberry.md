@@ -18,8 +18,14 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 | OpenHS core | latest | [Link to setup script...](https://github.com/openhsorg/openhs/tree/master/hardware_units/computer_unit_r) |
 
 ## 4. Software setup
+### 4.1 install Raspberry Pi sofware
+There
 ### 4.1 Install OpenHS on the module
-1. Turn on Raspberry
+
+1.Open Terminal and use follofing commands: 
+
+<code>https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs_setup.sh</code>
+
 2. Run OpenHS setup script on the Raspberry. [Link there...](https://github.com/openhsorg/openhs/tree/master/hardware_units/computer_unit_r)
   * Script will ask for new unit name, new user and login. User is set with admin privileges.
   * Script will update Raspberry
