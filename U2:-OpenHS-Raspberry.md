@@ -21,4 +21,4 @@ $ wget -N https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs
 $ sudo chmod +x openhs_setup.sh
 $ ./openhs_setup.sh
 ```
-These commands create "openhs" folder in home and run openhs itself.  Open web browser on any device an enter address <code>http://localhost:7070</code> where **localhost** must be replaced by IP address of this computer unit. Then you should see OpenHS welcome screen.
+These commands create **openhs** folder in **home** folder and run openhs itself.  Open web browser on any device connected to you router an enter address <code>http://localhost:7070</code> where **localhost** must be replaced by IP address of this computer unit. Then you should see OpenHS welcome screen.
