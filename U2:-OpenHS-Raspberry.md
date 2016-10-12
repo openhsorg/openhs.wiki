@@ -9,7 +9,7 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/U2_Assembly.png?raw=true" height="300" align="middle">
 
-1. Use [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) unit.
+1. Use [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) unit. This unit has to be fully installed.
 2. Plug in ConnectIT USB dongle.
 
 ## 3. Software modules
@@ -19,10 +19,10 @@ OpenHS computer unit based on Raspberry Pi. Unit is wifi connected to home route
 
 ## 4. Software setup
 ### 4.1 Have prepared 
-[Link:](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2#3-software-setup)
+[U1:Raspberry Pi - software setup](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2#3-software-setup)
 ### 4.1 Install OpenHS on the module
 
-1.Open Terminal and use follofing commands: 
+1.Open Terminal and use following commands: 
 
 <code>https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs_setup.sh</code>
 
