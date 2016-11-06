@@ -18,4 +18,4 @@
 <br>`sudo apt-get install fritzing`
 
 #### 5. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
-Install [Tyescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
+Install [Typescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
