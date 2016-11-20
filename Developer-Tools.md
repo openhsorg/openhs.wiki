@@ -3,9 +3,8 @@
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
 
 #### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
-* **Install Arduino IDE on Ubuntu:**
+* **Install Arduino IDE on Ubuntu:**[https://www.arduino.cc/en/Guide/Linux](https://www.arduino.cc/en/Guide/Linux)
 
-`sudo apt-get update && sudo apt-get install arduino arduino-core`
 <br><br>For USB port use:
 <br>`sudo chmod a+rw /dev/ttyACM0`
 <br>`sudo chown username /dev/ttyUSB0`
