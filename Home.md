@@ -53,11 +53,11 @@ These units are designed to solve user stories above. Detail info is in the page
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
 
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
-3. [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)
-4. [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)
-5. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)
-6. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)
-7. [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)
+3. [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
+4. [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
+5. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
+6. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
+7. [U7: Arduino and Temp&Humidity sensor](https://github.com/openhsorg/openhs/wiki/U7:-Arduino-and-Temp&Humidity-sensor)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
 8. [U8: Home temperature](https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature)
 9. [U9: OpenHS Raspberry Relay Channel 8](https://github.com/openhsorg/openhs/wiki/U9:-OpenHS-Raspberry-Relay-Channel-8)
 10. [U10: IQRF Relay 1chan](https://github.com/openhsorg/openhs/wiki/U10:-IQRF-Relay-1chan)
