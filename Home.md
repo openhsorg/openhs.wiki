@@ -51,7 +51,6 @@ These user stories are defined by customers and reformulated and maintained by u
 These units are designed to solve user stories above. Detail info is in the page of each unit. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
-
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
 3. [U3: OpenHS Raspberry TV](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-TV)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
 4. [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus.png?raw=true" height="20" align="right">
