@@ -1,19 +1,17 @@
-# Get It & Setup
-1. [Simple Setup and Run of OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
- 
-# OpenHS Concept & Architecture:
-1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
+# For Customers:
+1. [Install & Run OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
 
-# Developers How To:
-1. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
-2. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
-3. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
-4. [Create OpenHS deployment in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
-5. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
-6. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
-7. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
-8. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
-9. [Create GWT plugin in Eclipse](https://github.com/openhsorg/openhs/wiki/Create-GWT-plug-in-in-Eclipse)
+# For Developers:
+1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
+2. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
+3. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
+4. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
+5. [Create OpenHS deployment in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
+6. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
+7. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
+8. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
+9. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
+10. [Create GWT plugin in Eclipse](https://github.com/openhsorg/openhs/wiki/Create-GWT-plug-in-in-Eclipse)
 
 # Links
 * **[Wiki Homepage](https://github.com/openhsorg/openhs/wiki)**
