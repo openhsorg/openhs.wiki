@@ -5,7 +5,7 @@
 #### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
 * **Install Arduino IDE on Ubuntu:**[https://www.arduino.cc/en/Guide/Linux](https://www.arduino.cc/en/Guide/Linux)
 
-<br><br>For USB port use:
+<br>For USB port use:
 <br>`sudo chmod a+rw /dev/ttyACM0`
 <br>`sudo chown username /dev/ttyUSB0`
 #### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
