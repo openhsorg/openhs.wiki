@@ -1,3 +1,5 @@
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+
 Fully extensible home NAS based on Raspberry Pi and external hard disks.
 
 ## 1. List of components
