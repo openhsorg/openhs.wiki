@@ -18,7 +18,8 @@ Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 
 1. Assemble Raspberry into the box.
 2. Insert SD card.
-3. Plug-in power adapter.
+3. Plug-in Wifi dongle
+4. Plug-in power adapter.
 
 ## 3. Software setup
 ### 3.1 Setup SD card
