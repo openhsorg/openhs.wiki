@@ -1,3 +1,5 @@
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/OpenElec.JPG" height="300" align="middle">
 
 ## 1. Hardware setup
