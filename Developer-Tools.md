@@ -1,20 +1,20 @@
-#### 1. UML diagrams - [http://www.umlet.com/](http://www.umlet.com/). 
+### 1. UML diagrams - [http://www.umlet.com/](http://www.umlet.com/). 
 * **Install:** Just copy JAR to eclipse\dropins\ folder.
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
 
-#### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
+### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
 * **Install Arduino IDE on Ubuntu:**[https://www.arduino.cc/en/Guide/Linux](https://www.arduino.cc/en/Guide/Linux)
 
 <br>For USB port use:
 <br>`sudo chmod a+rw /dev/ttyACM0`
 <br>`sudo chown username /dev/ttyUSB0`
-#### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
+### 3. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
 
-#### 4. Fritzing - [http://fritzing.org/home/](http://fritzing.org/home/)
+### 4. Fritzing - [http://fritzing.org/home/](http://fritzing.org/home/)
 * **Install on Ubuntu:**
 
 `sudo apt-get update`
 <br>`sudo apt-get install fritzing`
 
-#### 5. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
+### 5. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
 Install [Typescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
