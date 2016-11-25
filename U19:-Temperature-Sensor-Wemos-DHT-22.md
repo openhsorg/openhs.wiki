@@ -29,7 +29,8 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 3. Plug-in power adapter.
 
 ## 4 Upload software
-1. Please use Arduino IDE with MQTT and ArduinoSensors Libraries...
+1. Please use Arduino IDE for Wemos D1 mini...
+2. Instal Adafruit_Sensor, DHT and MQTT libraries.  [Source codes here...](https://github.com/openhsorg/openhs/tree/956d620aff4b21a115776ce2db124b12a28e7ae0/hardware_units/u19_temperature_sensor_wemos_dht22/libraries)
 2. Use "abc" commit of sensor software.  In the code change parameters specifying your Internet connection:
 
 <code>const char* host = "192.168.1.1";</code><br>
