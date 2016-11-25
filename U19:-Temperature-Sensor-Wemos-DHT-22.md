@@ -35,3 +35,5 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 <code>const char* host = "192.168.1.1";</code><br>
 <code>const char* ssid = "xxx";</code><br>
 <code>const char* password = "xxx";</code><br>
+
+## 5 Specification of MQTT message in net
