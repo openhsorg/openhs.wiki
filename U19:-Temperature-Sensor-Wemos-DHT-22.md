@@ -2,7 +2,7 @@
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
 
-IOT Wifi sensor.
+IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 
 ## 1 List of components
 | Picture  | Name |Parameters| Pcs | $ |
