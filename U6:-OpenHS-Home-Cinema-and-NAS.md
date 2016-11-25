@@ -5,7 +5,7 @@
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/U4_Assembly.png?raw=true" height="100">   | [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/U4_Assembly.png?raw=true" height="100">   | [U4: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-Cinema)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/U5_Assembly.png?raw=true" height="100">   | [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)|
 
 ## 2 Assemble parts
