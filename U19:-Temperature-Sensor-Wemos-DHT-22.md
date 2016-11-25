@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prototype.png?raw=true" height="20" align="right">
 IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 
 # A Prototype
