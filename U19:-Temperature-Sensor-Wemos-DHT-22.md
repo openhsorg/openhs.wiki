@@ -6,13 +6,13 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 
 # A Prototype
 
-## A.1 Parameters
+## 1 Parameters
 | Parameter  | value |
 | ------------- | ------------- |
 |  Wifi | Home wifi|
 |  Temperature | -20/80|
 
-## A.2 List of components
+## 2 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/Wemos_D1_mini.jpg?raw=true" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
@@ -20,18 +20,18 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
 | Sum | | | | 90 |
 
-## A.3 Assemble parts
+## 3 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
 
 1. Solder parts.
 2. Assemble together.
 3. Plug-in power adapter.
 
-## A.4. Software setup
-### A.4.1 Tools & Libraries
+## 4. Software setup
+### 4.1 Tools & Libraries
 1. [Arduino IDE](https://github.com/openhsorg/openhs/wiki/Developer-Tools#2-arduino-ide---httpswwwarduinoccenguidehomepage) 
 2. Arduino DHT Library
 3. Arduino MQTT Library
 
-### A.4.2 Software for sensor
+### 4.2 Software for sensor
 
