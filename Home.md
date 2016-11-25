@@ -65,7 +65,7 @@ These units are designed to solve user stories above. Principle how to develop, 
 2. [U14: IQRF Sensor - TLM](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 3. [U15: IQRF Sensor Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Sensor---Moisturize)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 4. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-5. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+5. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 
 
 ***
