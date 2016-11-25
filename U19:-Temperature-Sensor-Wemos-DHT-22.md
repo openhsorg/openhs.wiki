@@ -15,10 +15,9 @@ IOT Wifi sensor.
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
 
-1. Assemble Raspberry into the box.
-2. Insert SD card.
-3. Plug-in Wifi dongle
-4. Plug-in power adapter.
+1. Solder parts.
+2. Assemble together.
+3. Plug-in power adapter.
 
 ## 3. Software setup
 ### 3.1 Setup SD card
