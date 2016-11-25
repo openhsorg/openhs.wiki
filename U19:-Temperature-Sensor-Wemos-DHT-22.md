@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Prototype.jpg?raw=true" height="300" align="center">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
 
 IOT Wifi sensor.
 
