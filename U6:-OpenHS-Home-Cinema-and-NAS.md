@@ -1,11 +1,11 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/OpenElec.JPG" height="300" align="middle">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/OpenElec.JPG" height="300" align="middle">
 
 ## 1. List of components
 | Picture  | Name |
 | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/U4_Assembly.png?raw=true" height="100">   | [U4: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-Cinema)|
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/U3_Assembly.png?raw=true" height="100">   | [U3: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-Cinema)|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U5/U5_Assembly.png?raw=true" height="100">   | [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)|
 
 ## 2 Assemble parts
