@@ -7,7 +7,7 @@ IOT Wifi sensor.
 ## 1 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2 Model B](https://www.raspberrypi.org/)||| 60 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/Wemos_D1_mini.jpg?raw=true" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 60 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case||| 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/WIFI_mini_connectIT.jpg?raw=true" height="100">   | ConnectIT USB dongle| WiFi USB 802.11b/g/n, 150 Mb/s, USB 2.0 || 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
