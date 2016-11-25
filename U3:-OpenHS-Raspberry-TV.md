@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/OpenElec.JPG" height="300" align="middle">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/OpenElec.JPG" height="300" align="middle">
 
 ## 1. Hardware setup
 ### 1.1 List of components
@@ -10,8 +10,8 @@
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case||| 10 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/Tenda300.jpg?raw=true" height="100">   | Tenda USB dongle|||15|
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   |  [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV.png?raw=true" height="100">   | TV set||||
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U4/TV_remote.jpg?raw=true" height="100">   | TV remote controller||||
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/TV.png?raw=true" height="100">   | TV set||||
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U3/TV_remote.jpg?raw=true" height="100">   | TV remote controller||||
 | Sum | | | | 95 |
 
 ### 1.2 Assemble parts
