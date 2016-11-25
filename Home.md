@@ -48,7 +48,7 @@ These user stories are defined by customers and reformulated and maintained by u
 <br><br>
 
 # OpenHS Units:
-These units are designed to solve user stories above. Detail info is in the page of each unit. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
+These units are designed to solve user stories above. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 #### Systems...
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
