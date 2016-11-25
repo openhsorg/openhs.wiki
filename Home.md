@@ -57,7 +57,6 @@ These units are designed to solve user stories above. Detail info is in the page
 4. [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 5. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 6. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-9. [U9: OpenHS Raspberry Relay Channel 8](https://github.com/openhsorg/openhs/wiki/U9:-OpenHS-Raspberry-Relay-Channel-8)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 12. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 #### Sensors...
