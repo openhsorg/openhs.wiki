@@ -27,7 +27,7 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 2. Assemble together.
 3. Plug-in power adapter.
 
-## 4. Software
+## 4 Software
 ### 4.1 Sensor software
 1. Binaries:
 2. Source codes: [4d0203a4a35e1c1d556b121efe6702daa07ab5b0](https://github.com/openhsorg/openhs/commit/4d0203a4a35e1c1d556b121efe6702daa07ab5b0)
@@ -41,5 +41,5 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 2. Arduino DHT Library
 3. Arduino MQTT Library
 
-### 5.2 Software for sensor
+### 5 Setup sensor
 
