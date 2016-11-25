@@ -28,8 +28,7 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 2. Assemble together.
 3. Plug-in power adapter.
 
-## 4 Software
-1. Upload binary software to Wemos mini board
-2. Build from binary and upload to Wemos board
-3. Setup software
-
+## 4 Upload software
+1. Please use Arduino IDE with MQTT and ArduinoSensors Libraries...
+2. Use "abc" commit of sensor software.  Make following changes in the code:
+<code> aasdfsdfjsdfol sadklf dsf </code>
