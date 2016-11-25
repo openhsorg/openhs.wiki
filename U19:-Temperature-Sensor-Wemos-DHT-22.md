@@ -4,7 +4,9 @@
 
 IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 
-## 1 List of components
+# 1 Parameters
+
+# 2 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/Wemos_D1_mini.jpg?raw=true" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
