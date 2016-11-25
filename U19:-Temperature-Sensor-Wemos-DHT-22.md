@@ -7,18 +7,18 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 # 1 Prototype
 
 ## 1.1 Parameters
+| Parameter  | value |
+| ------------- | ------------- |
+|  Wifi | Home wifi|
+|  Temperature | -20/80|
+
+## 1.1 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/Wemos_D1_mini.jpg?raw=true" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/D1mini_DHT22_Shield_clean.jpg?raw=true" height="100">   | [DHT Pro Shield](https://www.wemos.cc/product/dht-pro-shield.html)||| 3 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
 | Sum | | | | 90 |
-
-## 1.1 List of components
-| Parameter  | value |
-| ------------- | ------------- |
-|  Wifi | Home wifi|
-|  Temperature | -20/80|
 
 ## 2 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
