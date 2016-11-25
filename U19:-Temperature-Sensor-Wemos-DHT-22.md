@@ -28,8 +28,9 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 3. Plug-in power adapter.
 
 ## 4. Load software
-1. Software release
-2. Compatible with OpenHS commit: 
+1. Sensor software
+2. OpenHS release
+3. OpenHS commit: [4d0203a4a35e1c1d556b121efe6702daa07ab5b0](https://github.com/openhsorg/openhs/commit/4d0203a4a35e1c1d556b121efe6702daa07ab5b0)
 
 ## 5. Build software
 ## 5.1 Tools & Libraries
