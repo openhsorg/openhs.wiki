@@ -23,15 +23,19 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 ## 3 Assemble parts
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/U19_Assembly.jpg?raw=true" height="300" align="center">
 
-1. Solder parts.
+1. Solder connectors to both boards.
 2. Assemble together.
 3. Plug-in power adapter.
 
-## 4. Software setup
-### 4.1 Tools & Libraries
+## 4. Load software
+1. Software release
+2. Compatible with OpenHS commit: 
+
+## 5. Build software
+## 5.1 Tools & Libraries
 1. [Arduino IDE](https://github.com/openhsorg/openhs/wiki/Developer-Tools#2-arduino-ide---httpswwwarduinoccenguidehomepage) 
 2. Arduino DHT Library
 3. Arduino MQTT Library
 
-### 4.2 Software for sensor
+### 5.2 Software for sensor
 
