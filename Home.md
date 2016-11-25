@@ -54,18 +54,18 @@ These units are designed to solve user stories above. Detail info is in the page
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 3. [U3: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-5. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-6. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-12. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-16. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+4. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+5. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+6. [U12: OpenHS Raspberry Iqrf](https://github.com/openhsorg/openhs/wiki/U12:-OpenHS-Raspberry-Iqrf)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+7. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 #### Sensors...
 
-10. [U10: IQRF Relay 1chan](https://github.com/openhsorg/openhs/wiki/U10:-IQRF-Relay-1chan)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-14. [U14: IQRF Sensor - TLM](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-15. [U15: IQRF Sensor Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Sensor---Moisturize)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-17. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-19. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+1. [U10: IQRF Relay 1chan](https://github.com/openhsorg/openhs/wiki/U10:-IQRF-Relay-1chan)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+2. [U14: IQRF Sensor - TLM](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+3. [U15: IQRF Sensor Moisturize](https://github.com/openhsorg/openhs/wiki/U15:-IQRF-Sensor---Moisturize)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+4. [U17: IQRF Sensor - Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+5. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 
 ***
