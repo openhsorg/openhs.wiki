@@ -30,7 +30,7 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 
 ## 4 Upload software
 1. Please use Arduino IDE with MQTT and ArduinoSensors Libraries...
-2. Use "abc" commit of sensor software.  Make following changes in the code:
+2. Use "abc" commit of sensor software.  In the code change parameters specifying your Internet connection:
 
 <code>const char* host = "192.168.1.1";</code><br>
 <code>const char* ssid = "xxx";</code><br>
