@@ -10,7 +10,7 @@ _Information about temperature rooms, outside temperature and frost outside._
 ### US 3.1.1 Meteostation
 _See In/Out temperature together with weather predictions._
 
-* [U8: OpenHS Home Temperature - Arduino] (https://github.com/openhsorg/openhs/wiki/U8:-Home-temperature)
+* [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22e)
 * [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 
 # US 3.2 Home bell
