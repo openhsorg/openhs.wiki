@@ -5,9 +5,8 @@ _I want to get any information about my house anywhere and anytime I need. Infor
 ***
 
 # US 3.1 Temperature information:
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/temp.png?raw=true" height="60" align="left"><br><br>
-_Information about temperature rooms, outside temperature and frost outside._
-
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/temp.png?raw=true" height="60" align="left">
+_Information about temperature rooms, outside temperature and frost outside._<br><br>
 
 ### US 3.1.1 Meteostation
 _See In/Out temperature together with weather predictions._
