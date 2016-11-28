@@ -35,7 +35,7 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 <code>const char* host = "192.168.1.1";</code><br>
 <code>const char* ssid = "xxx";</code><br>
 <code>const char* password = "xxx";</code><br>
-4. Build and upload software
+4. Build and upload software to Wemos
 
 ## 5 Specification of MQTT message
 This sensor sends text MQTT message.  Not specified yet.
