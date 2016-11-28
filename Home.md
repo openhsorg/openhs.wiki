@@ -61,7 +61,7 @@ These units are designed to solve user stories above. Principle how to develop, 
 
 #### Sensors...
 
-1. [U14: IQRF Sensor - TLM](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+1. [U14: OpenHS Room Sensor IQRF](https://github.com/openhsorg/openhs/wiki/U14:-OpenHS-Room-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 2. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17:-Push-Button-Wemos)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18:-Temperature-Sensor-Wemos-DHT-11)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 4. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
