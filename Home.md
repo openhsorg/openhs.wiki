@@ -66,6 +66,6 @@ These units are designed to solve user stories above. Principle how to develop, 
 3. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17:-Push-Button-Wemos)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 4. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18:-Temperature-Sensor-Wemos-DHT-11)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 5. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-
+6. [U20: Relay Wemos 1 channel] (https://github.com/openhsorg/openhs/wiki/U20:-Relay-Wemos-1-channel)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 ***
