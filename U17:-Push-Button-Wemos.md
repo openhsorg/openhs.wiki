@@ -5,7 +5,7 @@ IOT Wifi push button sends MQTT message with push event.
 
 # A Prototype
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.jpg?raw=true" height="300" align="center">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.png?raw=true" height="300" align="center">
 
 ## 1 Parameters
 | Parameter  | value |
@@ -23,7 +23,7 @@ IOT Wifi push button sends MQTT message with push event.
 | Sum | | | | 16 |
 
 ## 3 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.jpg?raw=true" height="300" align="center">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.png?raw=true" height="300" align="center">
 
 1. Solder connectors to both boards.
 2. Assemble together.
