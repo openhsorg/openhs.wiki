@@ -63,6 +63,7 @@ These units are designed to solve user stories above. Principle how to develop, 
 
 1. [U10: IQRF Relay 1chan](https://github.com/openhsorg/openhs/wiki/U10:-IQRF-Relay-1chan)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 2. [U14: IQRF Sensor - TLM](https://github.com/openhsorg/openhs/wiki/U14:-IQRF-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18:-Temperature-Sensor-Wemos-DHT-11)
 5. [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
 
 
