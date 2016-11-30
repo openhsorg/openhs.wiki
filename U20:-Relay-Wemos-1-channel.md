@@ -30,10 +30,7 @@ IOT Wifi relay managable by MQTT messages.
 3. Plug-in power adapter.
 
 ## 4 Upload software
-1. [Please use Arduino IDE for Wemos D1 mini...](https://github.com/openhsorg/openhs/wiki/Developer-Tools#2-arduino-ide---httpswwwarduinoccenguidehomepage)
-2. Instal Adafruit_Sensor, DHT and MQTT libraries.  [Source codes here...](https://github.com/openhsorg/openhs/tree/956d620aff4b21a115776ce2db124b12a28e7ae0/hardware_units/u19_temperature_sensor_wemos_dht22/libraries)
-2. Use TBD source code.  
-4. Build and upload software to Wemos
+TBD
 
 ## 5 Specification of MQTT message
 This sensor sends text MQTT message.  Not specified yet.
