@@ -2,8 +2,10 @@
 1. [Install & Run OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
 
 # For Developers:
+
 ### Architecture
 1. [OpenHS Concept & Architecture](https://github.com/openhsorg/openhs/wiki/OpenHS-Concept-&-Architecture)
+
 ### Setup Developer Environment & Tools
 2. [Setup Java for OpenHS] (https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
 3. [Setup OpenHS in Eclipse environment] (https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
