@@ -9,7 +9,7 @@
 5. [Create OpenHS deployment in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
 6. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 
-## How To
+### How To
 
 7. [Tools] (https://github.com/openhsorg/openhs/wiki/Developer-Tools)
 8. [MQTT setup] (https://github.com/openhsorg/openhs/wiki/MQTT-setup)
