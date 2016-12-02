@@ -14,8 +14,8 @@
 
 ### How To
 1. [Create OpenHS plug-in in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-plug-in-in-Eclipse)
-* zxcvzxv
-* xcv
+ * zxcvzxv
+ * xcv
 2. [Create OpenHS deployment in Eclipse] (https://github.com/openhsorg/openhs/wiki/Create-OpenHS-deployment)
 3. [How to run deployed OpenHS] (https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 4. [IQRF - connection of external devices] (https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
