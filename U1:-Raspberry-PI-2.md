@@ -182,3 +182,15 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  Now type this command in a terminal, and enter pi's password twice:
 
  <code>$ sudo smbpasswd -a pi</code>
+
+### 3.7 How to backup your SD card image
+1. Check the SD card path (e.g. mmcblk0)
+
+<code>	
+$ sudo fdisk -l</code>
+
+<code>$ sudo dd if=/dev/mmcblk0 of=/path/to/image/file.img bs=4M
+
+
+
+
