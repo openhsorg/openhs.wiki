@@ -184,12 +184,14 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code>$ sudo smbpasswd -a pi</code>
 
 ### 3.7 How to backup your SD card image
-1. Check the SD card path (e.g. mmcblk0)
+1. Check the SD card path
 
-<code>	
-$ sudo fdisk -l</code>
+<code>$ sudo fdisk -l</code>
 
-<code>$ sudo dd if=/dev/mmcblk0 of=/path/to/image/file.img bs=4M
+Make sure you point dd to the device (e.g. /dev/mmcblk0, /dev/sdd), not the partition (e.g. /dev/mmcblk0p1, /dev/sdd1).
+
+2. Copy image to file
+<code>$ sudo dd if=/dev/mmcblk0 of=/path/to/image/file.img bs=4M</bs>
 
 
 
