@@ -194,6 +194,7 @@ Make sure you point dd to the device (e.g. /dev/mmcblk0, /dev/sdd), not the part
 
 <code>$ sudo dd if=/dev/mmcblk0 of=/path/to/image/file.img bs=4M</bs>
 
+<code>$ sudo sync</code>
 
 
 
