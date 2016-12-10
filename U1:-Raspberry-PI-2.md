@@ -191,6 +191,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 Make sure you point dd to the device (e.g. /dev/mmcblk0, /dev/sdd), not the partition (e.g. /dev/mmcblk0p1, /dev/sdd1).
 
 2. Copy image to file
+
 <code>$ sudo dd if=/dev/mmcblk0 of=/path/to/image/file.img bs=4M</bs>
 
 
