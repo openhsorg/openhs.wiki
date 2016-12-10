@@ -196,5 +196,13 @@ Make sure you point dd to the device (e.g. /dev/mmcblk0, /dev/sdd), not the part
 
 <code>$ sudo sync</code>
 
+3. Calculate SHA1Sum
+
+Calculate the SHA1Sum of the image for future purposes. For huge file like this there’s a chance that it will get damaged when you do a lot of moving and transfer.
+
+<code>$ sha1sum file.img >> file.img.sha1sum</code>
+
+This will save the sha1sum into a file named file.img.sha1sum. After this you can compress it, transfer it, anything. Then, before restoring this image back into SD card, calculate the SHA1 once again and compare it to the original SHA1.
+
 
 
