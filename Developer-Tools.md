@@ -19,3 +19,4 @@
 
 ### 5. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
 Install [Typescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
+In Eclipse run Window->Preferences and in the left window select **Typescript**.
