@@ -49,6 +49,7 @@ You have to have installed GWT plugin in Eclipse - [Link...](https://developers.
 <code>org.eclipse.jetty.xml</code><br>
 * From **modules** folder in OpenHS folder:<br>
 <code>org.openhs.jetty.config</code><br>
+This module you have to create as bundle hosting "org.eclipse.jetty.osgi.boot".
 * From Eclipse install:<br>
 <code>org.eclipse.jetty.continuation</code><br>
 <code>org.eclipse.jetty.http</code><br>
