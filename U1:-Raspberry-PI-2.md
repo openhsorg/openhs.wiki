@@ -136,7 +136,7 @@ Once you have rebooted your Pi, all other computers on your network should see i
 ### 3.6 Useful software
 
 1. Remote desktop
-Raspberry has pre-installed RealVNC.  [You can download viewer] (https://www.realvnc.com/download/viewer/)
+Raspberry has pre-installed RealVNC.  [You can download viewer.] (https://www.realvnc.com/download/viewer/)
 
 2. Samba
 <br><code>$ sudo apt-get install samba samba-common-bin</code>
