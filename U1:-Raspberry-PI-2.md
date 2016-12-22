@@ -135,25 +135,15 @@ Once you have rebooted your Pi, all other computers on your network should see i
 
 ### 3.6 Useful software
 
-1. Instal XRDP software for remote access
+1. Remote desktop
+Raspberry has pre-installed RealVNC.  [You can download viewer] (https://www.realvnc.com/download/viewer/)
 
- <code>$ sudo apt-get update</code>
- <br><code>$ sudo apt-get install xrdp</code>
-
-2. Config XRDP only if needed
-
- <code>$ sudo nano /etc/xrdp/xrdp.ini</code>
-
- The file is divided into different sections, each marked by a name in square brackets. In the [globals] section you can disable compression by setting the bitmap_compression variable to no. This may improve performance as it removes the need for the Pi to perform certain compression tasks which can be CPU intensive. You will likely only see a performance improvement on a very busy Pi.
-The Remote Desktop Protocol has three encryption levels: low, medium and high. Low is 40 bit encryption and data is only encrypted from the client to the server. Medium is 40 bit encryption but data is encrypted in both directions. High is 128 bit encryption and like the Medium level is in both directions. To change the security level, modify the crypt_level variable.
-In the [xrdp1] section, it is possible to set a default username and password which means that they don’t need to be entered into the xrdp login dialog. If you want to limit access to your Pi then don’t change these variables, though for convenience sake, you may want to change the username to your default user, however note that you can’t enter a different username if you want to login as someone else.
-
-3. Samba
+2. Samba
 <br><code>$ sudo apt-get install samba samba-common-bin</code>
 
 Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
 
-4. Configure SAMBA to provide external disks in network
+3. Configure SAMBA to provide external disks in network
 
  <code>$ sudo leafpad /etc/samba/smb.conf &</code>
 
