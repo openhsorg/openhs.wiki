@@ -64,6 +64,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <code> UUID="number" /mnt/NAS2 ntfs-3g rw,defaults 0 0 </code><br>
  <code> UUID="number" /mnt/NAS3 ntfs-3g rw,defaults 0 0 </code><br>
  <code> UUID="number" /mnt/NAS4 ntfs-3g rw,defaults 0 0 </code><br>
+
 example:
 <code>UUID="0CBA7BADBA7B91C6" /mnt/NAS3 ntfs-3g rw,defaults 0 0</code><br>
 <code>UUID="54D8D96AD8D94ABE" /mnt/NAS1 ntfs-3g rw,defaults 0 0</code><br>
