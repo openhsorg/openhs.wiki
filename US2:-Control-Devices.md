@@ -1,6 +1,6 @@
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/control_symbol.png?raw=true" height="100" align="left">
 
-_I want to control any device in my surroundings very natural and easy way. Without a tons of remote control devices, webpages or applications._
+_I want to control any device in my surroundings very natural and easy way. Without a tons of remote control devices, web pages or applications._
 <br><br>
 
 ***
@@ -40,11 +40,14 @@ _Start, stop and measurement of water distribution._
 
 _Management of doors access._<br><br>
 
-### US 2.10.1: Outside door locking/unlocking
-_Lock/unlock of entrance gate or doors. Providing status._
+### US 2.10.1: Door locking/unlocking and status
+_Lock/unlock of entrance gate or any doors from system interface. Providing and checking status at each door (lock, unlock, open, closed)._
 
-### US 2.10.2: Automatic door management
-_Lock/unlock management of the doors._
+### US 2.10.2: Outside entrance access - fingerprint
+_Unlock doors by fingerprint sensor._
+
+### US 2.10.3: Outside entrance access - numeric code
+_Unlock doors by numeric code enter._
 
 # US2.11: Retention water tank control
 _Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water._

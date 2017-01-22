@@ -1,6 +1,6 @@
 # OpenHS User Stories 
 
-These user stories are defined by customers and reformulated and maintained by us.:):) Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development) 
+These user stories are defined by customers and reformulated and maintained by us. Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development) 
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/media_symbol.jpg?raw=true" height="50" align="left">
 
