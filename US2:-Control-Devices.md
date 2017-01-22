@@ -47,7 +47,7 @@ _Lock/unlock of entrance gate or any doors from system interface. Providing and 
 _Unlock doors by fingerprint sensor._
 
 ### US 2.10.3: Outside entrance access - numeric code
-_Unlock doors by numeric code enter._
+_Unlock doors by numeric code enter. Ease setup of numeric code for given visitor for specified time period._
 
 # US2.11: Retention water tank control
 _Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water._
