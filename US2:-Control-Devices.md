@@ -43,11 +43,14 @@ _Management of doors access._<br><br>
 ### US 2.10.1: Door locking/unlocking and status
 _Lock/unlock of entrance gate or any doors from system interface. Providing and checking status at each door (lock, unlock, open, closed)._
 
-### US 2.10.2: Outside entrance access - fingerprint
-_Unlock doors by fingerprint sensor._
+### US 2.10.2: Outside entrance access - chip
+_Unlock doors by chip sensor._
 
 ### US 2.10.3: Outside entrance access - numeric code
 _Unlock doors by numeric code enter. Ease setup of numeric code for given visitor for specified time period._
+
+### US 2.10.4: Outside entrance access - fingerprint
+_Unlock doors by fingerprint sensor._
 
 # US2.11: Retention water tank control
 _Control water supplies from retention tank. Monitoring and switching circuit between drinking and use water._
