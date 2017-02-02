@@ -21,7 +21,7 @@
 Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  On Linux you then have somethink like **/home/user1/openhs/**.
 7. Run Openhs
   * Select in menu **Run/Run Configurations..**
-  * In left unwrap **OSGi Framework** item and select **OpenHS_Test** or whatever config you need. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.<br>
+  * In left unwrap **OSGi Framework** item and select **OpenHS_NoComm** or whatever config you need. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.<br>
 ![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/RunConfiguration.png)<br><br>
 8. Open your web browser ant type **http://localhost:7070/openhs**.
 You should see admin page of OpenHS.
