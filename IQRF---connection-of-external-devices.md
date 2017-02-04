@@ -62,7 +62,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
 
 # 4. Digital Input - Hall sensor
-In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and simple push button as a digital input. The button can be replaced by magnetic sensor etc...
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Hall sensor from Keyestudio](http://wiki.keyestudio.com/index.php/Ks0020_keyestudio_Hall_Magnetic_Sensor) as a digital input. The button can be replaced by magnetic sensor etc...
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_bb.png?raw=true" height="300">
 
