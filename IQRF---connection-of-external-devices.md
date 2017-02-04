@@ -41,7 +41,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Diode_Off.PNG?raw=true" height="100">
 
 # 3. Digital Input - Button
-In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and simple push button as a digital input. The button can be replaced by magnetic sensor etc...
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and simple push button as a digital input.
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_bb.png?raw=true" height="300">
 
@@ -62,11 +62,11 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
 
 # 4. Digital Input - Hall sensor
-In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Hall sensor from Keyestudio](http://wiki.keyestudio.com/index.php/Ks0020_keyestudio_Hall_Magnetic_Sensor) as a digital input. The button can be replaced by magnetic sensor etc...
+In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/development-kits/dk-eval-04a) development kit as a remote node and [Hall sensor from Keyestudio](http://wiki.keyestudio.com/index.php/Ks0020_keyestudio_Hall_Magnetic_Sensor) as a digital input.
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_bb.png?raw=true" height="300">
+<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_Hall_bb.png?raw=true" height="300">
 
-####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input.fzz)
+####[Link to Fritzing scheme](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/iqrf_digital_input_Hall.fzz)
 
 ###4.1. DPA Framework commands
 1. [Install IQRF IDE](http://iqrf.org/technology/iqrf-ide)
@@ -80,7 +80,7 @@ In this example we use [DK-EVAL-04A](http://iqrf.org/products/development-tools/
 4. Analyse received packet<br>
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/HowTo/IQRF_External_Devices/Iqrf_Packet_C2_Input.PNG?raw=true" height="450">
 
-The second bite at PDATA[2] is one when the button is pressed and zero when the button is released.
+The second bite at PDATA[2] is one when the Hall is connected and zero when Hall detects magnet in its vicinity (~1-2cm).
 
 # 5. Motion detection
 
