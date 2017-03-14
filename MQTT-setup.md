@@ -59,3 +59,8 @@ Client mosqsub/1837-LightSwarm received PUBLISH (d0, q0, r0, m0, 'hello/world', 
 Hello from Terminal window 2!
 ```
 
+## IQRF MQTT daemon
+When you need transfer IQRF->MQTT messages.
+
+Follow README of https://github.com/iqrfsdk/iqrf-daemon. Use build-rpi.sh and install.sh. Adapt ./configuration/IqrfInterface.json to used interface, e.g: {"IqrfInterface": "/dev/ttyACM0"}, then try to invoke ./iqrf_startup ./configuration/config.json. The same procedure would work on any Linux machine. Let me known if it works
+
