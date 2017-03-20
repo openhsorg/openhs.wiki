@@ -1,4 +1,4 @@
-#1. Use logger instead of  printing to console
+# Use logger instead of  printing to console
 
 Please switch to logger instead of:
 
