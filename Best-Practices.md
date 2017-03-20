@@ -1,7 +1,8 @@
 #1. Use logger instead of  printing to console
 
 Please switch to logger instead of:
-System.out.println("annoying message");
+
+<code>System.out.println("annoying message");</code>
 Usage is easy:
 
 <code>
