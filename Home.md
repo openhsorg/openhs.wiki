@@ -14,7 +14,7 @@ These user stories are defined by customers and reformulated and maintained by u
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/information.png?raw=true" height="50" align="left">
 
-**[US3: Information Availability] (https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)** I want to get any information about my house anywhere and anytime I need...
+**[US3: Information Availability](https://github.com/openhsorg/openhs/wiki/US3:-Information-Availability)** I want to get any information about my house anywhere and anytime I need...
 <br><br>
 
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/eco_green_watering.png?raw=true" height="50" align="left">
