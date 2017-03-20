@@ -3,6 +3,7 @@
 Please switch to logger instead of:
 
 <code>System.out.println("annoying message");</code>
+
 Usage is easy:
 
 <code>
