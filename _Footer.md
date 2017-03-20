@@ -18,6 +18,7 @@
 3. [How to run deployed OpenHS](https://github.com/openhsorg/openhs/wiki/How-to-run-deployment)
 4. [IQRF - connection of external devices](https://github.com/openhsorg/openhs/wiki/IQRF---connection-of-external-devices)
 5. [Create GWT plugin in Eclipse](https://github.com/openhsorg/openhs/wiki/Create-GWT-plug-in-in-Eclipse)
+6. [Best practices](https://github.com/openhsorg/openhs/wiki/Best-Practices)
 
 # Links
 * **[Wiki Homepage](https://github.com/openhsorg/openhs/wiki)**
