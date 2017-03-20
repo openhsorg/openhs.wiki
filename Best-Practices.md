@@ -10,5 +10,6 @@ Usage is easy:
 // initialize logger
 
 private Logger logger = LoggerFactory.getLogger(MyClass.class);
+
 logger.info("less annoying message");
 </code>
