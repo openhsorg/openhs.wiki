@@ -28,3 +28,9 @@ In Eclipse run **Window->Preferences** and in the left window select **Typescrip
 
 <code>$sudo apt update; sudo apt install atom</code>
 
+**Plugins needed for Atom:**
+- markdown-writer
+- language-gfm-enhanced
+- markdown-preview-enhanced
+- mathjax-wrapper
+
