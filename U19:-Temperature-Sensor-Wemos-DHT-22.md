@@ -21,10 +21,10 @@ IOT Wifi sensor measures temperature and sends MQTT message with temperature.
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/Wemos_D1_mini.jpg?raw=true" height="80">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U19/D1mini_DHT22_Shield_clean.jpg?raw=true" height="100">   | [DHT Pro Shield](https://www.wemos.cc/product/dht-pro-shield.html)||| 3 |
 |  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="80">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
-| <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">  | [sketch_u19_temp_sensor.ino] (https://github.com/openhsorg/openhs/blob/956d620aff4b21a115776ce2db124b12a28e7ae0/hardware_units/u19_temperature_sensor_wemos_dht22/sketch_u19_temp_sensor/sketch_u19_temp_sensor.ino) | | | |
-|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[Adafruit_Sensor Library] (https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/Adafruit_Sensor)||||
-|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[DHT Library] (https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/DHT)||||
-|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[MQTT Library] (https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/MQTT)||||
+| <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">  | [sketch_u19_temp_sensor.ino](https://github.com/openhsorg/openhs/blob/956d620aff4b21a115776ce2db124b12a28e7ae0/hardware_units/u19_temperature_sensor_wemos_dht22/sketch_u19_temp_sensor/sketch_u19_temp_sensor.ino) | | | |
+|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[Adafruit_Sensor Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/Adafruit_Sensor)||||
+|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[DHT Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/DHT)||||
+|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[MQTT Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/MQTT)||||
 | Sum | | | | 16 |
 
 ## 3 Assemble parts
