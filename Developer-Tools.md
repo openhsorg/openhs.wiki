@@ -20,3 +20,11 @@
 ### 5. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
 Install [Typescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
 In Eclipse run **Window->Preferences** and in the left window select **Typescript** and select proper **Node path**. Then select **Typescript->Compiler** and select **Compile all Typescript files on build**, then press **OK**. 
+
+### 6. Atom editor
+'''
+$sudo add-apt-repository ppa:webupd8team/atom
+
+$sudo apt update; sudo apt install atom
+
+'''
