@@ -2,7 +2,7 @@
 * **Install:** Just copy JAR to eclipse\dropins\ folder.
 * **Tutorial:** http://www.ibm.com/developerworks/rational/library/dec04/bell/
 
-### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage] (https://www.arduino.cc/en/Guide/HomePage).
+### 2. Arduino IDE - [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage).
 * **Install Arduino IDE on Ubuntu:** [https://www.arduino.cc/en/Guide/Linux](https://www.arduino.cc/en/Guide/Linux)
 * **Install Arduino IDE for Wemos D1 mini** [https://www.wemos.cc/tutorial/get-started-arduino.html]
 
