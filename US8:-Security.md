@@ -23,7 +23,6 @@ _Monitoring of persons and pets inside and outside home._
 _There shall be detected any opening of doors and windows._
 
 **Units solving requirement:**<br>
-[U17: IQRF Sensor Magnetic](https://github.com/openhsorg/openhs/wiki/U17:-IQRF-Sensor---Magnetic)<br>
 
 # US 8.3: Weather alarm
 _Coming storms, tornados and another dangers._
