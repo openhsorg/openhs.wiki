@@ -7,7 +7,7 @@ Please use components in the list. A click on component redirects you to the com
 
 | Picture  | Name | Parameters | Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2)||| 90 |
+|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="100">   | [U1:Raspberry Pi](https://github.com/openhsorg/openhs/wiki/U1-Raspberry-PI-2)||| 90 |
 | Sum | | | | 90 |
 
 ## 2 Assemble parts
