@@ -51,19 +51,19 @@ These user stories are defined by customers and reformulated and maintained by u
 These units are designed to solve user stories above. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 #### Systems...
-1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1:-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2:-OpenHS-Raspberry)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-3. [U3: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3:-OpenHS-Raspberry-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-4. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5:-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-5. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-6. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1-Raspberry-PI-2) <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2-OpenHS-Raspberry)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+3. [U3: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3-OpenHS-Raspberry-Cinema)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+4. [U5: OpenHS Home NAS](https://github.com/openhsorg/openhs/wiki/U5-OpenHS-Home-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+5. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6-OpenHS-Home-Cinema-and-NAS)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+6. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16-Home-Information-System)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 #### Sensors...
 
-1. [U14: OpenHS Room Sensor IQRF](https://github.com/openhsorg/openhs/wiki/U14:-OpenHS-Room-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
-2. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17:-Push-Button-Wemos)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18:-Temperature-Sensor-Wemos-DHT-11)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-4. [U19: Temperature Sensor Wemos DHT 22](https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
-5. [U20: Relay Wemos 1 channel](https://github.com/openhsorg/openhs/wiki/U20:-Relay-Wemos-1-channel)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+1. [U14: OpenHS Room Sensor IQRF](https://github.com/openhsorg/openhs/wiki/U14-OpenHS-Room-Sensor---IQRF)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
+2. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17-Push-Button-Wemos)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18-Temperature-Sensor-Wemos-DHT-11)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+4. [U19: Temperature Sensor Wemos DHT 22](https://github.com/openhsorg/openhs/wiki/U19-Temperature-Sensor-Wemos-DHT-22)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+5. [U20: Relay Wemos 1 channel](https://github.com/openhsorg/openhs/wiki/U20-Relay-Wemos-1-channel)<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_idea.png?raw=true" height="20" align="right">
 
 ***
