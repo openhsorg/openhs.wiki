@@ -42,6 +42,6 @@ IOT Wifi relay managable by MQTT messages.
 4. Build and upload software to Wemos
 
 ## 5 Specification of MQTT message
-This sensor sends text MQTT message.  Not specified yet.
+This sensor expects text MQTT message.  Not specified yet.
 
 
