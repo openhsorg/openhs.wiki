@@ -7,8 +7,8 @@ I want to reach my vacation images, favorite movies and songs anywhere and anyti
 # US 1.1: Home cinema
 _TV set as media center._
 
-* [U4: OpenHS Home Cinema] (https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)
-* [U6: OpenHS Home Cinema and NAS] (https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)
+* [U4: OpenHS Home Cinema](https://github.com/openhsorg/openhs/wiki/U4:-OpenHS-Home-Cinema)
+* [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6:-OpenHS-Home-Cinema-and-NAS)
 
 # US 1.2 Home music
 _Music playing._
