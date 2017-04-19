@@ -11,8 +11,8 @@ _Information about temperature rooms, outside temperature and frost outside._<br
 ### US 3.1.1 Meteostation
 _See In/Out temperature together with weather predictions._
 
-* [U19: Temperature Sensor Wemos DHT 22] (https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)
-* [U16: Home Information System] (https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
+* [U19: Temperature Sensor Wemos DHT 22](https://github.com/openhsorg/openhs/wiki/U19:-Temperature-Sensor-Wemos-DHT-22)
+* [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16:-Home-Information-System)
 
 # US 3.2 Home bell
 <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/HomeBell.jpg?raw=true" height="60" align="left">
