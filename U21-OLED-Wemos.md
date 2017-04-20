@@ -1,5 +1,5 @@
 <img src="images/Symbols/unitStatus_idea.png" height="20" align="right">
-IOT Wifi relay managable by MQTT messages.
+IOT Wifi display managable by MQTT messages.
 
 ## Related to User Stories
 
