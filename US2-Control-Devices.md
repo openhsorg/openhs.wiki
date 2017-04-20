@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/control_symbol.png?raw=true" height="100" align="left">
+<img src="images/Symbols/control_symbol.png?" height="100" align="left">
 
 _I want to control any device in my surroundings very natural and easy way. Without a tons of remote control devices, web pages or applications._
 <br><br>
