@@ -20,9 +20,11 @@ Next generation would bring voice control and intelligent home control.
 | Sum | | | 930 |
 
 ## 3 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U16/U16_Assembly.png?raw=true" height="300" align="middle">
+<img src="images/U16_Assembly.png" height="100" align="middle">
 
 ![Assemble](images/U16_Assembly.png)
+
+![aaa](images/U16_Assembly.png)
 
 
 ## 4. Software setup
