@@ -2,48 +2,47 @@
 
 These user stories are defined by customers and reformulated and maintained by us. Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development)
 
-<img src="images/Symbols/media_symbol.jpg" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/media_symbol.jpg" height="50" align="left">
 
 **[US1: Media Availability](https://github.com/openhsorg/openhs/wiki/US1-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
 <br><br>
 
-<img src="images/Symbols/control_symbol.png" height="50" align="left">
-<img src="images/Units/U16/WallFridgeMounter.jpg" height="100">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/control_symbol.png" height="50" align="left">
 
 **[US2: Control Devices](https://github.com/openhsorg/openhs/wiki/US2-Control-Devices)** I want to control any device in my surroundings very natural and easy way...
 <br><br>
 
-<img src="images/Symbols/information.png" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/information.png" height="50" align="left">
 
 **[US3: Information Availability](https://github.com/openhsorg/openhs/wiki/US3-Information-Availability)** I want to get any information about my house anywhere and anytime I need...
 <br><br>
 
-<img src="images/Symbols/eco_green_watering.png" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/eco_green_watering.png" height="50" align="left">
 
 **[US4: Garden Care](https://github.com/openhsorg/openhs/wiki/US4-Garden-care)**  Save my work around garden and allow better outcomes.
 <br><br>
 
-<img src="images/Symbols/energy_factory.png" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/energy_factory.png" height="50" align="left">
 
 **[US5: Energy Factory](https://github.com/openhsorg/openhs/wiki/US5-Energy-Factory)**  Makes energy from natural sources...
 <br><br>
 
-<img src="images/Symbols/goods_management.jpg" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/goods_management.jpg" height="50" align="left">
 
 **[US6: Goods Management](https://github.com/openhsorg/openhs/wiki/US6-Goods-Management)**  I need a help with ordering of any goods and monitoring their consumption and periodical re-ordering...
 <br><br>
 
-<img src="images/Symbols/messaging.png" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/messaging.png" height="50" align="left">
 
 **[US7: Voice & Video Messages](https://github.com/openhsorg/openhs/wiki/US7-Voice-&-Video-Messaging)**  Record voice & video messages and delivery or reply anywhere and anytime...
 <br><br>
 
-<img src="images/Symbols/security.jpg" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/security.jpg" height="50" align="left">
 
 **[US8: Security](https://github.com/openhsorg/openhs/wiki/US8-Security)**  Monitoring of persons and pets inside and outside home...
 <br><br>
 
-<img src="images/Symbols/safety.jpg" height="50" align="left">
+<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/safety.jpg" height="50" align="left">
 
 **[US9: Safety](https://github.com/openhsorg/openhs/wiki/US9-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
