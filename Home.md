@@ -1,5 +1,7 @@
 # OpenHS User Stories
 
+<img src="images/Units/U16/U16_Prototype.png" height="300">
+
 These user stories are defined by customers and reformulated and maintained by us. Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development)
 
 <img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/media_symbol.jpg" height="50" align="left">
@@ -7,7 +9,13 @@ These user stories are defined by customers and reformulated and maintained by u
 **[US1: Media Availability](https://github.com/openhsorg/openhs/wiki/US1-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
 <br><br>
 
+<<<<<<< HEAD
 <img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/control_symbol.png" height="50" align="left">
+=======
+<img src="images/Symbols/control_symbol.png" height="50" align="left">
+
+<img src="images/Units/U16/WallFridgeMounter.jpg" height="100">
+>>>>>>> branch 'master' of https://github.com/openhsorg/openhs.wiki.git
 
 **[US2: Control Devices](https://github.com/openhsorg/openhs/wiki/US2-Control-Devices)** I want to control any device in my surroundings very natural and easy way...
 <br><br>
