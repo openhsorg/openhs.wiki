@@ -8,6 +8,7 @@ These user stories are defined by customers and reformulated and maintained by u
 <br><br>
 
 <img src="images/Symbols/control_symbol.png" height="50" align="left">
+
 <img src="images/Units/U16/WallFridgeMounter.jpg" height="100">
 
 **[US2: Control Devices](https://github.com/openhsorg/openhs/wiki/US2-Control-Devices)** I want to control any device in my surroundings very natural and easy way...
