@@ -5,7 +5,7 @@ IOT Wifi push button sends MQTT message with push event.
 
 # A Prototype
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.png?raw=true" height="300" align="center">
+<img src="images/Units/U17/U17_Assembly.png" height="300" align="center">
 
 ## 1 Parameters
 | Parameter  | value |
@@ -16,15 +16,15 @@ IOT Wifi push button sends MQTT message with push event.
 ## 2 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/Wemos_D1_mini.jpg?raw=true" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/wemos_button_shield.jpg?raw=true" height="100">   | Button Shield||| 3 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
-| <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">  | [sketch_u17_push_button_wemos.ino](https://github.com/openhsorg/openhs/blob/master/hardware_units/u17_push_button_wemos/sketch_u17_push_button_wemos.ino) | | | |
-|<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/software.png?raw=true" height="80">|[MQTT Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/MQTT)||||
+|  <img src="images/Units/U17/Wemos_D1_mini.jpg" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
+|  <img src="images/Units/U17/wemos_button_shield.jpg" height="100">   | Button Shield||| 3 |
+|  <img src="images/Units/U1/PowerCable.jpg" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
+| <img src="images/Symbols/software.png" height="80">  | [sketch_u17_push_button_wemos.ino](https://github.com/openhsorg/openhs/blob/master/hardware_units/u17_push_button_wemos/sketch_u17_push_button_wemos.ino) | | | |
+|<img src="images/Symbols/software.png" height="80">|[MQTT Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/MQTT)||||
 | Sum | | | | 16 |
 
 ## 3 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U17/U17_Assembly.png?raw=true" height="300" align="center">
+<img src="images/Units/U17/U17_Assembly.png" height="300" align="center">
 
 1. Solder connectors to both boards.
 2. Assemble together.
@@ -42,5 +42,3 @@ IOT Wifi push button sends MQTT message with push event.
 
 ## 5 Specification of MQTT message
 This sensor sends text MQTT message.  Not specified yet.
-
-
