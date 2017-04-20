@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/security.jpg?raw=true" height="100" align="left">
+<img src="images/Symbols/security.jpg" height="100" align="left">
 
 _Monitoring of persons and pets inside and outside home._
 <br><br><br>

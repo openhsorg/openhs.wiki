@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/energy_factory.png?raw=true" height="100" align="left">
+<img src="images/Symbols/energy_factory.png" height="100" align="left">
 
 _Makes energy from natural sources..._
 <br>
