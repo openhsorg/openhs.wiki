@@ -17,7 +17,7 @@ IOT Wifi relay managable by MQTT messages.
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="images/Units/U21/Wemos_D1_mini.jpg" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
-|  <img src="images/Units/U21/OLED_shield.jpg" height="100">   | [DHT Relay Shield](https://www.wemos.cc/product/relay-shield.html)||| 3 |
+|  <img src="images/Units/U21/OLED_Shield.jpg" height="100">   | [DHT Relay Shield](https://www.wemos.cc/product/relay-shield.html)||| 3 |
 |  <img src="images/Units/U1/PowerCable.jpg" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
 | <img src="images/Symbols/software.png" height="80">  | [sketch_u20_relay_1_channel.ino](https://github.com/openhsorg/openhs/blob/master/hardware_units/u20_relay_wemos_1_channel/sketch_u20_relay_1_channel/sketch_u20_relay_1_channel.ino) | | | |
 |<img src="images/Symbols/software.png" height="80">|[Adafruit_Sensor Library](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini/Adafruit_Sensor)||||
