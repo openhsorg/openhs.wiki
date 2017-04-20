@@ -1,7 +1,5 @@
 # OpenHS User Stories
 
-<img src="images/Units/U16/U16_Prototype.png" height="300">
-
 These user stories are defined by customers and reformulated and maintained by us. Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development)
 
 <img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/media_symbol.jpg" height="50" align="left">

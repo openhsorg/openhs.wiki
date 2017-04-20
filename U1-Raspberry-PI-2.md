@@ -1,20 +1,20 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+<img src="images/Symbols/unitStatus_prot.png" height="20" align="right">
 
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Prototype.jpg?raw=true" height="300" align="center">
+<img src="images/Units/U1/U1_Prototype.jpg" height="300" align="center">
 
 Fully working Raspberry Pi with Raspbian OS, booting into GUI, SSH enabled.
 
 ## 1 List of components
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberrypi.jpeg?raw=true" height="100">   | [Raspberry Pi 2 Model B](https://www.raspberrypi.org/)||| 60 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/raspberry_case.jpg?raw=true" height="100">   | Raspberry Pi 2 black case||| 10 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U2/WIFI_mini_connectIT.jpg?raw=true" height="100">   | ConnectIT USB dongle| WiFi USB 802.11b/g/n, 150 Mb/s, USB 2.0 || 10 |
-|  <img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/PowerCable.jpg?raw=true" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
+|  <img src="images/Units/U1/raspberrypi.jpeg" height="100">   | [Raspberry Pi 2 Model B](https://www.raspberrypi.org/)||| 60 |
+|  <img src="images/Units/U1/raspberry_case.jpg" height="100">   | Raspberry Pi 2 black case||| 10 |
+|  <img src="images/Units/U2/WIFI_mini_connectIT.jpg" height="100">   | ConnectIT USB dongle| WiFi USB 802.11b/g/n, 150 Mb/s, USB 2.0 || 10 |
+|  <img src="images/Units/U1/PowerCable.jpg" height="100">   | [Raspberry Power Supply mini USB](https://www.raspberrypi.org/products/universal-power-supply/) |2.5mA, micro USB|| 10 |
 | Sum | | | | 90 |
 
 ## 2 Assemble parts
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Units/U1/U1_Assembly.png?raw=true" height="300">
+<img src="images/Units/U1/U1_Assembly.png" height="300">
 
 1. Assemble Raspberry into the box.
 2. Insert SD card.
@@ -67,11 +67,11 @@ The following steps can be done remotely via SSH. For login please do:
 
  <code>$ ssh pi@raspberry</code>
  <br> or
- <br><code>$ ssh pi@"ip address"</code> 
+ <br><code>$ ssh pi@"ip address"</code>
 
 Then enter passwor for this account. You should see in your remote terminal prompt of raspberry:
 
- <code>pi@raspberry:~ $</code> 
+ <code>pi@raspberry:~ $</code>
 
 ### 3.3 Update system
 1. Run commands:
@@ -88,7 +88,7 @@ Then enter passwor for this account. You should see in your remote terminal prom
 
  <code>$ sudo adduser username</code>
 
- Adduser will also create a home directory for the new user at '/home/username'. 
+ Adduser will also create a home directory for the new user at '/home/username'.
 After that you can give them sudo privileges by editing the sudoers file…
  <br><code>$ sudo visudo</code>
 
@@ -141,7 +141,7 @@ Raspberry has pre-installed RealVNC.  [You can download viewer.] (https://www.re
 2. Samba
 <br><code>$ sudo apt-get install samba samba-common-bin</code>
 
-Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
+Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba.
 
 3. Configure SAMBA to provide external disks in network
 
@@ -153,7 +153,7 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
  <br>wins support = yes
 
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
- 
+
  You also need to add the following section of code to smb.conf below Share Definitions section:
 
  [mydisc]
@@ -193,6 +193,3 @@ Calculate the SHA1Sum of the image for future purposes. For huge file like this 
 <code>$ sha1sum file.img >> file.img.sha1sum</code>
 
 This will save the sha1sum into a file named file.img.sha1sum. After this you can compress it, transfer it, anything. Then, before restoring this image back into SD card, calculate the SHA1 once again and compare it to the original SHA1.
-
-
-

@@ -1,4 +1,4 @@
-<img src="https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/Symbols/unitStatus_prot.png?raw=true" height="20" align="right">
+<img src="images/Symbols/unitStatus_prot.png" height="20" align="right">
 
 Fully extensible home NAS based on Raspberry Pi and external hard disks.
 
@@ -26,7 +26,7 @@ This setup supposes SW prepared unit [U1: Raspberry PI 2](https://github.com/ope
 2. Samba
 <br><code>$ sudo apt-get install samba samba-common-bin</code>
 
-Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba. 
+Samba contains the SMB protocol, support for the Windows naming service (WINS), and support for joining Windows workgroups. A workgroup is a group of computers on a local network that can access eachother's folders. Samba-common-bin contains a tool that you'll need to register users with Samba.
 
 ### 3.2 Configure Software
 1. Time delay for external HDD loading
@@ -85,7 +85,7 @@ example:
  <br>wins support = yes
 
  The name of the workgroup can be anything you want, as long as it only contains alphabetical characters, and it   matches the name of the workgroup that you want to join.
- 
+
  You also need to add the following section of code to smb.conf below Share Definitions section:
 
  [Video]
@@ -118,4 +118,3 @@ example:
  insert line:
 
  //192.168.1.x/Disk1 /mnt/old cifs username=login,password=pasword,uid=65534,gid=65534,file_mode=0777,dir_mode=0777,iocharset=utf8, 0 0
-
