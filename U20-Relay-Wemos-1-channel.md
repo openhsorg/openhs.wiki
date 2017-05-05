@@ -8,12 +8,14 @@ IOT Wifi relay managable by MQTT messages.
 <img src="images/Units/U20/U20_Assembly.jpg" height="300" align="center">
 
 ## 1 Parameters
+
 | Parameter  | value |
 | ------------- | ------------- |
 |  Wifi | Home wifi|
-|  Temperature | -20/80|
+|  Relay on/off | 220V, 10A |
 
 ## 2 List of components
+
 | Picture  | Name |Parameters| Pcs | $ |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  <img src="images/Units/U20/Wemos_D1_mini.jpg" height="100">   | [Wemos D1 mini](https://www.wemos.cc/product/d1-mini.html)||| 3 |
@@ -25,6 +27,7 @@ IOT Wifi relay managable by MQTT messages.
 | Sum | | | | 16 |
 
 ## 3 Assemble parts
+
 <img src="images/Units/U20/U20_Assembly.jpg" height="300" align="center">
 
 1. Solder connectors to both boards.
@@ -32,13 +35,17 @@ IOT Wifi relay managable by MQTT messages.
 3. Plug-in power adapter.
 
 ## 4 Upload software
+
 1. [Please use Arduino IDE for Wemos D1 mini...](https://github.com/openhsorg/openhs/wiki/Developer-Tools#2-arduino-ide---httpswwwarduinoccenguidehomepage)
 2. Instal Adafruit_Sensor and MQTT libraries.  [Source codes here...](https://github.com/openhsorg/openhs/tree/master/hardware_units/libraries/Wemos_D1_mini)
 2. Use [sketch_u20_relay_1_channel.ino](https://github.com/openhsorg/openhs/blob/master/hardware_units/u20_relay_wemos_1_channel/sketch_u20_relay_1_channel/sketch_u20_relay_1_channel.ino) source code.  In the code change parameters specifying your Internet connection:
-<br>
-<code>const char* host = "192.168.1.1";</code><br>
-<code>const char* ssid = "xxx";</code><br>
-<code>const char* password = "xxx";</code><br>
+
+```
+const char* host = "192.168.1.1";
+const char* ssid = "xxx";
+const char* password = "xxx";
+```
+
 4. Build and upload software to Wemos
 
 ## 5 Specification of MQTT message
