@@ -64,7 +64,7 @@ These units are designed to solve user stories above. Principle how to develop, 
 2. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17-Push-Button-Wemos)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18-Temperature-Sensor-Wemos-DHT-11)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 4. [U19: Temperature Sensor Wemos DHT 22](https://github.com/openhsorg/openhs/wiki/U19-Temperature-Sensor-Wemos-DHT-22)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
-5. [U20: Relay Wemos 1 channel](https://github.com/openhsorg/openhs/wiki/U20-Relay-Wemos-1-channel)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_idea.png" height="20" align="right">
+5. [U20: Relay Wemos 1 channel](https://github.com/openhsorg/openhs/wiki/U20-Relay-Wemos-1-channel)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 6. [U21: OLED Wemos channel](https://github.com/openhsorg/openhs/wiki/U21-OLED-Wemos)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_idea.png" height="20" align="right">
 
 ***
