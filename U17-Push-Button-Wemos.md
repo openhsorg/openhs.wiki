@@ -83,16 +83,24 @@ curl -X PUT http://homie.config/config --header "Content-Type: application/json"
 #### 4.3.2 Normal boot (connected into Wifi and MQTT servers)
 Any further reboot into normal mode automatically connects unit to your WIFI and MQTT servers even after reloading sketch in unit.
 
-1. MQTT message topic for receiving any button push is (where replace ***** with a Wemos number of unit):
-```
-/device/*****/button/status
-```  
-**Example how to subscribe to this topic from terminal:**
+1. Subscribe for getting button push (15889de0 = specific device number).
 ```
 $ mosquitto_sub -d -t devices/15889de0/button/status
 ```
 
-2. Switching back to **configuration mode** is required for changing credentials.
+2. Restart or Reset (15889de0 = specific device number):
+
+```
+$ mosquitto_pub -d -t devices/15889de0/button/message/set -m "reset"
+```
+
+3. Switching back to **configuration mode** is required for changing credentials (15889de0 = specific device number):
+
+```
+$ mosquitto_pub -d -t devices/15889de0/button/message/set -m "configuration mode"
+```
+
+**!!Note bug:** After flasshing software please use minimally once the hardware restart button otherwise programmaticall restart will freeze.
 
 ## 5 Specification of MQTT message
 
