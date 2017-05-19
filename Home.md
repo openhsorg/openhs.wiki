@@ -1,7 +1,5 @@
 # OpenHS User Stories
 
-These user stories are defined by customers and reformulated and maintained by us. Principle how to create and maintain these user stories [you can find there...](https://github.com/openhsorg/openhs/wiki/Requirements-Development)
-
 <img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/media_symbol.jpg" height="50" align="left">
 
 **[US1: Media Availability](https://github.com/openhsorg/openhs/wiki/US1-Media-Availability)** I want to reach my vacation images, favorite movies and songs anywhere and anytime I want to...
@@ -47,10 +45,12 @@ These user stories are defined by customers and reformulated and maintained by u
 **[US9: Safety](https://github.com/openhsorg/openhs/wiki/US9-Safety)**  Safety detection and reporting via Internet and GSM and alarm.
 <br><br>
 
+[How to contribute to these User Stories...](https://github.com/openhsorg/openhs/wiki/Requirements-Development)
+
 # OpenHS Units:
-These units are designed to solve user stories above. Principle how to develop, maintain and reuse these units [you can find there...](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 #### Systems...
+
 1. [U1: Raspberry PI 2](https://github.com/openhsorg/openhs/wiki/U1-Raspberry-PI-2) <img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 2. [U2: OpenHS Raspberry](https://github.com/openhsorg/openhs/wiki/U2-OpenHS-Raspberry)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 3. [U3: OpenHS Raspberry Cinema](https://github.com/openhsorg/openhs/wiki/U3-OpenHS-Raspberry-Cinema)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
@@ -58,13 +58,14 @@ These units are designed to solve user stories above. Principle how to develop, 
 5. [U6: OpenHS Home Cinema and NAS](https://github.com/openhsorg/openhs/wiki/U6-OpenHS-Home-Cinema-and-NAS)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 6. [U16: Home Information System](https://github.com/openhsorg/openhs/wiki/U16-Home-Information-System)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_idea.png" height="20" align="right">
 
-#### Sensors...
-
+#### IOT things (sensors/acutators)...
 1. [U14: OpenHS Room Sensor IQRF](https://github.com/openhsorg/openhs/wiki/U14-OpenHS-Room-Sensor---IQRF)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_idea.png" height="20" align="right">
 2. [U17: Push Button Wemos](https://github.com/openhsorg/openhs/wiki/U17-Push-Button-Wemos)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 3. [U18: Temperature Sensor Wemos DHT 11](https://github.com/openhsorg/openhs/wiki/U18-Temperature-Sensor-Wemos-DHT-11)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 4. [U19: Temperature Sensor Wemos DHT 22](https://github.com/openhsorg/openhs/wiki/U19-Temperature-Sensor-Wemos-DHT-22)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 5. [U20: Relay Wemos 1 channel](https://github.com/openhsorg/openhs/wiki/U20-Relay-Wemos-1-channel)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_prot.png" height="20" align="right">
 6. [U21: OLED Wemos channel](https://github.com/openhsorg/openhs/wiki/U21-OLED-Wemos)<img src="https://raw.githubusercontent.com/wiki/openhsorg/openhs/images/Symbols/unitStatus_idea.png" height="20" align="right">
+
+[How to contribute to development of these OpenHS units](https://github.com/openhsorg/openhs/wiki/Units-Development)
 
 ***
