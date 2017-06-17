@@ -10,11 +10,11 @@
 
 ### Developer Environment & Tools
 
-1. [Setup Java for OpenHS](https://github.com/openhsorg/openhs/wiki/Setup-Java-for-OpenHS)
+1. [Setup Java for OpenHS](Setup-Java-for-OpenHS)
 2. [Setup Eclipse for OpenHS](Setup-Eclipse-for-OpenHS)
-2. [Setup OpenHS in Eclipse environment](https://github.com/openhsorg/openhs/wiki/Setup-OpenHS-in-Eclipse-environment)
-3. [Tools](https://github.com/openhsorg/openhs/wiki/Developer-Tools)
-4. [MQTT setup](https://github.com/openhsorg/openhs/wiki/MQTT-setup)
+2. [Setup OpenHS in Eclipse environment](Setup-OpenHS-in-Eclipse-environment)
+3. [Tools](Developer-Tools)
+4. [MQTT setup](MQTT-setup)
 
 ### How To
 
