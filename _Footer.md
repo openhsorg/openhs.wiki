@@ -1,4 +1,4 @@
-# For Customers:
+# Simple setup & start:
 
 1. [Install & Run OpenHS](https://github.com/openhsorg/openhs/wiki/Simple-Setup-and-Run-OpenHS)
 
