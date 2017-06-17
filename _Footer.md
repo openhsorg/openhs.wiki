@@ -22,8 +22,7 @@
 2. [Create OpenHS deployment in Eclipse](Create-OpenHS-deployment)
 3. [How to run deployed OpenHS](How-to-run-deployment)
 4. [IQRF - connection of external devices](IQRF---connection-of-external-devices)
-5. [Create GWT plugin in Eclipse](Create-GWT-plug-in-in-Eclipse)
-6. [Best practices](Best-Practices)
+5. [Best practices](Best-Practices)
 
 # Links
 

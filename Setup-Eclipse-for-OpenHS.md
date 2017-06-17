@@ -14,6 +14,8 @@ For development of JavaScript files, details here... [https://www.typescriptlang
 
 1. Install [OSGi-JAX-RS Connector](https://github.com/hstaudacher/osgi-jax-rs-connector)
 
+In short: Open **Help->Install New Software** and insert **http://hstaudacher.github.io/osgi-jax-rs-connector** into **Work with** field. Check all options and click **Finish**.
+
 ## 4. UML diagrams
 
 1. Download from http://www.umlet.com/
