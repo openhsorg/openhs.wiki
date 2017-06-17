@@ -1,29 +1,35 @@
-1. Make sure you have Java 8 SDK installed
-2. Install Eclipse Mars - Java EE
-3. Clone OpenHS Git repository:
-  * Press **Clone a Git repository**
-  * In **Clone Git repository** dialogue enter URI (OpenHS github repo) and **User** and **Password** and press **Next**<br><br>
-![Dialogue1](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git1.png) <br><br>
-  * In next dialogue check in a branche and press **Next** - Note that master is the latest greatest one.<br><br> 
-![Dialogue2](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git2.png)<br><br>
-  * In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**<br><br>
-![Dialogue3](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/git3.png)<br><br>
-4. Import Libraries
-  * From menu select **File/Import**<br>
-  * In dialogue select **Plug-Ins and Fragments** and click **Next**<br><br>
-![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments.png)<br><br>
-  * In dialogue click **Browse** and navigate to **../openhs/modules/lib** and then click **Next**
-![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments2.png)<br><br>
-  * In dialogue click **Add All->** and then **Finish**
-![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/ImportPluginsFragments3.png)<br><br>
-5. **Now you can see no Error in projects**
-6. **Copy OPENHS home folder**<br>
-Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  On Linux you then have somethink like **/home/user1/openhs/**.
-7. Run Openhs
-  * Select in menu **Run/Run Configurations..**
-  * In left unwrap **OSGi Framework** item and select **OpenHS_NoComm** or whatever config you need. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.<br>
-![Import](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/RunConfiguration.png)<br><br>
-8. Open your web browser ant type **http://localhost:7070/openhs**.
-You should see admin page of OpenHS.
-![AdminPage](https://github.com/openhsorg/openhs_documents/blob/master/wiki_images/AdminPage.png?raw=true)
- 
+1. Clone OpenHS Git repository. Press **Clone a Git repository** and in **Clone Git repository** dialogue enter URI (OpenHS github repo) and **User** and **Password** and press **Next**
+
+![Dialogue1](images/git1.png)
+
+2. In next dialogue check in a branche and press **Next** - Note that master is the latest greatest one.
+
+![Dialogue2](images/git2.png)
+
+3. In next dialogue select **Directory** and check **Import all existing project...** ad press **Finish**
+
+![Dialogue3](images/git3.png)
+
+4. From menu select **File/Import** and in dialogue select **Plug-Ins and Fragments** and click **Next**
+
+![Import](images/ImportPluginsFragments.png)
+
+5. In dialogue click **Browse** and navigate to **../openhs/modules/lib** and then click **Next**
+
+![Import](images/ImportPluginsFragments2.png)
+
+6. In dialogue click **Add All->** and then **Finish**
+
+![Import](images/ImportPluginsFragments3.png)
+
+7. **Now you can see no Error in projects**
+
+8. Copy **openhs** folder from **openhs/modules/org.openhs.core.cfg/openhs/** to your home folder.  On Linux you then have somethink like **/home/user1/openhs/**.
+
+8. Select in menu **Run/Run Configurations..**. On left unwrap **OSGi Framework** item and select **OpenHS_NoComm** or whatever config you need. In the list of bundles you can check these you want to run and click button **Apply** and **Run**.
+
+![Import](images/RunConfiguration.png)
+
+9. Open your web browser ant type **http://localhost:7070/openhs**. You should see admin page of OpenHS.
+
+![AdminPage](images/AdminPage.png?raw=true)
