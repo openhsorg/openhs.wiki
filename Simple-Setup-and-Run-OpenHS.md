@@ -1,11 +1,14 @@
 ## Download and install on Linux
-Open Terminal and use following commands:
+1. Open Terminal and use following commands where replace **v1.0** by any other version:
 ```
-$ wget -N https://raw.githubusercontent.com/openhsorg/openhs/master/tools/openhs_setup.sh
-$ sudo chmod +x openhs_setup.sh
-$ ./openhs_setup.sh
+$ wget -N https://github.com/openhsorg/openhs/releases/download/v1.0/openhs.zip
+$ unzip openhs.zip
+$ cd openhs
+$ sudo chmod +x setup.sh
+$ sudo ./setup.sh
 ```
-These commands create "openhs" folder in home and run openhs itself.  Open web browser an enter address <code>http://localhost:7070</code>.You should see OpenHS welcome screen.
+2. Restart computer
+3. Open any browser and type address: http://localhost:7070 . If you are opening browser on anothe computer just replace **localhost** by **IP address** of computer where you installed OpenHS.
 
-## Download and install on Raspberry
-This solves [U2: OpenHS-Raspberry](U2:-OpenHS-Raspberry) unit, please follow steps inside.  Principally this is identical as Linux setup, but please be aware that Raspberry should be prepared for use, so to follow instructions inside unit is highly suggested.  
+## Good to know
+1. OpenHS automatically starts after booting of computer no matter if it boots to GUI or command line before log-in.
