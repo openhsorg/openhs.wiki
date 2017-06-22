@@ -16,8 +16,19 @@
 
 
 6. In class create two methods **activate** and **deactivate** and some print out inside first one.
-![New Class](images/ClassTest2.PNG)
 
+```
+public class Test2 {
+
+	public void activate () {
+		System.out.println("Component Test2 activated!");
+	}
+
+	public void deactivate() {
+		System.out.println("Component Test2 de-activated!");
+	}
+}
+```
 
 7. Right click on **project name** in Project Explorer and select **New/Folder**.
 
