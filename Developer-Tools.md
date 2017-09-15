@@ -29,13 +29,7 @@ sudo chown username /dev/ttyUSB0
 sudo apt-get update
 sudo apt-get install fritzing
 ```
-
-### 6. Typescript - [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
-
-* Install [Typescript Eclipse plugin](https://github.com/palantir/eclipse-typescript).
-* In Eclipse run **Window->Preferences** and in the left window select **Typescript** and select proper **Node path**. Then select **Typescript->Compiler** and select **Compile all Typescript files on build**, then press **OK**.
-
-### 7. Atom editor
+### 6. Atom editor
 
 Great editor for markdown, wiki, code atc... [Atom webpage](https://atom.io/)
 
