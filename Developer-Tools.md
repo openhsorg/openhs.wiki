@@ -17,7 +17,7 @@ sudo chown username /dev/ttyUSB0
 ```
 ### 3. Wemos library for Arduino IDE
 
-* **Install Wemos D1 mini library support for Arduino IDE** https://wiki.wemos.cc/tutorials:get_started:get_started_in_arduino](https://wiki.wemos.cc/tutorials:get_started:get_started_in_arduino)
+* **Install Wemos D1 mini library support for Arduino IDE** [https://wiki.wemos.cc/tutorials:get_started:get_started_in_arduino](https://wiki.wemos.cc/tutorials:get_started:get_started_in_arduino)
 
 ### 4. Arduino Eclipse plug-in - [http://eclipse.baeyens.it/](http://eclipse.baeyens.it/)
 
