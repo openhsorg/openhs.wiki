@@ -43,3 +43,4 @@ $sudo apt update; sudo apt install atom
 - language-gfm-enhanced
 - markdown-preview-enhanced
 - mathjax-wrapper
+- pandoc-convert
