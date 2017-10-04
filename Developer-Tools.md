@@ -65,5 +65,6 @@ $sudo apt update; sudo apt install atom
 }
 ```
 where ```http://localhost:7070/services``` is your rest-api services address,
-  - In TS codes please refer to url this way: ```services/ohs_site_data``` 
+  - In TS codes please refer to url this way: ```services/ohs_site_data```
+  - Start this way: ```$ng serve --proxy-config proxy.conf.json```
 
