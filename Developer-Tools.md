@@ -44,3 +44,8 @@ $sudo apt update; sudo apt install atom
 - markdown-preview-enhanced
 - mathjax-wrapper
 - pandoc-convert
+
+### 7. NPM
+1. [Nodejs and NPM](https://docs.npmjs.com/getting-started/installing-node).  Then fix NPM permisions see more on that page.
+2. [Angular cli](https://cli.angular.io/)
+
