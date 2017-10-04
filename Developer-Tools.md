@@ -53,7 +53,8 @@ $sudo apt update; sudo apt install atom
 * ```npm install jquery --save```
 * ```npm install @types/jquery --save-dev```
 * Go to the **./angular-cli.json** file at the root of your Angular CLI project folder, and find the ```scripts: []``` property, add this inside it: ```"../node_modules/jquery/dist/jquery.min.js"```
-* How to setup proxy: 
+5. Install [SweetAlert2](https://limonte.github.io/sweetalert2/)
+6. How to setup proxy: 
   - Create file ```proxy.conf.json``` in root of project
   - Put inside this:
 ```
