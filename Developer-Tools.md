@@ -53,5 +53,17 @@ $sudo apt update; sudo apt install atom
 * ```npm install jquery --save```
 * ```npm install @types/jquery --save-dev```
 * Go to the **./angular-cli.json** file at the root of your Angular CLI project folder, and find the ```scripts: []``` property, add this inside it: ```"../node_modules/jquery/dist/jquery.min.js"```
-
+* How to setup proxy: 
+  - Create file ```proxy.conf.json``` in root of project
+  - Put inside this:
+```
+{
+  "/services": {
+    "target": "http://localhost:7070",
+    "secure": false
+  }
+}
+```
+where ```http://localhost:7070/services``` is your rest-api services address,
+  - In TS codes please refer to url this way: ```services/ohs_site_data``` 
 
