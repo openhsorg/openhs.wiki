@@ -45,7 +45,9 @@ $sudo apt update; sudo apt install atom
 - mathjax-wrapper
 - pandoc-convert
 
-### 7. NPM
+### 7. Front-end Typescript applications
 1. [Nodejs and NPM](https://docs.npmjs.com/getting-started/installing-node).  Then fix NPM permisions see more on that page.
 2. [Angular cli](https://cli.angular.io/)
+3. [Visual Studio Code](https://code.visualstudio.com/)
+
 
