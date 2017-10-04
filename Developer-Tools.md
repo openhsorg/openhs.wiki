@@ -49,5 +49,9 @@ $sudo apt update; sudo apt install atom
 1. [Nodejs and NPM](https://docs.npmjs.com/getting-started/installing-node).  Then fix NPM permisions see more on that page.
 2. [Angular cli](https://cli.angular.io/)
 3. [Visual Studio Code](https://code.visualstudio.com/)
+4. Install JQuery
+* ```npm install jquery --save```
+* ```npm install @types/jquery --save-dev```
+* Go to the **./angular-cli.json** file at the root of your Angular CLI project folder, and find the ```scripts: []``` property, add this inside it: ```"../node_modules/jquery/dist/jquery.min.js"```
 
 
