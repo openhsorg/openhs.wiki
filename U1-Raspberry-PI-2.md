@@ -173,6 +173,11 @@ Samba contains the SMB protocol, support for the Windows naming service (WINS), 
 
  <code>$ sudo smbpasswd -a pi</code>
 
+How to add new user:
+```
+$ sudo adduser --no-create-home --disabled-password --disabled-login sambausername
+``` 
+
 ### 3.7 How to backup your SD card image
 1. Check the SD card path
 
